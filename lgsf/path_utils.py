@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-import re
 from importlib import import_module
 from importlib.machinery import SourceFileLoader
 from pathlib import Path
@@ -10,50 +9,61 @@ from typing import Tuple
 from lgsf.conf import settings
 
 
+def _claimed_code(directory: Path) -> str | None:
+    """The organisation a scraper directory says it is for, if it says."""
+    try:
+        with (directory / "metadata.json").open() as f:
+            return json.load(f)["everyelectiion_data"]["official_identifier"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 def _abs_path(base_dir, code, mkdir=False) -> Tuple[Path, str]:
     """
-    Find the path to a directory based on the code.
+    Find the directory for an organisation code, and the code as the
+    directory spells it.
 
-    Directories can be scrapers or data, both are in the same format.
+    Directories can be scrapers or data, both are in the same format:
+    `[org code]-[org slug]`, or the bare `[org code]`. The code is matched
+    whatever its case, since not every organisation has a three letter
+    upper case one: the Greater London Authority's is `london`.
 
-    This isn't as simple as it could be due to the directory being in the format
-    [org code]-[org slug]. This means we need to glob for the directory and
-    return the first match.
-
-    We have support for legacy [code] only directories as a fallback.
-
-    Lastly we scan for any directory with the code in any case. This is to deal
-    with odd cases, e.g the GLA, where we don't have a three letter code.
+    A code can itself contain a hyphen, and so be the start of another's
+    directory: `LND` is the City of London's Common Council and `LND-alder`
+    its Court of Aldermen, in `LND-city-of-london` and
+    `LND-alder-city-of-london-alder`. When more than one directory could be
+    meant, the one named exactly for the code wins, then the one whose
+    metadata.json names the code, then the shortest name. A code is never
+    matched to a directory that merely mentions it somewhere in its slug.
 
     Raises:
-        FileNotFoundError: If no matching scraper file is found.
+        FileNotFoundError: If no matching directory is found.
     """
     abs_path = Path(base_dir).expanduser().resolve()
+    wanted = code.lower()
+
+    candidates = []
+    if abs_path.is_dir():
+        for directory in abs_path.iterdir():
+            name = directory.name.lower()
+            if name == wanted:
+                return directory, directory.name
+            if name.startswith(f"{wanted}-"):
+                candidates.append(directory)
+
+    if len(candidates) > 1:
+        claimed = [
+            directory
+            for directory in candidates
+            if (_claimed_code(directory) or "").lower() == wanted
+        ]
+        if len(claimed) == 1:
+            candidates = claimed
+    if candidates:
+        directory = min(candidates, key=lambda d: (len(d.name), d.name))
+        return directory, directory.name[: len(code)]
+
     code = code.upper()
-
-    # 1) Match CODE-* in the same dir
-    for file_path in abs_path.glob(f"{code}-*"):
-        parts = file_path.name.split("-")
-        if parts[0] == code:
-            return file_path, parts[0]  # returns uppercased token
-
-    # 2) Exact match on a path named CODE
-    abs_path_root = abs_path / code
-    if abs_path_root.exists():
-        return abs_path_root, code
-
-    # 3) Fallback: scan everything in base_dir
-    for file_path in abs_path.iterdir():
-        file_name = file_path.name
-
-        # Equivalent to re.match("{}-[a-z\-]+", file_name) at start of string
-        if re.match(rf"^{re.escape(code)}-[a-z\-]+", file_name):
-            return file_path, code  # keep original casing for this branch
-
-        parts = file_name.lower().split("-")
-        if code.lower() in parts:
-            return file_path, parts[0]  # returns lowercased first token
-
     if mkdir:
         new_dir = abs_path / code
         new_dir.mkdir(exist_ok=True)
