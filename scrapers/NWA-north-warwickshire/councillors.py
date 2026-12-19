@@ -1,6 +1,7 @@
 import re
 from urllib.parse import urljoin
 
+from lgsf.councillors import SkipCouncillorException
 from lgsf.councillors.scrapers import HTMLCouncillorScraper
 
 
@@ -19,6 +20,9 @@ class Scraper(HTMLCouncillorScraper):
             .get_text(strip=True)
             .replace("Councillor ", "")
         )
+
+        if "vacant" in name.lower():
+            raise SkipCouncillorException("Vacant seat")
 
         ward = (
             soup.find("strong", text=re.compile("Ward:"))
@@ -43,9 +47,9 @@ class Scraper(HTMLCouncillorScraper):
             party=party,
             division=ward,
         )
-        councillor.email = soup.select_one("a[href^=mailto]")["href"].replace(
-            "mailto:", ""
-        )
+        email = soup.select_one("a[href^=mailto]")
+        if email:
+            councillor.email = email["href"].replace("mailto:", "").strip()
         image = soup.select_one(".image--feature")
         if image:
             councillor.photo_url = urljoin(
