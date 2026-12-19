@@ -56,6 +56,32 @@ skills beside it cover the framework itself: `lgsf-run` (commands, the
 failing feeds, diagnosing), `lgsf-councillors`, `lgsf-minutes` and
 `lgsf-decisions`.
 
+## Before you start: you need a browser you can control
+
+**Fixing scrapers needs a real browser that the agent can drive.** Many
+council sites build their pages with JavaScript, sit behind Cloudflare or
+Incapsula challenges, or lazy-load photos and emails. Fetching the HTML with
+`curl` or a plain HTTP request shows none of that, and a fix written from it
+is a guess.
+
+Check before doing anything else. If you have no browser tools (for example
+`mcp__playwright__*`), **stop and tell the person you are working with to
+install one**. Do not carry on without it for anything beyond a `base_url` or
+certificate fix. The Playwright MCP server is the one this skill assumes:
+
+```bash
+claude mcp add playwright npx @playwright/mcp@latest
+```
+
+Then restart Claude Code so the tools load. The first use downloads a
+browser; if it reports one missing, run `npx playwright install chromium`.
+
+If a browser really can't be installed where you are running (a scheduled or
+cloud agent, say), only take on fixes that need no page inspection — a moved
+URL, `http` to `https`, a certificate error, a switch to ModernGov or CMIS —
+and report every other council as needing someone with a browser, rather
+than attempting it.
+
 ## Key Information
 
 ### Project Structure
@@ -369,7 +395,7 @@ When using Playwright to inspect pages:
 
 ### Using Playwright MCP to Inspect Websites
 
-**IMPORTANT**: If a browser tool such as the Playwright MCP is available, use it to visit websites and inspect their structure. This is ESSENTIAL for debugging scrapers. Without one, fetch the page and read the HTML directly.
+**IMPORTANT**: Use the Playwright MCP to visit websites and inspect their structure. This is ESSENTIAL for debugging scrapers. If you don't have it, see "Before you start" at the top of this skill: ask for it to be installed rather than working from fetched HTML.
 
 **When to use Playwright**:
 - **Always** when working on Custom HTML scrapers (HTMLCouncillorScraper, PagedHTMLCouncillorScraper)
