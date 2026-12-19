@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Almond",
+                "official_identifier": "gss:S13002919",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "City Centre",
+                "official_identifier": "gss:S13002929",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Colinton/Fairmilehead",
+                "official_identifier": "gss:S13002926",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Corstorphine/Murrayfield",
+                "official_identifier": "gss:S13002924",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Craigentinny/Duddingston",
+                "official_identifier": "gss:S13002932",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Drum Brae/Gyle",
+                "official_identifier": "gss:S13002921",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Forth",
+                "official_identifier": "gss:S13002922",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fountainbridge/Craiglockhart",
+                "official_identifier": "gss:S13002927",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverleith",
+                "official_identifier": "gss:S13002923",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leith",
+                "official_identifier": "gss:S13002931",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leith Walk",
+                "official_identifier": "gss:S13002930",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Liberton/Gilmerton",
+                "official_identifier": "gss:S13002934",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Morningside",
+                "official_identifier": "gss:S13002928",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pentland Hills",
+                "official_identifier": "gss:S13002920",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portobello/Craigmillar",
+                "official_identifier": "gss:S13002935",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sighthill/Gorgie",
+                "official_identifier": "gss:S13002925",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southside/Newington",
+                "official_identifier": "gss:S13002933",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The City of Edinburgh (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Edinburgh",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "http://democracy.edinburgh.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.edinburgh.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.edinburgh.gov.uk",
             "cms_type": "ModernGov"
         }

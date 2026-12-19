@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Barnehurst",
+                "official_identifier": "gss:E05011217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Belvedere",
+                "official_identifier": "gss:E05011218",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bexleyheath",
+                "official_identifier": "gss:E05011219",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Blackfen & Lamorbey",
+                "official_identifier": "gss:E05011220",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Blendon & Penhill",
+                "official_identifier": "gss:E05011221",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Crayford",
+                "official_identifier": "gss:E05011222",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Crook Log",
+                "official_identifier": "gss:E05011223",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Wickham",
+                "official_identifier": "gss:E05011224",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Erith",
+                "official_identifier": "gss:E05011225",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Falconwood & Welling",
+                "official_identifier": "gss:E05011226",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Longlands",
+                "official_identifier": "gss:E05011227",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Northumberland Heath",
+                "official_identifier": "gss:E05011228",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Sidcup",
+                "official_identifier": "gss:E05011230",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Slade Green & Northend",
+                "official_identifier": "gss:E05011231",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Mary's & St James",
+                "official_identifier": "gss:E05011229",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Thamesmead East",
+                "official_identifier": "gss:E05011232",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Heath",
+                "official_identifier": "gss:E05011233",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "London Borough of Bexley (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Bexley",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "http://democracy.bexley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.bexley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.bexley.gov.uk",
             "cms_type": "ModernGov"
         }

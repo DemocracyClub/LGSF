@@ -1,4 +1,268 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbeygate",
+                "official_identifier": "gss:E05012763",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bardwell",
+                "official_identifier": "gss:E05012764",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barningham",
+                "official_identifier": "gss:E05012765",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barrow",
+                "official_identifier": "gss:E05012766",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brandon Central",
+                "official_identifier": "gss:E05012767",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brandon East",
+                "official_identifier": "gss:E05012768",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brandon West",
+                "official_identifier": "gss:E05012769",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chedburgh & Chevington",
+                "official_identifier": "gss:E05012770",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clare, Hundon & Kedington",
+                "official_identifier": "gss:E05012771",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastgate",
+                "official_identifier": "gss:E05012772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exning",
+                "official_identifier": "gss:E05012773",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haverhill Central",
+                "official_identifier": "gss:E05012774",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haverhill East",
+                "official_identifier": "gss:E05012775",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haverhill North",
+                "official_identifier": "gss:E05012776",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haverhill South",
+                "official_identifier": "gss:E05012777",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haverhill South East",
+                "official_identifier": "gss:E05012778",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haverhill West",
+                "official_identifier": "gss:E05012779",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horringer",
+                "official_identifier": "gss:E05012780",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Iceni",
+                "official_identifier": "gss:E05015577",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ixworth",
+                "official_identifier": "gss:E05012782",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kentford & Moulton",
+                "official_identifier": "gss:E05012783",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lakenheath",
+                "official_identifier": "gss:E05012784",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manor",
+                "official_identifier": "gss:E05015578",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mildenhall Great Heath",
+                "official_identifier": "gss:E05012786",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mildenhall Kingsway & Market",
+                "official_identifier": "gss:E05012787",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mildenhall Queensway",
+                "official_identifier": "gss:E05012788",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Minden",
+                "official_identifier": "gss:E05012789",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moreton Hall",
+                "official_identifier": "gss:E05015579",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newmarket East",
+                "official_identifier": "gss:E05012791",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newmarket North",
+                "official_identifier": "gss:E05012792",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newmarket West",
+                "official_identifier": "gss:E05012793",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pakenham & Troston",
+                "official_identifier": "gss:E05012794",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Risby",
+                "official_identifier": "gss:E05012795",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rougham",
+                "official_identifier": "gss:E05015580",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southgate",
+                "official_identifier": "gss:E05012798",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Olaves",
+                "official_identifier": "gss:E05012797",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stanton",
+                "official_identifier": "gss:E05012799",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Fornhams & Great Barton",
+                "official_identifier": "gss:E05012800",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Rows",
+                "official_identifier": "gss:E05012801",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tollgate",
+                "official_identifier": "gss:E05012802",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westgate",
+                "official_identifier": "gss:E05012803",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whepstead & Wickhambrook",
+                "official_identifier": "gss:E05012804",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Withersfield",
+                "official_identifier": "gss:E05012805",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The West Suffolk (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "West Suffolk",
         "created": "2019-04-01T00:00:00Z",
@@ -17,11 +281,11 @@
             "base_url": "https://democracy.westsuffolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.westsuffolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.westsuffolk.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Badbury Park, Eldene & Liden",
+                "official_identifier": "gss:E05016280",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blunsdon",
+                "official_identifier": "gss:E05016281",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Broadgreen",
+                "official_identifier": "gss:E05016282",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chiseldon & Ridgeway",
+                "official_identifier": "gss:E05016283",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Covingham & Nythe",
+                "official_identifier": "gss:E05016284",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gorse Hill",
+                "official_identifier": "gss:E05016285",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haydon Wick",
+                "official_identifier": "gss:E05016286",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Highworth",
+                "official_identifier": "gss:E05016287",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingshill",
+                "official_identifier": "gss:E05016288",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lower Stratton",
+                "official_identifier": "gss:E05016289",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lydiard, Freshbrook & Toothill",
+                "official_identifier": "gss:E05016290",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Old Town & Lawn",
+                "official_identifier": "gss:E05016291",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Parks",
+                "official_identifier": "gss:E05016292",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penhill & Pinehurst",
+                "official_identifier": "gss:E05016293",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Priory Vale",
+                "official_identifier": "gss:E05016294",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Queen's Park",
+                "official_identifier": "gss:E05016295",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rodbourne Cheney",
+                "official_identifier": "gss:E05016296",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rodbourne Ferndale & Western",
+                "official_identifier": "gss:E05016297",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shaw & Westlea",
+                "official_identifier": "gss:E05016298",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "South Marston",
+                "official_identifier": "gss:E05016299",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Andrews East",
+                "official_identifier": "gss:E05016300",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Andrews West & Tadpole",
+                "official_identifier": "gss:E05016301",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upper Stratton",
+                "official_identifier": "gss:E05016302",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Walcot",
+                "official_identifier": "gss:E05016303",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wroughton & Wichelstowe",
+                "official_identifier": "gss:E05016304",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Swindon (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Swindon",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "https://ww5.swindon.gov.uk/moderngov",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://ww5.swindon.gov.uk/moderngov",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://ww5.swindon.gov.uk/moderngov",
             "cms_type": "ModernGov"
         }

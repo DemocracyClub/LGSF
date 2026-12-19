@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Allington & Bridge",
+                "official_identifier": "gss:E05015593",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barming Heath & Teston",
+                "official_identifier": "gss:E05015594",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bearsted & Downswood",
+                "official_identifier": "gss:E05015595",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boughton Monchelsea & Chart Sutton",
+                "official_identifier": "gss:E05015596",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boxley Downs",
+                "official_identifier": "gss:E05015597",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coxheath & Farleigh",
+                "official_identifier": "gss:E05015598",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fant & Oakwood",
+                "official_identifier": "gss:E05015599",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grove Green & Vinters Park",
+                "official_identifier": "gss:E05015600",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harrietsham, Lenham & North Downs",
+                "official_identifier": "gss:E05015601",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Headcorn & Sutton Valence",
+                "official_identifier": "gss:E05015602",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "High Street",
+                "official_identifier": "gss:E05015603",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leeds & Langley",
+                "official_identifier": "gss:E05015604",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loose & Linton",
+                "official_identifier": "gss:E05015605",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marden & Yalding",
+                "official_identifier": "gss:E05015606",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Palace Wood",
+                "official_identifier": "gss:E05015607",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park Wood & Mangravet",
+                "official_identifier": "gss:E05015608",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Penenden Heath",
+                "official_identifier": "gss:E05015609",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ringlestone",
+                "official_identifier": "gss:E05015610",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Senacre",
+                "official_identifier": "gss:E05015611",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shepway",
+                "official_identifier": "gss:E05015612",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staplehurst",
+                "official_identifier": "gss:E05015613",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tovil",
+                "official_identifier": "gss:E05015614",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Maidstone (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Maidstone",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://meetings.maidstone.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://meetings.maidstone.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://meetings.maidstone.gov.uk",
             "cms_type": "ModernGov"
         }

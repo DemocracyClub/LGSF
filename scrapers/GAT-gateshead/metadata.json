@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Birtley North & Lamesley",
+                "official_identifier": "gss:E05016545",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Birtley South",
+                "official_identifier": "gss:E05016546",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Blaydon",
+                "official_identifier": "gss:E05016547",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bridges",
+                "official_identifier": "gss:E05016548",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chopwell & Rowlands Gill",
+                "official_identifier": "gss:E05016549",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chowdene",
+                "official_identifier": "gss:E05016550",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Crawcrook & Greenside",
+                "official_identifier": "gss:E05016551",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Deckham",
+                "official_identifier": "gss:E05016552",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dunston Hill & Whickham East",
+                "official_identifier": "gss:E05016553",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dunston, Teams & Riverside",
+                "official_identifier": "gss:E05016554",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Felling",
+                "official_identifier": "gss:E05016555",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "High Fell",
+                "official_identifier": "gss:E05016556",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lobley Hill & Bensham",
+                "official_identifier": "gss:E05016557",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Low Fell",
+                "official_identifier": "gss:E05016558",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pelaw, Heworth & Bill Quay",
+                "official_identifier": "gss:E05016559",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ryton, Crookhill & Stella",
+                "official_identifier": "gss:E05016560",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Saltwell",
+                "official_identifier": "gss:E05016561",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wardley & Leam Lane",
+                "official_identifier": "gss:E05016562",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whickham North & Swalwell",
+                "official_identifier": "gss:E05016563",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whickham South & Sunniside",
+                "official_identifier": "gss:E05016564",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Windy Nook & Whitehills",
+                "official_identifier": "gss:E05016565",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Winlaton & High Spen",
+                "official_identifier": "gss:E05016566",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Gateshead (Electoral Changes) Order 2024",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Gateshead",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "http://democracy.gateshead.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://gateshead.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://gateshead.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

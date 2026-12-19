@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Batchwood",
+                "official_identifier": "gss:E05013947",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bernards Heath",
+                "official_identifier": "gss:E05013948",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clarence",
+                "official_identifier": "gss:E05013949",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Colney Heath",
+                "official_identifier": "gss:E05013950",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cunningham",
+                "official_identifier": "gss:E05013951",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harpenden East",
+                "official_identifier": "gss:E05013952",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harpenden North & Rural",
+                "official_identifier": "gss:E05013953",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harpenden South",
+                "official_identifier": "gss:E05013954",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harpenden West",
+                "official_identifier": "gss:E05013955",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hill End",
+                "official_identifier": "gss:E05013956",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "London Colney",
+                "official_identifier": "gss:E05013957",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marshalswick East & Jersey Farm",
+                "official_identifier": "gss:E05015801",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marshalswick West",
+                "official_identifier": "gss:E05015802",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park Street",
+                "official_identifier": "gss:E05013960",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Redbourn",
+                "official_identifier": "gss:E05013961",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sandridge & Wheathampstead",
+                "official_identifier": "gss:E05013962",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sopwell",
+                "official_identifier": "gss:E05013963",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Peters",
+                "official_identifier": "gss:E05013964",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Stephen",
+                "official_identifier": "gss:E05013965",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Verulam",
+                "official_identifier": "gss:E05013966",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The St Albans (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "St Albans",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://stalbans.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://stalbans.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://stalbans.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,340 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Abbey",
+                "official_identifier": "gss:E58001985",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "All Saints & Oakley",
+                "official_identifier": "gss:E58001986",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Barnwood & Hucclecote",
+                "official_identifier": "gss:E58001987",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Barton & Tredworth",
+                "official_identifier": "gss:E58001988",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Battledown & Charlton Kings",
+                "official_identifier": "gss:E58001989",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Benhall & Up Hatherley",
+                "official_identifier": "gss:E58001990",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bishop's Cleeve",
+                "official_identifier": "gss:E58001991",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bisley & Painswick",
+                "official_identifier": "gss:E58001992",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blakeney & Bream",
+                "official_identifier": "gss:E58001993",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bourton-on-the-Water & Northleach",
+                "official_identifier": "gss:E58001994",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brockworth",
+                "official_identifier": "gss:E58001995",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cam Valley",
+                "official_identifier": "gss:E58001996",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Campden-Vale",
+                "official_identifier": "gss:E58001997",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Charlton Park & College",
+                "official_identifier": "gss:E58001998",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Churchdown",
+                "official_identifier": "gss:E58001999",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cinderford",
+                "official_identifier": "gss:E58002000",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cirencester North with Ermin",
+                "official_identifier": "gss:E58002001",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cirencester Park",
+                "official_identifier": "gss:E58002002",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coleford",
+                "official_identifier": "gss:E58002003",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coney Hill & Matson",
+                "official_identifier": "gss:E58002004",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Drybrook & Lydbrook",
+                "official_identifier": "gss:E58002005",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dursley",
+                "official_identifier": "gss:E58002006",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fairford & Lechlade on Thames",
+                "official_identifier": "gss:E58002007",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Grange & Kingsway",
+                "official_identifier": "gss:E58002008",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hardwicke & Severn",
+                "official_identifier": "gss:E58002009",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haresfield & Upton St Leonards",
+                "official_identifier": "gss:E58002010",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hempsted & Westgate",
+                "official_identifier": "gss:E58002011",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hesters Way & Springbank",
+                "official_identifier": "gss:E58002012",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Highnam",
+                "official_identifier": "gss:E58002013",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kingsholm & Wotton",
+                "official_identifier": "gss:E58002014",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lansdown & Park",
+                "official_identifier": "gss:E58002015",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leckhampton & Warden Hill",
+                "official_identifier": "gss:E58002016",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Longlevens",
+                "official_identifier": "gss:E58002017",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lydney",
+                "official_identifier": "gss:E58002018",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Minchinhampton",
+                "official_identifier": "gss:E58002019",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mitcheldean",
+                "official_identifier": "gss:E58002020",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Moreton, Stow & the Rissingtons",
+                "official_identifier": "gss:E58002021",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nailsworth",
+                "official_identifier": "gss:E58002022",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newent",
+                "official_identifier": "gss:E58002023",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pittville & St Paul's",
+                "official_identifier": "gss:E58002024",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Prestbury & Swindon Village",
+                "official_identifier": "gss:E58002025",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Quedgeley",
+                "official_identifier": "gss:E58002026",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rodborough",
+                "official_identifier": "gss:E58002027",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sedbury",
+                "official_identifier": "gss:E58002028",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Severn Vale",
+                "official_identifier": "gss:E58002029",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Cerney",
+                "official_identifier": "gss:E58002030",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Mark's & St Peter's",
+                "official_identifier": "gss:E58002031",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stonehouse",
+                "official_identifier": "gss:E58002032",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stroud Central",
+                "official_identifier": "gss:E58002033",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tetbury",
+                "official_identifier": "gss:E58002034",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tewkesbury East",
+                "official_identifier": "gss:E58002035",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tewkesbury West",
+                "official_identifier": "gss:E58002036",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tuffley & Moreland",
+                "official_identifier": "gss:E58002037",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Winchcombe & Woodmancote",
+                "official_identifier": "gss:E58002038",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wotton-under-Edge",
+                "official_identifier": "gss:E58002039",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Gloucestershire (Electoral Changes) Order 2025",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Gloucestershire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +353,11 @@
             "base_url": "https://glostext.gloucestershire.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://glostext.gloucestershire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://glostext.gloucestershire.gov.uk",
             "cms_type": "ModernGov"
         }

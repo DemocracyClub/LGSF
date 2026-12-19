@@ -1,4 +1,64 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Armadale and Blackridge",
+                "official_identifier": "gss:S13002828",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bathgate",
+                "official_identifier": "gss:S13002827",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Broxburn, Uphall and Winchburgh",
+                "official_identifier": "gss:S13002821",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Livingston and East Calder",
+                "official_identifier": "gss:S13002824",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fauldhouse and the Breich Valley",
+                "official_identifier": "gss:S13002825",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Linlithgow",
+                "official_identifier": "gss:S13002820",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Livingston North",
+                "official_identifier": "gss:S13002822",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Livingston South",
+                "official_identifier": "gss:S13002823",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitburn and Blackburn",
+                "official_identifier": "gss:S13002826",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "2007 Boundaries",
+        "start_date": "2007-10-18"
+    },
     "everyelectiion_data": {
         "common_name": "West Lothian",
         "created": "1996-04-01T00:00:00Z",

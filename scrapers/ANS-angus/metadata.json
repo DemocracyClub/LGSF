@@ -1,4 +1,58 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Arbroath East and Lunan",
+                "official_identifier": "gss:S13002873",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Arbroath West, Letham and Friockheim",
+                "official_identifier": "gss:S13002872",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brechin and Edzell",
+                "official_identifier": "gss:S13002868",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Carnoustie and District",
+                "official_identifier": "gss:S13002871",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Forfar and District",
+                "official_identifier": "gss:S13002869",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirriemuir and Dean",
+                "official_identifier": "gss:S13002867",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Monifieth and Sidlaw",
+                "official_identifier": "gss:S13002870",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Montrose and District",
+                "official_identifier": "gss:S13002874",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Angus (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Angus",
         "created": "1996-04-01T00:00:00Z",

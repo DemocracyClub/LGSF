@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Ballyarnett",
+                "official_identifier": "gss:N10000501",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Derg",
+                "official_identifier": "gss:N10000502",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Faughan",
+                "official_identifier": "gss:N10000503",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Foyleside",
+                "official_identifier": "gss:N10000504",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Sperrin",
+                "official_identifier": "gss:N10000505",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "The Moor",
+                "official_identifier": "gss:N10000506",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Waterside",
+                "official_identifier": "gss:N10000507",
+                "seats_total": 7
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Derry City and Strabane",
         "created": "2015-04-01T00:00:00Z",
@@ -17,11 +65,11 @@
             "base_url": "https://meetings.derrycityandstrabanedistrict.com",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://meetings.derrycityandstrabanedistrict.com",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://meetings.derrycityandstrabanedistrict.com",
             "cms_type": "ModernGov"
         }

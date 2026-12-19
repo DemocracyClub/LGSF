@@ -1,4 +1,190 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Airedale",
+                "official_identifier": "gss:E05016453",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Baildon",
+                "official_identifier": "gss:E05016454",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bingley East",
+                "official_identifier": "gss:E05016455",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bingley West",
+                "official_identifier": "gss:E05016456",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bolton & Undercliffe",
+                "official_identifier": "gss:E05016457",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bowling & Barkerend",
+                "official_identifier": "gss:E05016458",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bradford Moor",
+                "official_identifier": "gss:E05016459",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "City",
+                "official_identifier": "gss:E05016460",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Clayton & Fairweather Green",
+                "official_identifier": "gss:E05016461",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Eccleshill",
+                "official_identifier": "gss:E05016462",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Great Horton",
+                "official_identifier": "gss:E05016463",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heaton & Frizinghall",
+                "official_identifier": "gss:E05016464",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Holme Wood & Bierley",
+                "official_identifier": "gss:E05016465",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Idle & Thackley",
+                "official_identifier": "gss:E05016466",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ilkley & Addingham",
+                "official_identifier": "gss:E05016467",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Keighley Central",
+                "official_identifier": "gss:E05016468",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Keighley East",
+                "official_identifier": "gss:E05016469",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Keighley West",
+                "official_identifier": "gss:E05016470",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Little Horton",
+                "official_identifier": "gss:E05016471",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Manningham",
+                "official_identifier": "gss:E05016472",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Queensbury",
+                "official_identifier": "gss:E05016473",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Royds",
+                "official_identifier": "gss:E05016474",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shipley",
+                "official_identifier": "gss:E05016475",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Thornton & Allerton",
+                "official_identifier": "gss:E05016476",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Toller",
+                "official_identifier": "gss:E05016477",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wharfedale",
+                "official_identifier": "gss:E05016478",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wibsey & Odsal",
+                "official_identifier": "gss:E05016479",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Windhill & Wrose",
+                "official_identifier": "gss:E05016480",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Worth Valley",
+                "official_identifier": "gss:E05016481",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wyke",
+                "official_identifier": "gss:E05016482",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Bradford (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Bradford",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +203,11 @@
             "base_url": "https://bradford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://bradford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://bradford.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

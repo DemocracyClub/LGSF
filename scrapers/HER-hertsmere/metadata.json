@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aldenham East",
+                "official_identifier": "gss:E05012177",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Aldenham West",
+                "official_identifier": "gss:E05012178",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bentley Heath & The Royds",
+                "official_identifier": "gss:E05012179",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Borehamwood Brookmeadow",
+                "official_identifier": "gss:E05012180",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Borehamwood Cowley Hill",
+                "official_identifier": "gss:E05012181",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Borehamwood Hillside",
+                "official_identifier": "gss:E05012182",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Borehamwood Kenilworth",
+                "official_identifier": "gss:E05012183",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bushey Heath",
+                "official_identifier": "gss:E05012184",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bushey North",
+                "official_identifier": "gss:E05012185",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bushey Park",
+                "official_identifier": "gss:E05012186",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bushey St James",
+                "official_identifier": "gss:E05012187",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elstree",
+                "official_identifier": "gss:E05012188",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Potters Bar Furzefield",
+                "official_identifier": "gss:E05012189",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Potters Bar Oakmere",
+                "official_identifier": "gss:E05012190",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Potters Bar Parkfield",
+                "official_identifier": "gss:E05012191",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shenley",
+                "official_identifier": "gss:E05012192",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Hertsmere (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Hertsmere",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://hertsmere.moderngov.co.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://hertsmere.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://hertsmere.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

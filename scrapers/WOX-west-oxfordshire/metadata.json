@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alvescot and Filkins",
+                "official_identifier": "gss:E05006627",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ascott and Shipton",
+                "official_identifier": "gss:E05006628",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bampton and Clanfield",
+                "official_identifier": "gss:E05006629",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brize Norton and Shilton",
+                "official_identifier": "gss:E05009364",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burford",
+                "official_identifier": "gss:E05009363",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carterton North East",
+                "official_identifier": "gss:E05006632",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carterton North West",
+                "official_identifier": "gss:E05009365",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carterton South",
+                "official_identifier": "gss:E05006634",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chadlington and Churchill",
+                "official_identifier": "gss:E05010781",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Charlbury and Finstock",
+                "official_identifier": "gss:E05010782",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chipping Norton",
+                "official_identifier": "gss:E05006637",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ducklington",
+                "official_identifier": "gss:E05006638",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eynsham and Cassington",
+                "official_identifier": "gss:E05006639",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Freeland and Hanborough",
+                "official_identifier": "gss:E05006640",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailey, Minster Lovell and Leafield",
+                "official_identifier": "gss:E05010783",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingham, Rollright and Enstone",
+                "official_identifier": "gss:E05006642",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milton-under-Wychwood",
+                "official_identifier": "gss:E05006643",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Leigh",
+                "official_identifier": "gss:E05006644",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Standlake, Aston and Stanton Harcourt",
+                "official_identifier": "gss:E05006645",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stonesfield and Tackley",
+                "official_identifier": "gss:E05006646",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Bartons",
+                "official_identifier": "gss:E05006647",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witney Central",
+                "official_identifier": "gss:E05006648",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witney East",
+                "official_identifier": "gss:E05006649",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witney North",
+                "official_identifier": "gss:E05006650",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witney South",
+                "official_identifier": "gss:E05006651",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witney West",
+                "official_identifier": "gss:E05006652",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodstock and Bladon",
+                "official_identifier": "gss:E05006653",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "West Oxfordshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://meetings.westoxon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://meetings.westoxon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://meetings.westoxon.gov.uk",
             "cms_type": "ModernGov"
         }

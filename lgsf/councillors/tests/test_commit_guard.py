@@ -110,6 +110,62 @@ def test_too_few_councillors_fails_the_run_and_commits_nothing(make_scraper, dat
     assert stored(data_dir) == FULL_COUNCIL
 
 
+class SeatsMetadata:
+    def __init__(self, seats_total):
+        self.seats_total = seats_total
+
+
+def test_the_minimum_follows_the_seats_the_council_has(make_scraper, data_dir):
+    """Twelve councillors is a council of 12, but not most of one of 40."""
+    scraper = make_scraper(FULL_COUNCIL)
+    scraper.council_metadata = SeatsMetadata(40)
+
+    with pytest.raises(
+        ValueError, match="Not many councillors found \\(12 of 40 seats\\)"
+    ):
+        run_cli_style(scraper)
+
+    assert stored(data_dir) == []
+
+
+def test_far_more_councillors_than_seats_fails_the_run(make_scraper, data_dir):
+    """Twelve people can't all sit on a council of 8."""
+    scraper = make_scraper(FULL_COUNCIL)
+    scraper.council_metadata = SeatsMetadata(8)
+
+    with pytest.raises(
+        ValueError, match="Too many councillors found \\(12 for 8 seats\\)"
+    ):
+        run_cli_style(scraper)
+
+    assert stored(data_dir) == []
+
+
+def test_a_mayor_beside_the_councillors_still_commits(make_scraper, data_dir):
+    scraper = make_scraper(FULL_COUNCIL)
+    scraper.council_metadata = SeatsMetadata(11)
+
+    run_cli_style(scraper)
+
+    assert stored(data_dir) == FULL_COUNCIL
+
+
+def test_a_few_vacancies_still_commit(make_scraper, data_dir):
+    scraper = make_scraper(FULL_COUNCIL)
+    scraper.council_metadata = SeatsMetadata(14)
+
+    run_cli_style(scraper)
+
+    assert stored(data_dir) == FULL_COUNCIL
+
+
+def test_a_council_with_no_seats_recorded_keeps_the_fixed_minimum(make_scraper):
+    scraper = make_scraper(FULL_COUNCIL)
+    scraper.council_metadata = SeatsMetadata(None)
+
+    assert scraper.get_minimum_councillors() == 10
+
+
 def test_a_run_that_raises_partway_commits_nothing(make_scraper, data_dir):
     run_cli_style(make_scraper(FULL_COUNCIL))
     changed = FULL_COUNCIL[:6] + [

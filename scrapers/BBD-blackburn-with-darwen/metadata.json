@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Audley & Queen's Park",
+                "official_identifier": "gss:E05011508",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bastwell & Daisyfield",
+                "official_identifier": "gss:E05011509",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Billinge & Beardwood",
+                "official_identifier": "gss:E05011510",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blackburn Central",
+                "official_identifier": "gss:E05011511",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blackburn South & Lower Darwen",
+                "official_identifier": "gss:E05011512",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blackburn South East",
+                "official_identifier": "gss:E05011513",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Darwen East",
+                "official_identifier": "gss:E05011514",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Darwen South",
+                "official_identifier": "gss:E05011515",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Darwen West",
+                "official_identifier": "gss:E05011516",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ewood",
+                "official_identifier": "gss:E05011517",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Little Harwood & Whitebirk",
+                "official_identifier": "gss:E05011518",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Livesey with Pleasington",
+                "official_identifier": "gss:E05011519",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mill Hill & Moorgate",
+                "official_identifier": "gss:E05011520",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Roe Lee",
+                "official_identifier": "gss:E05011521",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shear Brow & Corporation Park",
+                "official_identifier": "gss:E05011522",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wensley Fold",
+                "official_identifier": "gss:E05011523",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Pennine",
+                "official_identifier": "gss:E05011524",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Blackburn with Darwen (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Blackburn with Darwen",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://democracy.blackburn.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.blackburn.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.blackburn.gov.uk",
             "cms_type": "ModernGov"
         }

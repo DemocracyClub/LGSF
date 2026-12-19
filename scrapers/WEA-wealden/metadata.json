@@ -1,4 +1,256 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Arlington",
+                "official_identifier": "gss:E05011625",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buxted",
+                "official_identifier": "gss:E05011626",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chiddingly, East Hoathly &Waldron",
+                "official_identifier": "gss:E05011627",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crowborough Central",
+                "official_identifier": "gss:E05011628",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crowborough Jarvis Brook",
+                "official_identifier": "gss:E05011629",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crowborough North",
+                "official_identifier": "gss:E05011630",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crowborough South East",
+                "official_identifier": "gss:E05011631",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crowborough South West",
+                "official_identifier": "gss:E05011632",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crowborough St Johns",
+                "official_identifier": "gss:E05011633",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Danehill & Fletching",
+                "official_identifier": "gss:E05011634",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forest Row",
+                "official_identifier": "gss:E05011635",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Framfield & Cross-in-Hand",
+                "official_identifier": "gss:E05011636",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Frant & Wadhurst",
+                "official_identifier": "gss:E05011637",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hadlow Down & Rotherfield",
+                "official_identifier": "gss:E05011638",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailsham Central",
+                "official_identifier": "gss:E05011639",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailsham East",
+                "official_identifier": "gss:E05011640",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailsham North",
+                "official_identifier": "gss:E05011641",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailsham North West",
+                "official_identifier": "gss:E05011642",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailsham South",
+                "official_identifier": "gss:E05011643",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hailsham West",
+                "official_identifier": "gss:E05011644",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartfield",
+                "official_identifier": "gss:E05011645",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heathfield North",
+                "official_identifier": "gss:E05011646",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heathfield South",
+                "official_identifier": "gss:E05011647",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hellingly",
+                "official_identifier": "gss:E05011648",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Herstmonceux & Pevensey Levels",
+                "official_identifier": "gss:E05011649",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horam & Punnetts Town",
+                "official_identifier": "gss:E05011650",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lower Willingdon",
+                "official_identifier": "gss:E05011651",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maresfield",
+                "official_identifier": "gss:E05011652",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mayfield & Five Ashes",
+                "official_identifier": "gss:E05011653",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pevensey Bay",
+                "official_identifier": "gss:E05011654",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Polegate Central",
+                "official_identifier": "gss:E05011655",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Polegate North",
+                "official_identifier": "gss:E05011656",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Polegate South & Willingdon Watermill",
+                "official_identifier": "gss:E05011657",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Downs",
+                "official_identifier": "gss:E05011658",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stone Cross",
+                "official_identifier": "gss:E05011659",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Uckfield East",
+                "official_identifier": "gss:E05011660",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Uckfield New Town",
+                "official_identifier": "gss:E05011661",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Uckfield North",
+                "official_identifier": "gss:E05011662",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Uckfield Ridgewood & Little Horsted",
+                "official_identifier": "gss:E05011663",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upper Willingdon",
+                "official_identifier": "gss:E05011664",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Withyham",
+                "official_identifier": "gss:E05011665",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Wealden (Electoral Changes) Order 2016",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Wealden",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +269,11 @@
             "base_url": "https://council.wealden.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://council.wealden.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://council.wealden.gov.uk",
             "cms_type": "ModernGov"
         }

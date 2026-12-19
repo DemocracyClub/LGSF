@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Alperton",
+                "official_identifier": "gss:E05013496",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Barnhill",
+                "official_identifier": "gss:E05013497",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brondesbury Park",
+                "official_identifier": "gss:E05013498",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cricklewood & Mapesbury",
+                "official_identifier": "gss:E05013499",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Dollis Hill",
+                "official_identifier": "gss:E05013500",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Harlesden & Kensal Green",
+                "official_identifier": "gss:E05013501",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kenton",
+                "official_identifier": "gss:E05013502",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kilburn",
+                "official_identifier": "gss:E05013503",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kingsbury",
+                "official_identifier": "gss:E05013504",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Northwick Park",
+                "official_identifier": "gss:E05013505",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Preston",
+                "official_identifier": "gss:E05013506",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Queens Park",
+                "official_identifier": "gss:E05013507",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Queensbury",
+                "official_identifier": "gss:E05013508",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Roundwood",
+                "official_identifier": "gss:E05013509",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stonebridge",
+                "official_identifier": "gss:E05013510",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Sudbury",
+                "official_identifier": "gss:E05013511",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tokyngton",
+                "official_identifier": "gss:E05013512",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Welsh Harp",
+                "official_identifier": "gss:E05013513",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wembley Central",
+                "official_identifier": "gss:E05013514",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wembley Hill",
+                "official_identifier": "gss:E05013515",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wembley Park",
+                "official_identifier": "gss:E05013516",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Willesden Green",
+                "official_identifier": "gss:E05013517",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Brent (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Brent",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "http://democracy.brent.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.brent.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.brent.gov.uk",
             "cms_type": "ModernGov"
         }

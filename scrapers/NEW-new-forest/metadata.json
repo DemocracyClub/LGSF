@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashley, Bashley & Fernhill",
+                "official_identifier": "gss:E05014770",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashurst, Bramshaw, Copythorne & Netley Marsh",
+                "official_identifier": "gss:E05014771",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ballard",
+                "official_identifier": "gss:E05014772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barton & Becton",
+                "official_identifier": "gss:E05014773",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bransgore, Burley, Sopley & Ringwood East",
+                "official_identifier": "gss:E05014774",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockenhurst & Denny Lodge",
+                "official_identifier": "gss:E05014775",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dibden & Dibden Purlieu",
+                "official_identifier": "gss:E05014776",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Downlands & Forest North",
+                "official_identifier": "gss:E05014777",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fawley, Blackfield, Calshot & Langley",
+                "official_identifier": "gss:E05014778",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fordingbridge, Godshill & Hyde",
+                "official_identifier": "gss:E05014779",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forest & Solent",
+                "official_identifier": "gss:E05014780",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hardley, Holbury & North Blackfield",
+                "official_identifier": "gss:E05014781",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hythe Central",
+                "official_identifier": "gss:E05014782",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hythe South",
+                "official_identifier": "gss:E05014783",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lymington",
+                "official_identifier": "gss:E05014784",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lyndhurst & Minstead",
+                "official_identifier": "gss:E05014785",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marchwood & Eling",
+                "official_identifier": "gss:E05014786",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milford & Hordle",
+                "official_identifier": "gss:E05014787",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milton",
+                "official_identifier": "gss:E05014788",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pennington",
+                "official_identifier": "gss:E05014789",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ringwood North & Ellingham",
+                "official_identifier": "gss:E05014790",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ringwood South",
+                "official_identifier": "gss:E05014791",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sway",
+                "official_identifier": "gss:E05014792",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Totton Central",
+                "official_identifier": "gss:E05014793",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Totton North",
+                "official_identifier": "gss:E05014794",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Totton South",
+                "official_identifier": "gss:E05014795",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The New Forest (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "New Forest",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "https://democracy.newforest.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.newforest.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.newforest.gov.uk",
             "cms_type": "ModernGov"
         }

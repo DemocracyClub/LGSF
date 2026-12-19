@@ -1,4 +1,76 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "An Taobh Siar agus Nis",
+                "official_identifier": "gss:S13002608",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Barraigh agus Bhatarsaigh",
+                "official_identifier": "gss:S13003135",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Loch a Tuath",
+                "official_identifier": "gss:S13003136",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Na Hearadh",
+                "official_identifier": "gss:S13003137",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sg\u00ecr' \u00d9ige agus C\u00e0rlabhagh",
+                "official_identifier": "gss:S13003138",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sg\u00ecre an Rubha",
+                "official_identifier": "gss:S13003139",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sg\u00ecre nan Loch",
+                "official_identifier": "gss:S13003140",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ste\u00f2rnabhagh a Deas",
+                "official_identifier": "gss:S13003141",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ste\u00f2rnabhagh a Tuath",
+                "official_identifier": "gss:S13003142",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Uibhist a Deas, \u00c8irisgeigh agus Beinn na Faoghla",
+                "official_identifier": "gss:S13003143",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Uibhist a Tuath",
+                "official_identifier": "gss:S13003144",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Na h-Eileanan an Iar (Electoral Arrangements) Regulations 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Na h-Eileanan an Iar",
         "created": "1996-04-01T00:00:00Z",

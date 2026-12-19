@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ambien",
+                "official_identifier": "gss:E05005479",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barlestone, Nailstone and Osbaston",
+                "official_identifier": "gss:E05005480",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barwell",
+                "official_identifier": "gss:E05005481",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burbage Sketchley and Stretton",
+                "official_identifier": "gss:E05005483",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burbage St Catherines and Lash Hill",
+                "official_identifier": "gss:E05005482",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cadeby, Carlton and Market Bosworth with Shackerstone",
+                "official_identifier": "gss:E05005484",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Earl Shilton",
+                "official_identifier": "gss:E05005485",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Groby",
+                "official_identifier": "gss:E05005486",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hinckley Castle",
+                "official_identifier": "gss:E05005487",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hinckley Clarendon",
+                "official_identifier": "gss:E05005488",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hinckley De Montfort",
+                "official_identifier": "gss:E05005489",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hinckley Trinity",
+                "official_identifier": "gss:E05005490",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Markfield, Stanton and Fieldhead",
+                "official_identifier": "gss:E05005491",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newbold Verdon with Desford and Peckleton",
+                "official_identifier": "gss:E05005492",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ratby, Bagworth and Thornton",
+                "official_identifier": "gss:E05005493",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Twycross and Witherley with Sheepy",
+                "official_identifier": "gss:E05005494",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Hinckley and Bosworth",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://moderngov.hinckley-bosworth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.hinckley-bosworth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.hinckley-bosworth.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,64 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Annick",
+                "official_identifier": "gss:S13002892",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ballochmyle",
+                "official_identifier": "gss:S13002898",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cumnock and New Cumnock",
+                "official_identifier": "gss:S13002899",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Doon Valley",
+                "official_identifier": "gss:S13002900",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Irvine Valley",
+                "official_identifier": "gss:S13002897",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kilmarnock East and Hurlford",
+                "official_identifier": "gss:S13002895",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kilmarnock North",
+                "official_identifier": "gss:S13002893",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kilmarnock South",
+                "official_identifier": "gss:S13002896",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kilmarnock West and Crosshouse",
+                "official_identifier": "gss:S13002894",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The East Ayrshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Ayrshire",
         "created": "1996-04-01T00:00:00Z",

@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Auriol",
+                "official_identifier": "gss:E05015093",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "College",
+                "official_identifier": "gss:E05015094",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Court",
+                "official_identifier": "gss:E05015095",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cuddington",
+                "official_identifier": "gss:E05015096",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ewell Court",
+                "official_identifier": "gss:E05015097",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ewell Village",
+                "official_identifier": "gss:E05015098",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horton",
+                "official_identifier": "gss:E05015099",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nonsuch",
+                "official_identifier": "gss:E05015100",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ruxley",
+                "official_identifier": "gss:E05015101",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stamford",
+                "official_identifier": "gss:E05015102",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stoneleigh",
+                "official_identifier": "gss:E05015103",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town",
+                "official_identifier": "gss:E05015104",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Ewell",
+                "official_identifier": "gss:E05015105",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodcote & Langley Vale",
+                "official_identifier": "gss:E05015106",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Epsom and Ewell (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Epsom and Ewell",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +109,11 @@
             "base_url": "https://democracy.epsom-ewell.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.epsom-ewell.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.epsom-ewell.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Banstead Village",
+                "official_identifier": "gss:E05012872",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chipstead, Kingswood & Woodmansterne",
+                "official_identifier": "gss:E05012873",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Earlswood & Whitebushes",
+                "official_identifier": "gss:E05012874",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hooley, Merstham & Netherne",
+                "official_identifier": "gss:E05012875",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horley Central & South",
+                "official_identifier": "gss:E05012876",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horley East & Salfords",
+                "official_identifier": "gss:E05012877",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horley West & Sidlow",
+                "official_identifier": "gss:E05012878",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lower Kingswood, Tadworth & Walton",
+                "official_identifier": "gss:E05012879",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Meadvale & St John's",
+                "official_identifier": "gss:E05012880",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nork",
+                "official_identifier": "gss:E05012881",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Redhill East",
+                "official_identifier": "gss:E05012882",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Redhill West & Wray Common",
+                "official_identifier": "gss:E05012883",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Reigate",
+                "official_identifier": "gss:E05012884",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Park & Woodhatch",
+                "official_identifier": "gss:E05012885",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tattenham Corner & Preston",
+                "official_identifier": "gss:E05012886",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Reigate and Banstead (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Reigate and Banstead",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +115,11 @@
             "base_url": "https://reigate-banstead.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://reigate-banstead.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://reigate-banstead.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

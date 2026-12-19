@@ -1,4 +1,208 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bathavon North",
+                "official_identifier": "gss:E05012461",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bathavon South",
+                "official_identifier": "gss:E05012462",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bathwick",
+                "official_identifier": "gss:E05012463",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chew Valley",
+                "official_identifier": "gss:E05012464",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clutton & Farmborough",
+                "official_identifier": "gss:E05012465",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Combe Down",
+                "official_identifier": "gss:E05012466",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "High Littleton",
+                "official_identifier": "gss:E05012467",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Keynsham East",
+                "official_identifier": "gss:E05012468",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Keynsham North",
+                "official_identifier": "gss:E05012469",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Keynsham South",
+                "official_identifier": "gss:E05012470",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingsmead",
+                "official_identifier": "gss:E05012471",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lambridge",
+                "official_identifier": "gss:E05012472",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lansdown",
+                "official_identifier": "gss:E05012473",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mendip",
+                "official_identifier": "gss:E05012474",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Midsomer Norton North",
+                "official_identifier": "gss:E05012475",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Midsomer Norton Redfield",
+                "official_identifier": "gss:E05012476",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Moorlands",
+                "official_identifier": "gss:E05012477",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newbridge",
+                "official_identifier": "gss:E05012478",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Odd Down",
+                "official_identifier": "gss:E05012479",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oldfield Park",
+                "official_identifier": "gss:E05012480",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paulton",
+                "official_identifier": "gss:E05012481",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Peasedown",
+                "official_identifier": "gss:E05012482",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Publow & Whitchurch",
+                "official_identifier": "gss:E05012483",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Radstock",
+                "official_identifier": "gss:E05012484",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saltford",
+                "official_identifier": "gss:E05012485",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southdown",
+                "official_identifier": "gss:E05012486",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Timsbury",
+                "official_identifier": "gss:E05012487",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Twerton",
+                "official_identifier": "gss:E05012488",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Walcot",
+                "official_identifier": "gss:E05012489",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westfield",
+                "official_identifier": "gss:E05012490",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westmoreland",
+                "official_identifier": "gss:E05012491",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston",
+                "official_identifier": "gss:E05012492",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Widcombe & Lyncombe",
+                "official_identifier": "gss:E05012493",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Bath and North East Somerset (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Bath and North East Somerset",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +221,11 @@
             "base_url": "https://democracy.bathnes.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.bathnes.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.bathnes.gov.uk",
             "cms_type": "ModernGov"
         }

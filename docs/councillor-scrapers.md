@@ -24,8 +24,29 @@ If this pattern doesn’t work for a council, then the required `run` method can
 be overridden. Run needs to call `self.save_councillor` with the raw scraped
 data for each councillor, and a councillor object, then
 `self.finalize_storage(run_log)` and `self.report()`. Nothing is committed
-until `finalize_storage`, and it refuses a run that found fewer than ten
+until `finalize_storage`, and it refuses a run that found too few
 councillors, so a broken page can't commit a nearly empty council.
+
+### How many councillors is enough
+
+Each council's `metadata.json` records its wards and the seats in each
+(`division_set`), taken from EveryElection by `manage.py metadata update`.
+A run must find at least 80% of those seats (`minimum_share_of_seats`) or it
+fails with `Not many councillors found (16 of 40 seats)` and commits nothing.
+A council with no divisions recorded falls back to a minimum of ten
+(`minimum_councillors`). A run that finds more than 120% of the seats
+(`maximum_share_of_seats`) fails too, with `Too many councillors found
+(123 for 100 seats)`: it has picked up former councillors, another body's
+members, or the same people twice. Nothing is fetched from EveryElection during a
+scrape.
+
+With `-v` or `--report`, a run also prints a ward-by-ward comparison
+(`lgsf/councillors/seats.py`): councillors against seats, distinct wards
+against divisions, wards over or under their seats, and ward values that
+match no division. Lines marked `PROBLEM` mean the scrape shouldn't be
+trusted until someone has looked; lines marked `EXPLAIN` are usually a
+vacancy or an elected mayor. This comparison never fails a run — it is there
+for whoever is fixing the scraper.
 
 ### `HTMLCouncillorScraper`
 

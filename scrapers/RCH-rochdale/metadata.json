@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Balderstone & Kirkholt",
+                "official_identifier": "gss:E05014033",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bamford",
+                "official_identifier": "gss:E05014034",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Castleton",
+                "official_identifier": "gss:E05014035",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Central Rochdale",
+                "official_identifier": "gss:E05014036",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "East Middleton",
+                "official_identifier": "gss:E05014037",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Healey",
+                "official_identifier": "gss:E05014038",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hopwood Hall",
+                "official_identifier": "gss:E05014039",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingsway",
+                "official_identifier": "gss:E05014040",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Littleborough Lakeside",
+                "official_identifier": "gss:E05014041",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Milkstone & Deeplish",
+                "official_identifier": "gss:E05014042",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Milnrow & Newhey",
+                "official_identifier": "gss:E05014043",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Norden",
+                "official_identifier": "gss:E05014044",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "North Heywood",
+                "official_identifier": "gss:E05014045",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "North Middleton",
+                "official_identifier": "gss:E05014046",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Smallbridge & Firgrove",
+                "official_identifier": "gss:E05014047",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "South Middleton",
+                "official_identifier": "gss:E05014048",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Spotland & Falinge",
+                "official_identifier": "gss:E05014049",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wardle, Shore & West Littleborough",
+                "official_identifier": "gss:E05014050",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Heywood",
+                "official_identifier": "gss:E05014051",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Middleton",
+                "official_identifier": "gss:E05014052",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Rochdale (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Rochdale",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://democracy.rochdale.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.rochdale.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.rochdale.gov.uk",
             "cms_type": "ModernGov"
         }

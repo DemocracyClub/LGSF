@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Brunswick & Adelaide",
+                "official_identifier": "gss:E05015398",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central Hove",
+                "official_identifier": "gss:E05015399",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coldean & Stanmer",
+                "official_identifier": "gss:E05015400",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goldsmid",
+                "official_identifier": "gss:E05015401",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hangleton & Knoll",
+                "official_identifier": "gss:E05015402",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hanover & Elm Grove",
+                "official_identifier": "gss:E05015403",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hollingdean & Fiveways",
+                "official_identifier": "gss:E05015404",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kemptown",
+                "official_identifier": "gss:E05015405",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Moulsecoomb & Bevendean",
+                "official_identifier": "gss:E05015406",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Portslade",
+                "official_identifier": "gss:E05015407",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Patcham & Hollingbury",
+                "official_identifier": "gss:E05015408",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Preston Park",
+                "official_identifier": "gss:E05015409",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Queen's Park",
+                "official_identifier": "gss:E05015410",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Regency",
+                "official_identifier": "gss:E05015411",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rottingdean & West Saltdean",
+                "official_identifier": "gss:E05015412",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Round Hill",
+                "official_identifier": "gss:E05015413",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "South Portslade",
+                "official_identifier": "gss:E05015414",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Hill & North Laine",
+                "official_identifier": "gss:E05015415",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westbourne & Poets' Corner",
+                "official_identifier": "gss:E05015416",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westdene & Hove Park",
+                "official_identifier": "gss:E05015417",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitehawk & Marina",
+                "official_identifier": "gss:E05015418",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wish",
+                "official_identifier": "gss:E05015419",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woodingdean",
+                "official_identifier": "gss:E05015420",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Brighton & Hove (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Brighton and Hove",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +161,11 @@
             "base_url": "https://democracy.brighton-hove.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.brighton-hove.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.brighton-hove.gov.uk",
             "cms_type": "ModernGov"
         }

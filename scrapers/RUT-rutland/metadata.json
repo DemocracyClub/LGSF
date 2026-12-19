@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Barleythorpe",
+                "official_identifier": "gss:E05012632",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Braunston & Martinsthorpe",
+                "official_identifier": "gss:E05012633",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cottesmore",
+                "official_identifier": "gss:E05012634",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Exton",
+                "official_identifier": "gss:E05012635",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Greetham",
+                "official_identifier": "gss:E05012636",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ketton",
+                "official_identifier": "gss:E05012637",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Langham",
+                "official_identifier": "gss:E05012638",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lyddington",
+                "official_identifier": "gss:E05012639",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Normanton",
+                "official_identifier": "gss:E05012640",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakham North East",
+                "official_identifier": "gss:E05012641",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakham North West",
+                "official_identifier": "gss:E05012642",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakham South",
+                "official_identifier": "gss:E05012643",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ryhall & Casterton",
+                "official_identifier": "gss:E05012644",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Uppingham",
+                "official_identifier": "gss:E05012645",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whissendine",
+                "official_identifier": "gss:E05012646",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Rutland (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Rutland",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +113,11 @@
             "base_url": "http://rutlandcounty.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://rutlandcounty.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://rutlandcounty.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

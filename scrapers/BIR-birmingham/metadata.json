@@ -1,4 +1,424 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Acocks Green",
+                "official_identifier": "gss:E05011118",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Allens Cross",
+                "official_identifier": "gss:E05011119",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Alum Rock",
+                "official_identifier": "gss:E05011120",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Aston",
+                "official_identifier": "gss:E05011121",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Balsall Heath West",
+                "official_identifier": "gss:E05011122",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bartley Green",
+                "official_identifier": "gss:E05011123",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Billesley",
+                "official_identifier": "gss:E05011124",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Birchfield",
+                "official_identifier": "gss:E05011125",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bordesley & Highgate",
+                "official_identifier": "gss:E05011126",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bordesley Green",
+                "official_identifier": "gss:E05011127",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bournbrook & Selly Park",
+                "official_identifier": "gss:E05011128",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bournville & Cotteridge",
+                "official_identifier": "gss:E05011129",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brandwood & King's Heath",
+                "official_identifier": "gss:E05011130",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bromford & Hodge Hill",
+                "official_identifier": "gss:E05011131",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Castle Vale",
+                "official_identifier": "gss:E05011132",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Druids Heath & Monyhull",
+                "official_identifier": "gss:E05011133",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Edgbaston",
+                "official_identifier": "gss:E05011134",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Erdington",
+                "official_identifier": "gss:E05011135",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Frankley Great Park",
+                "official_identifier": "gss:E05011136",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Garretts Green",
+                "official_identifier": "gss:E05011137",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Glebe Farm & Tile Cross",
+                "official_identifier": "gss:E05011138",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Gravelly Hill",
+                "official_identifier": "gss:E05011139",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hall Green North",
+                "official_identifier": "gss:E05011140",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hall Green South",
+                "official_identifier": "gss:E05011141",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Handsworth",
+                "official_identifier": "gss:E05011142",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Handsworth Wood",
+                "official_identifier": "gss:E05011143",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Harborne",
+                "official_identifier": "gss:E05011144",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heartlands",
+                "official_identifier": "gss:E05011145",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Highter's Heath",
+                "official_identifier": "gss:E05011146",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Holyhead",
+                "official_identifier": "gss:E05011147",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "King's Norton North",
+                "official_identifier": "gss:E05011148",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "King's Norton South",
+                "official_identifier": "gss:E05011149",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingstanding",
+                "official_identifier": "gss:E05011150",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ladywood",
+                "official_identifier": "gss:E05011151",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Longbridge & West Heath",
+                "official_identifier": "gss:E05011152",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lozells",
+                "official_identifier": "gss:E05011153",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Moseley",
+                "official_identifier": "gss:E05011154",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Nechells",
+                "official_identifier": "gss:E05011155",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Newtown",
+                "official_identifier": "gss:E05011156",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "North Edgbaston",
+                "official_identifier": "gss:E05011157",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Northfield",
+                "official_identifier": "gss:E05011158",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Oscott",
+                "official_identifier": "gss:E05011159",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Perry Barr",
+                "official_identifier": "gss:E05011160",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Perry Common",
+                "official_identifier": "gss:E05011161",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pype Hayes",
+                "official_identifier": "gss:E05011162",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Quinton",
+                "official_identifier": "gss:E05011163",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rubery & Rednal",
+                "official_identifier": "gss:E05011164",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shard End",
+                "official_identifier": "gss:E05011165",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sheldon",
+                "official_identifier": "gss:E05011166",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Small Heath",
+                "official_identifier": "gss:E05011167",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Soho & Jewellery Quarter",
+                "official_identifier": "gss:E05011168",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "South Yardley",
+                "official_identifier": "gss:E05011169",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sparkbrook & Balsall Heath East",
+                "official_identifier": "gss:E05011170",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sparkhill",
+                "official_identifier": "gss:E05011171",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stirchley",
+                "official_identifier": "gss:E05011172",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stockland Green",
+                "official_identifier": "gss:E05011173",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Four Oaks",
+                "official_identifier": "gss:E05011174",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Mere Green",
+                "official_identifier": "gss:E05011175",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Reddicap",
+                "official_identifier": "gss:E05011176",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Roughley",
+                "official_identifier": "gss:E05011177",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Trinity",
+                "official_identifier": "gss:E05011178",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Vesey",
+                "official_identifier": "gss:E05011179",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Walmley & Minworth",
+                "official_identifier": "gss:E05011180",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sutton Wylde Green",
+                "official_identifier": "gss:E05011181",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tyseley & Hay Mills",
+                "official_identifier": "gss:E05011182",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ward End",
+                "official_identifier": "gss:E05011183",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Weoley & Selly Oak",
+                "official_identifier": "gss:E05011184",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Yardley East",
+                "official_identifier": "gss:E05011185",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Yardley West & Stechford",
+                "official_identifier": "gss:E05011186",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The City of Birmingham (Electoral Changes) Order 2016",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Birmingham",
         "created": "1986-07-01T00:00:00Z",

@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05014053",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Alibon",
+                "official_identifier": "gss:E05014054",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Barking Riverside",
+                "official_identifier": "gss:E05014055",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Beam",
+                "official_identifier": "gss:E05014056",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Becontree",
+                "official_identifier": "gss:E05014057",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Chadwell Heath",
+                "official_identifier": "gss:E05014058",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Eastbrook & Rush Green",
+                "official_identifier": "gss:E05014059",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Eastbury",
+                "official_identifier": "gss:E05014060",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Gascoigne",
+                "official_identifier": "gss:E05014061",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Goresbrook",
+                "official_identifier": "gss:E05014062",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Heath",
+                "official_identifier": "gss:E05014063",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Longbridge",
+                "official_identifier": "gss:E05014064",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mayesbrook",
+                "official_identifier": "gss:E05014065",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Northbury",
+                "official_identifier": "gss:E05014066",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Parsloes",
+                "official_identifier": "gss:E05014067",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Thames View",
+                "official_identifier": "gss:E05014068",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Valence",
+                "official_identifier": "gss:E05014069",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Village",
+                "official_identifier": "gss:E05014070",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Whalebone",
+                "official_identifier": "gss:E05014071",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Barking and Dagenham (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Barking and Dagenham",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "https://lbbd.moderngov.co.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://lbbd.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://lbbd.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

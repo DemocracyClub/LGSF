@@ -45,6 +45,60 @@ Where a row isn't a councillor — an inline header row, or a neighbouring
 council's members on a shared site — raise `SkipCouncillorException` and the
 loop moves on.
 
+## Checking a scrape against the council's seats
+
+`metadata.json` records each council's wards and how many councillors each
+elects (`division_set`, from EveryElection). A `-v` or `--report` run ends
+with the comparison:
+
+```
+Seats: 48 councillors scraped, 48 seats in EveryElection
+Wards: 17 distinct wards scraped, 16 divisions in EveryElection
+PROBLEM: 17 distinct wards scraped but the council has 16 divisions
+EXPLAIN: ward values that match no division: 'No Ward'
+EXPLAIN: fewer councillors than seats in: 'Westgate' (2 of 3)
+```
+
+**A scraper is not fixed while this shows a `PROBLEM` or an `EXPLAIN` you
+haven't accounted for.** A run that finds fewer than 80% of the seats, or
+more than 120%, fails outright (`Not many councillors found (16 of 40 seats)`,
+`Too many councillors found (123 for 100 seats)`). Everything in between
+still runs, so the judgement is yours:
+
+- `PROBLEM` — the count is far out, the number of distinct wards differs from
+  the number of divisions, or a ward holds more councillors than it has seats.
+  Fix the scraper, or show from the council's site why the data is right.
+- `EXPLAIN` — probably innocent. Find the reason and say what it is.
+- `OK` — every seat in every ward is accounted for.
+
+Work out which each difference is from the council's own site, not by
+guessing:
+
+| What the check shows | Usually | Confirm by |
+| --- | --- | --- |
+| A ward one short; total one short | A vacancy | The ward's page or the councillor list saying "vacant", or a by-election notice |
+| A division with no councillor at all | Every seat vacant (single-seat wards), or the scraper skips that ward | Opening that ward on the site |
+| One extra person in `No Ward`, `All`, `Citywide` | An elected mayor — fine | Their page naming them as mayor |
+| Someone in `No Ward` **and** a ward one short | A councillor whose ward the scraper failed to read — a bug | Their page; fix the ward |
+| A ward over its seats, another one short | Someone filed under the wrong ward, or a former councillor still listed | Both wards on the site |
+| Many extra people | Former councillors, aldermen, co-opted or parish members, or duplicates from an unstable `identifier` | The list page; skip them with `SkipCouncillorException` |
+| Most ward values match no division | Wrong council, or new boundaries | The council name on the page; when the wards last changed |
+| A few ward values match no division | The council spells it differently, or EveryElection has a typo | Compare the two names |
+
+Matching already allows for how councils write names ("Ward 3 - X",
+"X Ward", "&" for "and"), so a ward value that still matches nothing is worth
+reading closely.
+
+If the council's site and EveryElection genuinely disagree — new boundaries
+the site hasn't caught up with, or the reverse — leave the scraper alone and
+report the disagreement. Never bend a scraper to make the numbers agree.
+
+Put the `Seats:` and `Wards:` lines in the PR, with the explanation for each
+`PROBLEM` and `EXPLAIN` line.
+
+"Seats: no divisions recorded" means the metadata lacks them: run
+`uv run python manage.py metadata update --council ABC`.
+
 ## When a council moves CMS
 
 A name resolution failure, or a 404 on a `base_url` that used to work, usually

@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Anchorsholme",
+                "official_identifier": "gss:E05015186",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bispham",
+                "official_identifier": "gss:E05015187",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bloomfield",
+                "official_identifier": "gss:E05015188",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brunswick",
+                "official_identifier": "gss:E05015189",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Claremont",
+                "official_identifier": "gss:E05015190",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton",
+                "official_identifier": "gss:E05015191",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Greenlands",
+                "official_identifier": "gss:E05015192",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hawes Side",
+                "official_identifier": "gss:E05015193",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Highfield",
+                "official_identifier": "gss:E05015194",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ingthorpe",
+                "official_identifier": "gss:E05015195",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Layton",
+                "official_identifier": "gss:E05015196",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marton",
+                "official_identifier": "gss:E05015197",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Norbreck",
+                "official_identifier": "gss:E05015198",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Park",
+                "official_identifier": "gss:E05015199",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Squires Gate",
+                "official_identifier": "gss:E05015200",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stanley",
+                "official_identifier": "gss:E05015201",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Talbot",
+                "official_identifier": "gss:E05015202",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tyldesley",
+                "official_identifier": "gss:E05015203",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Victoria",
+                "official_identifier": "gss:E05015204",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Warbreck",
+                "official_identifier": "gss:E05015205",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Waterloo",
+                "official_identifier": "gss:E05015206",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Blackpool (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Blackpool",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "http://democracy.blackpool.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.blackpool.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.blackpool.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Barnes",
+                "official_identifier": "gss:E05013774",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Sheen",
+                "official_identifier": "gss:E05013775",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fulwell & Hampton Hill",
+                "official_identifier": "gss:E05013776",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Ham, Petersham & Richmond Riverside",
+                "official_identifier": "gss:E05013777",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hampton",
+                "official_identifier": "gss:E05013778",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hampton North",
+                "official_identifier": "gss:E05013779",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hampton Wick & South Teddington",
+                "official_identifier": "gss:E05013780",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Heathfield",
+                "official_identifier": "gss:E05013781",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kew",
+                "official_identifier": "gss:E05013782",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mortlake & Barnes Common",
+                "official_identifier": "gss:E05013783",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "North Richmond",
+                "official_identifier": "gss:E05013784",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Richmond",
+                "official_identifier": "gss:E05013786",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Twickenham",
+                "official_identifier": "gss:E05013787",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Margarets & North Twickenham",
+                "official_identifier": "gss:E05013785",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Teddington",
+                "official_identifier": "gss:E05013788",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Twickenham Riverside",
+                "official_identifier": "gss:E05013789",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Twickenham",
+                "official_identifier": "gss:E05013790",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Whitton",
+                "official_identifier": "gss:E05013791",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Richmond upon Thames (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Richmond upon Thames",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://cabnet.richmond.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cabnet.richmond.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cabnet.richmond.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bicknacre and East and West Hanningfield",
+                "official_identifier": "gss:E05004096",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boreham and The Leighs",
+                "official_identifier": "gss:E05004097",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broomfield and The Walthams",
+                "official_identifier": "gss:E05004098",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chelmer Village and Beaulieu Park",
+                "official_identifier": "gss:E05004099",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chelmsford Rural West",
+                "official_identifier": "gss:E05004100",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Galleywood",
+                "official_identifier": "gss:E05004101",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Goat Hall",
+                "official_identifier": "gss:E05015470",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Baddow East",
+                "official_identifier": "gss:E05015471",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Baddow West",
+                "official_identifier": "gss:E05015472",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Baddow, Danbury and Sandon",
+                "official_identifier": "gss:E05004105",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marconi",
+                "official_identifier": "gss:E05004106",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moulsham Lodge",
+                "official_identifier": "gss:E05004108",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moulsham and Central",
+                "official_identifier": "gss:E05015473",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Patching Hall",
+                "official_identifier": "gss:E05004109",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rettendon and Runwell",
+                "official_identifier": "gss:E05004110",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Hanningfield, Stock and Margaretting",
+                "official_identifier": "gss:E05004112",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Woodham-Chetwood and Collingwood",
+                "official_identifier": "gss:E05004113",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Woodham-Elmwood and Woodville",
+                "official_identifier": "gss:E05004114",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Springfield North",
+                "official_identifier": "gss:E05004115",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Andrews",
+                "official_identifier": "gss:E05004111",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Lawns",
+                "official_identifier": "gss:E05004116",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trinity",
+                "official_identifier": "gss:E05004117",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waterhouse Farm",
+                "official_identifier": "gss:E05004118",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Writtle",
+                "official_identifier": "gss:E05004119",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Chelmsford (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Chelmsford",
         "created": "1974-04-01T00:00:00Z",

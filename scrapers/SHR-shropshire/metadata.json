@@ -1,4 +1,442 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Abbey",
+                "official_identifier": "gss:E05016011",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Albrighton",
+                "official_identifier": "gss:E05016012",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bagley",
+                "official_identifier": "gss:E05016013",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Battlefield",
+                "official_identifier": "gss:E05016014",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bayston Hill",
+                "official_identifier": "gss:E05016015",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Belle Vue",
+                "official_identifier": "gss:E05016016",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bicton Heath",
+                "official_identifier": "gss:E05016017",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bishop's Castle",
+                "official_identifier": "gss:E05016018",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgnorth Castle",
+                "official_identifier": "gss:E05016019",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgnorth East",
+                "official_identifier": "gss:E05016020",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgnorth South & Alveley",
+                "official_identifier": "gss:E05016021",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgnorth West & Tasley",
+                "official_identifier": "gss:E05016022",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Broseley",
+                "official_identifier": "gss:E05016023",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brown Clee",
+                "official_identifier": "gss:E05016024",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Burnell",
+                "official_identifier": "gss:E05016025",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Castlefields & Ditherington",
+                "official_identifier": "gss:E05016026",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cheswardine",
+                "official_identifier": "gss:E05016027",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chirbury & Worthen",
+                "official_identifier": "gss:E05016028",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Claverley & Worfield",
+                "official_identifier": "gss:E05016029",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Clee",
+                "official_identifier": "gss:E05016030",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cleobury Mortimer",
+                "official_identifier": "gss:E05016031",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Clun",
+                "official_identifier": "gss:E05016032",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Column & Sutton",
+                "official_identifier": "gss:E05016033",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Copthorne",
+                "official_identifier": "gss:E05016034",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Corvedale",
+                "official_identifier": "gss:E05016035",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Craven Arms",
+                "official_identifier": "gss:E05016036",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ellesmere Urban",
+                "official_identifier": "gss:E05016037",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Harlescott",
+                "official_identifier": "gss:E05016038",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Highley",
+                "official_identifier": "gss:E05016039",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hodnet",
+                "official_identifier": "gss:E05016040",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanymynech",
+                "official_identifier": "gss:E05016041",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Longden",
+                "official_identifier": "gss:E05016042",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Loton",
+                "official_identifier": "gss:E05016043",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ludlow East",
+                "official_identifier": "gss:E05016044",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ludlow North",
+                "official_identifier": "gss:E05016045",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ludlow South",
+                "official_identifier": "gss:E05016046",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Market Drayton East & Rural",
+                "official_identifier": "gss:E05016047",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Market Drayton North",
+                "official_identifier": "gss:E05016048",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Market Drayton South",
+                "official_identifier": "gss:E05016049",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Meole",
+                "official_identifier": "gss:E05016050",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Monkmoor",
+                "official_identifier": "gss:E05016051",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Much Wenlock",
+                "official_identifier": "gss:E05016052",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oswestry North",
+                "official_identifier": "gss:E05016053",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oswestry North East",
+                "official_identifier": "gss:E05016054",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oswestry South",
+                "official_identifier": "gss:E05016055",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oswestry South East",
+                "official_identifier": "gss:E05016056",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oteley & Reabrook",
+                "official_identifier": "gss:E05016057",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Porthill",
+                "official_identifier": "gss:E05016058",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Prees",
+                "official_identifier": "gss:E05016059",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Quarry & Coton Hill",
+                "official_identifier": "gss:E05016060",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Radbrook",
+                "official_identifier": "gss:E05016061",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rea Valley",
+                "official_identifier": "gss:E05016062",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ruyton & Baschurch",
+                "official_identifier": "gss:E05016063",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Selattyn & Gobowen",
+                "official_identifier": "gss:E05016064",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Severn Valley",
+                "official_identifier": "gss:E05016065",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shawbury",
+                "official_identifier": "gss:E05016066",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shifnal North",
+                "official_identifier": "gss:E05016067",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shifnal Rural",
+                "official_identifier": "gss:E05016068",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shifnal South",
+                "official_identifier": "gss:E05016069",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Martin's",
+                "official_identifier": "gss:E05016070",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Oswald",
+                "official_identifier": "gss:E05016071",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stottesdon, Kinlet & Hopton Wafers",
+                "official_identifier": "gss:E05016072",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sundorne & Old Heath",
+                "official_identifier": "gss:E05016073",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tern",
+                "official_identifier": "gss:E05016074",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "The Meres",
+                "official_identifier": "gss:E05016075",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "The Strettons",
+                "official_identifier": "gss:E05016076",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Underdale",
+                "official_identifier": "gss:E05016077",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wem",
+                "official_identifier": "gss:E05016078",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitchurch North",
+                "official_identifier": "gss:E05016079",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitchurch South",
+                "official_identifier": "gss:E05016080",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitchurch West",
+                "official_identifier": "gss:E05016081",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whittington",
+                "official_identifier": "gss:E05016082",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Shropshire (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Shropshire",
         "created": "2009-04-01T00:00:00Z",
@@ -17,11 +455,11 @@
             "base_url": "https://shropshire.gov.uk/committee-services/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://shropshire.gov.uk/committee-services",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://shropshire.gov.uk/committee-services",
             "cms_type": "ModernGov"
         }

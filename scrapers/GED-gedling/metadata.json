@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bestwood St Albans",
+                "official_identifier": "gss:E05009689",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Calverton",
+                "official_identifier": "gss:E05009690",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carlton",
+                "official_identifier": "gss:E05009691",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carlton Hill",
+                "official_identifier": "gss:E05009692",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cavendish",
+                "official_identifier": "gss:E05009693",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Colwick",
+                "official_identifier": "gss:E05009694",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coppice",
+                "official_identifier": "gss:E05009695",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Daybrook",
+                "official_identifier": "gss:E05009696",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dumbles",
+                "official_identifier": "gss:E05009697",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ernehale",
+                "official_identifier": "gss:E05009698",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gedling",
+                "official_identifier": "gss:E05009699",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Netherfield",
+                "official_identifier": "gss:E05009700",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newstead Abbey",
+                "official_identifier": "gss:E05009701",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Phoenix",
+                "official_identifier": "gss:E05009702",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Plains",
+                "official_identifier": "gss:E05009703",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Porchester",
+                "official_identifier": "gss:E05009704",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Redhill",
+                "official_identifier": "gss:E05009705",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trent Valley",
+                "official_identifier": "gss:E05009706",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodthorpe",
+                "official_identifier": "gss:E05009707",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Gedling",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "https://democracy.gedling.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.gedling.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.gedling.gov.uk",
             "cms_type": "ModernGov"
         }

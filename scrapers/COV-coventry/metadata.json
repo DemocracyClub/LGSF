@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Bablake",
+                "official_identifier": "gss:E05016398",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Binley & Willenhall",
+                "official_identifier": "gss:E05016399",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cheylesmore",
+                "official_identifier": "gss:E05016400",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Earlsdon",
+                "official_identifier": "gss:E05016401",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Foleshill",
+                "official_identifier": "gss:E05016402",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Henley",
+                "official_identifier": "gss:E05016403",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Holbrooks",
+                "official_identifier": "gss:E05016404",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Longford",
+                "official_identifier": "gss:E05016405",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lower Stoke",
+                "official_identifier": "gss:E05016406",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Radford",
+                "official_identifier": "gss:E05016407",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sherbourne",
+                "official_identifier": "gss:E05016408",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Michael's",
+                "official_identifier": "gss:E05016409",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tile Hill & Canley",
+                "official_identifier": "gss:E05016410",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Upper Stoke",
+                "official_identifier": "gss:E05016411",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wainbody",
+                "official_identifier": "gss:E05016412",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whoberley",
+                "official_identifier": "gss:E05016413",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Woodlands",
+                "official_identifier": "gss:E05016414",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wyken",
+                "official_identifier": "gss:E05016415",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Coventry (Electoral Changes) Order 2024",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Coventry",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://edemocracy.coventry.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://edemocracy.coventry.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://edemocracy.coventry.gov.uk",
             "cms_type": "ModernGov"
         }

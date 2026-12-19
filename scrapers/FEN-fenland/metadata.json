@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Chatteris North & Manea",
+                "official_identifier": "gss:E05015421",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chatteris South",
+                "official_identifier": "gss:E05015422",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Doddington & Wimblington",
+                "official_identifier": "gss:E05015423",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elm & Christchurch",
+                "official_identifier": "gss:E05015424",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leverington & Wisbech Rural",
+                "official_identifier": "gss:E05015425",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "March East",
+                "official_identifier": "gss:E05015426",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "March North",
+                "official_identifier": "gss:E05015427",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "March South",
+                "official_identifier": "gss:E05015428",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "March West & Benwick",
+                "official_identifier": "gss:E05015429",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Parson Drove & Wisbech St Mary",
+                "official_identifier": "gss:E05015430",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittlesey East & Villages",
+                "official_identifier": "gss:E05015431",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittlesey Lattersey",
+                "official_identifier": "gss:E05015432",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittlesey North West",
+                "official_identifier": "gss:E05015433",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittlesey South",
+                "official_identifier": "gss:E05015434",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wisbech North",
+                "official_identifier": "gss:E05015435",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wisbech Riverside",
+                "official_identifier": "gss:E05015436",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wisbech South",
+                "official_identifier": "gss:E05015437",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wisbech Walsoken & Waterlees",
+                "official_identifier": "gss:E05015438",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Fenland (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Fenland",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://www.fenland.gov.uk/localgov/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://www.fenland.gov.uk/localgov",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://www.fenland.gov.uk/localgov",
             "cms_type": "ModernGov"
         }

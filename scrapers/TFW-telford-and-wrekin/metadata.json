@@ -1,4 +1,202 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Admaston & Bratton",
+                "official_identifier": "gss:E05015207",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Apley Castle",
+                "official_identifier": "gss:E05015208",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Arleston & College",
+                "official_identifier": "gss:E05015209",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brookside",
+                "official_identifier": "gss:E05015210",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Church Aston & Lilleshall",
+                "official_identifier": "gss:E05015211",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dawley & Aqueduct",
+                "official_identifier": "gss:E05015212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Donnington",
+                "official_identifier": "gss:E05015213",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Edgmond",
+                "official_identifier": "gss:E05015214",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ercall",
+                "official_identifier": "gss:E05015215",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ercall Magna",
+                "official_identifier": "gss:E05015216",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hadley & Leegomery",
+                "official_identifier": "gss:E05015217",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haygate & Park",
+                "official_identifier": "gss:E05015218",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Horsehay & Lightmoor",
+                "official_identifier": "gss:E05015219",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ironbridge Gorge",
+                "official_identifier": "gss:E05015220",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ketley",
+                "official_identifier": "gss:E05015221",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lawley",
+                "official_identifier": "gss:E05015222",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Madeley & Sutton Hill",
+                "official_identifier": "gss:E05015223",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Malinslee & Dawley Bank",
+                "official_identifier": "gss:E05015224",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Muxton",
+                "official_identifier": "gss:E05015225",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newport East",
+                "official_identifier": "gss:E05015226",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newport North",
+                "official_identifier": "gss:E05015227",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newport South",
+                "official_identifier": "gss:E05015228",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newport West",
+                "official_identifier": "gss:E05015229",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakengates & Ketley Bank",
+                "official_identifier": "gss:E05015230",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Overdale & The Rock",
+                "official_identifier": "gss:E05015231",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Priorslee",
+                "official_identifier": "gss:E05015232",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shawbirch & Dothill",
+                "official_identifier": "gss:E05015233",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Georges",
+                "official_identifier": "gss:E05015234",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "The Nedge",
+                "official_identifier": "gss:E05015235",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woodside",
+                "official_identifier": "gss:E05015236",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wrockwardine",
+                "official_identifier": "gss:E05015237",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wrockwardine Wood & Trench",
+                "official_identifier": "gss:E05015238",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Telford & Wrekin (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Telford and Wrekin",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +215,11 @@
             "base_url": "http://democracy.telford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.telford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.telford.gov.uk",
             "cms_type": "ModernGov"
         }

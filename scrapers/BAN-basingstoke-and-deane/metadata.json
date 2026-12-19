@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Basing & Upton Grey",
+                "official_identifier": "gss:E05013078",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bramley",
+                "official_identifier": "gss:E05013079",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brighton Hill",
+                "official_identifier": "gss:E05013080",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brookvale & Kings Furlong",
+                "official_identifier": "gss:E05013081",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chineham",
+                "official_identifier": "gss:E05013082",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastrop & Grove",
+                "official_identifier": "gss:E05013083",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Evingar",
+                "official_identifier": "gss:E05013084",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatch Warren & Beggarwood",
+                "official_identifier": "gss:E05013085",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kempshott & Buckskin",
+                "official_identifier": "gss:E05013086",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Norden",
+                "official_identifier": "gss:E05013087",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oakley & The Candovers",
+                "official_identifier": "gss:E05013088",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Popley",
+                "official_identifier": "gss:E05013089",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sherborne St John & Rooksdown",
+                "official_identifier": "gss:E05013090",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Ham",
+                "official_identifier": "gss:E05013091",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tadley & Pamber",
+                "official_identifier": "gss:E05013092",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tadley North, Kingsclere & Baughurst",
+                "official_identifier": "gss:E05013093",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitchurch, Overton & Laverstoke",
+                "official_identifier": "gss:E05013094",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Winklebury & Manydown",
+                "official_identifier": "gss:E05013095",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Basingstoke and Deane (Electoral Changes) Order 2019",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Basingstoke and Deane",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://democracy.basingstoke.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.basingstoke.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.basingstoke.gov.uk",
             "cms_type": "ModernGov"
         }

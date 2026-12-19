@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Asfordby",
+                "official_identifier": "gss:E05005495",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bottesford",
+                "official_identifier": "gss:E05005496",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Croxton Kerrial",
+                "official_identifier": "gss:E05005497",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Frisby-on-the-Wreake",
+                "official_identifier": "gss:E05005498",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gaddesby",
+                "official_identifier": "gss:E05005499",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Long Clawson and Stathern",
+                "official_identifier": "gss:E05005500",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton Craven",
+                "official_identifier": "gss:E05005501",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton Dorian",
+                "official_identifier": "gss:E05005502",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton Egerton",
+                "official_identifier": "gss:E05005503",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton Newport",
+                "official_identifier": "gss:E05005504",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton Sysonby",
+                "official_identifier": "gss:E05005505",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton Warwick",
+                "official_identifier": "gss:E05005506",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Dalby",
+                "official_identifier": "gss:E05005507",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Somerby",
+                "official_identifier": "gss:E05005508",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waltham-on-the-Wolds",
+                "official_identifier": "gss:E05005509",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wymondham",
+                "official_identifier": "gss:E05005510",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Melton",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://democracy.melton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.melton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.melton.gov.uk",
             "cms_type": "ModernGov"
         }

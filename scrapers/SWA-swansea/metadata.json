@@ -1,4 +1,203 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Bishopston",
+                "official_identifier": "gss:W05001039",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "B\u00f4n-y-maen",
+                "official_identifier": "gss:W05001040",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Castle",
+                "official_identifier": "gss:W05001041",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Clydach",
+                "official_identifier": "gss:W05001042",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cockett",
+                "official_identifier": "gss:W05001043",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwmbwrla",
+                "official_identifier": "gss:W05001044",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dunvant and Killay",
+                "official_identifier": "gss:W05001045",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Fairwood",
+                "official_identifier": "gss:W05001046",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gorseinon and Penyrheol",
+                "official_identifier": "gss:W05001047",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gower",
+                "official_identifier": "gss:W05001048",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gowerton",
+                "official_identifier": "gss:W05001049",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Landore",
+                "official_identifier": "gss:W05001050",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangyfelach",
+                "official_identifier": "gss:W05001051",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llansamlet",
+                "official_identifier": "gss:W05001052",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llwchwr",
+                "official_identifier": "gss:W05001053",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mayals",
+                "official_identifier": "gss:W05001054",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Morriston",
+                "official_identifier": "gss:W05001055",
+                "seats_total": 5
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mumbles",
+                "official_identifier": "gss:W05001056",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mynydd-bach",
+                "official_identifier": "gss:W05001057",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen-clawdd",
+                "official_identifier": "gss:W05001058",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penderry",
+                "official_identifier": "gss:W05001059",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penllergaer",
+                "official_identifier": "gss:W05001060",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pennard",
+                "official_identifier": "gss:W05001061",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontarddulais",
+                "official_identifier": "gss:W05001062",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontlliw and Tircoed",
+                "official_identifier": "gss:W05001063",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sketty",
+                "official_identifier": "gss:W05001064",
+                "seats_total": 5
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Thomas",
+                "official_identifier": "gss:W05001065",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Townhill",
+                "official_identifier": "gss:W05001066",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Uplands",
+                "official_identifier": "gss:W05001067",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Waterfront",
+                "official_identifier": "gss:W05001068",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Waunarlwydd",
+                "official_identifier": "gss:W05001069",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "West Cross",
+                "official_identifier": "gss:W05001070",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The City and County of Swansea (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Swansea",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +216,11 @@
             "base_url": "https://democracy.swansea.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.swansea.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.swansea.gov.uk",
             "cms_type": "ModernGov"
         }

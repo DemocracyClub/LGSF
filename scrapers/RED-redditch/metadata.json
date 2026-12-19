@@ -1,4 +1,64 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Astwood Bank & Feckenham",
+                "official_identifier": "gss:E05015615",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Batchley & Brockhill",
+                "official_identifier": "gss:E05015616",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central",
+                "official_identifier": "gss:E05015617",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greenlands & Lakeside",
+                "official_identifier": "gss:E05015618",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Headless Cross & Oakenshaw",
+                "official_identifier": "gss:E05015619",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Matchborough & Woodrow",
+                "official_identifier": "gss:E05015620",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North",
+                "official_identifier": "gss:E05015621",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Webheath & Callow Hill",
+                "official_identifier": "gss:E05015622",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Winyates",
+                "official_identifier": "gss:E05015623",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Redditch (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Redditch",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +77,11 @@
             "base_url": "http://moderngovwebpublic.redditchbc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngovwebpublic.redditchbc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngovwebpublic.redditchbc.gov.uk",
             "cms_type": "ModernGov"
         }

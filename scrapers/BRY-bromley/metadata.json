@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Beckenham Town & Copers Cope",
+                "official_identifier": "gss:E05013987",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bickley & Sundridge",
+                "official_identifier": "gss:E05013988",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Biggin Hill",
+                "official_identifier": "gss:E05013989",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bromley Common & Holwood",
+                "official_identifier": "gss:E05013990",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bromley Town",
+                "official_identifier": "gss:E05013991",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Chelsfield",
+                "official_identifier": "gss:E05013992",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Chislehurst",
+                "official_identifier": "gss:E05013993",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clock House",
+                "official_identifier": "gss:E05013994",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Crystal Palace & Anerley",
+                "official_identifier": "gss:E05013995",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Darwin",
+                "official_identifier": "gss:E05013996",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Farnborough & Crofton",
+                "official_identifier": "gss:E05013997",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hayes & Coney Hall",
+                "official_identifier": "gss:E05013998",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kelsey & Eden Park",
+                "official_identifier": "gss:E05013999",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mottingham",
+                "official_identifier": "gss:E05014000",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Orpington",
+                "official_identifier": "gss:E05014001",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Penge & Cator",
+                "official_identifier": "gss:E05014002",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Petts Wood & Knoll",
+                "official_identifier": "gss:E05014003",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Plaistow",
+                "official_identifier": "gss:E05014004",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Shortlands & Park Langley",
+                "official_identifier": "gss:E05014005",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Mary Cray",
+                "official_identifier": "gss:E05014006",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Paul's Cray",
+                "official_identifier": "gss:E05014007",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Wickham",
+                "official_identifier": "gss:E05014008",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Bromley (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Bromley",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://cds.bromley.gov.uk/mgMemberIndex.aspx?FN=ALPHA&VW=LIST&PIC=0",
             "cms_type": "Custom HTML"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cds.bromley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cds.bromley.gov.uk",
             "cms_type": "ModernGov"
         }

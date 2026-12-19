@@ -1,4 +1,184 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Alyn Valley",
+                "official_identifier": "gss:W05001332",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bodelwyddan",
+                "official_identifier": "gss:W05001333",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Denbigh Caledfryn Henllan",
+                "official_identifier": "gss:W05001334",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Denbigh Lower",
+                "official_identifier": "gss:W05001335",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dyserth",
+                "official_identifier": "gss:W05001336",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Edeirnion",
+                "official_identifier": "gss:W05001337",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Efenechdyd",
+                "official_identifier": "gss:W05001338",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandyrnog",
+                "official_identifier": "gss:W05001339",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfair Dyffryn Clwyd Gwyddelwern",
+                "official_identifier": "gss:W05001340",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangollen",
+                "official_identifier": "gss:W05001341",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanrhaeadr-yng-Nghinmeirch",
+                "official_identifier": "gss:W05001342",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Moel Famau",
+                "official_identifier": "gss:W05001343",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Prestatyn Central",
+                "official_identifier": "gss:W05001344",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Prestatyn East",
+                "official_identifier": "gss:W05001345",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Prestatyn Meliden",
+                "official_identifier": "gss:W05001346",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Prestatyn North",
+                "official_identifier": "gss:W05001347",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Prestatyn South West",
+                "official_identifier": "gss:W05001348",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhuddlan",
+                "official_identifier": "gss:W05001349",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhyl East",
+                "official_identifier": "gss:W05001350",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhyl South",
+                "official_identifier": "gss:W05001351",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhyl South West",
+                "official_identifier": "gss:W05001352",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhyl Trellewelyn",
+                "official_identifier": "gss:W05001353",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhyl T\u0177 Newydd",
+                "official_identifier": "gss:W05001354",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhyl West",
+                "official_identifier": "gss:W05001355",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ruthin",
+                "official_identifier": "gss:W05001356",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Asaph East",
+                "official_identifier": "gss:W05001357",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Asaph West",
+                "official_identifier": "gss:W05001358",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trefnant",
+                "official_identifier": "gss:W05001359",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tremeirchion",
+                "official_identifier": "gss:W05001360",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The County of Denbighshire (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Denbighshire",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +197,11 @@
             "base_url": "https://moderngov.denbighshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.denbighshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.denbighshire.gov.uk",
             "cms_type": "ModernGov"
         }

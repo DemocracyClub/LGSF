@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Barnfield",
+                "official_identifier": "gss:E05014735",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Beech Hill",
+                "official_identifier": "gss:E05014736",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Biscot",
+                "official_identifier": "gss:E05014737",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bramingham",
+                "official_identifier": "gss:E05014738",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central",
+                "official_identifier": "gss:E05014739",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Challney",
+                "official_identifier": "gss:E05014740",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dallow",
+                "official_identifier": "gss:E05014741",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farley",
+                "official_identifier": "gss:E05014742",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "High Town",
+                "official_identifier": "gss:E05014743",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leagrave",
+                "official_identifier": "gss:E05014744",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lewsey",
+                "official_identifier": "gss:E05014745",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northwell",
+                "official_identifier": "gss:E05014746",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Poets",
+                "official_identifier": "gss:E05014747",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Round Green",
+                "official_identifier": "gss:E05014748",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saints",
+                "official_identifier": "gss:E05014749",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "South",
+                "official_identifier": "gss:E05014750",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stopsley",
+                "official_identifier": "gss:E05014751",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sundon Park",
+                "official_identifier": "gss:E05014752",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Vauxhall",
+                "official_identifier": "gss:E05014753",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wigmore",
+                "official_identifier": "gss:E05014754",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Luton (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Luton",
         "created": "1997-04-01T00:00:00Z",

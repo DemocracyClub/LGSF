@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Cranbrook, Sissinghurst & Frittenden",
+                "official_identifier": "gss:E05015803",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Culverden",
+                "official_identifier": "gss:E05015804",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hawkhurst, Sandhurst & Benenden",
+                "official_identifier": "gss:E05015806",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "High Brooms",
+                "official_identifier": "gss:E05015807",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Paddock Wood",
+                "official_identifier": "gss:E05015808",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pantiles",
+                "official_identifier": "gss:E05015809",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park",
+                "official_identifier": "gss:E05015810",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pembury & Capel",
+                "official_identifier": "gss:E05015811",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural Tunbridge Wells",
+                "official_identifier": "gss:E05015805",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rusthall & Speldhurst",
+                "official_identifier": "gss:E05015812",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sherwood",
+                "official_identifier": "gss:E05015813",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southborough & Bidborough",
+                "official_identifier": "gss:E05015814",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St James'",
+                "official_identifier": "gss:E05015815",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St John's",
+                "official_identifier": "gss:E05015816",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Tunbridge Wells (Electoral Changes) Order 2024",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Tunbridge Wells",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://democracy.tunbridgewells.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.tunbridgewells.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.tunbridgewells.gov.uk",
             "cms_type": "ModernGov"
         }

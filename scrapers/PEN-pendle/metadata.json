@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Barnoldswick",
+                "official_identifier": "gss:E05015546",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barrowford & Pendleside",
+                "official_identifier": "gss:E05013201",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boulsworth & Foulridge",
+                "official_identifier": "gss:E05013202",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bradley",
+                "official_identifier": "gss:E05013203",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brierfield East & Clover Hill",
+                "official_identifier": "gss:E05013204",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brierfield West & Reedley",
+                "official_identifier": "gss:E05013205",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Earby & Coates",
+                "official_identifier": "gss:E05015547",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fence & Higham",
+                "official_identifier": "gss:E05013207",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marsden & Southfield",
+                "official_identifier": "gss:E05013208",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Vivary Bridge",
+                "official_identifier": "gss:E05013209",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waterside & Horsfield",
+                "official_identifier": "gss:E05013210",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitefield & Walverden",
+                "official_identifier": "gss:E05013211",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Pendle (Electoral Changes) Order 2020",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Pendle",
         "created": "1974-04-01T00:00:00Z",

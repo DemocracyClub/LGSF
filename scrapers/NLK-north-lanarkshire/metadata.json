@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Airdrie Central",
+                "official_identifier": "gss:S13003050",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Airdrie North",
+                "official_identifier": "gss:S13003049",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Airdrie South",
+                "official_identifier": "gss:S13003053",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bellshill",
+                "official_identifier": "gss:S13003056",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coatbridge North",
+                "official_identifier": "gss:S13003048",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coatbridge South",
+                "official_identifier": "gss:S13003052",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coatbridge West",
+                "official_identifier": "gss:S13003051",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cumbernauld East",
+                "official_identifier": "gss:S13003045",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cumbernauld North",
+                "official_identifier": "gss:S13003043",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cumbernauld South",
+                "official_identifier": "gss:S13003044",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fortissat",
+                "official_identifier": "gss:S13003054",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gartcosh, Glenboig and Moodiesburn",
+                "official_identifier": "gss:S13003047",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kilsyth",
+                "official_identifier": "gss:S13003042",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mossend and Holytown",
+                "official_identifier": "gss:S13003057",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Motherwell North",
+                "official_identifier": "gss:S13003059",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Motherwell South East and Ravenscraig",
+                "official_identifier": "gss:S13003060",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Motherwell West",
+                "official_identifier": "gss:S13003058",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Murdostoun",
+                "official_identifier": "gss:S13003061",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stepps, Chryston and Muirhead",
+                "official_identifier": "gss:S13003134",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thorniewood",
+                "official_identifier": "gss:S13003055",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wishaw",
+                "official_identifier": "gss:S13003062",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Glasgow and North Lanarkshire Boundaries Amendment Order 2018",
+        "start_date": "2019-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "North Lanarkshire",
         "created": "1996-04-01T00:00:00Z",

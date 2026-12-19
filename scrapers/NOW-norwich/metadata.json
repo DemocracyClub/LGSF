@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bowthorpe",
+                "official_identifier": "gss:E05012901",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Catton Grove",
+                "official_identifier": "gss:E05012902",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crome",
+                "official_identifier": "gss:E05012903",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eaton",
+                "official_identifier": "gss:E05012904",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lakenham",
+                "official_identifier": "gss:E05012905",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mancroft",
+                "official_identifier": "gss:E05012906",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mile Cross",
+                "official_identifier": "gss:E05012907",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nelson",
+                "official_identifier": "gss:E05012908",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sewell",
+                "official_identifier": "gss:E05012909",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thorpe Hamlet",
+                "official_identifier": "gss:E05012910",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town Close",
+                "official_identifier": "gss:E05012911",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "University",
+                "official_identifier": "gss:E05012912",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wensum",
+                "official_identifier": "gss:E05012913",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Norwich (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Norwich",
         "created": "1974-04-01T00:00:00Z",

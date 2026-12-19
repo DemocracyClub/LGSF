@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bagshot",
+                "official_identifier": "gss:E05012026",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bisley & West End",
+                "official_identifier": "gss:E05012027",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Frimley",
+                "official_identifier": "gss:E05012028",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Frimley Green",
+                "official_identifier": "gss:E05012029",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heatherside",
+                "official_identifier": "gss:E05012030",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lightwater",
+                "official_identifier": "gss:E05012031",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mytchett & Deepcut",
+                "official_identifier": "gss:E05012032",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Dean",
+                "official_identifier": "gss:E05012033",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Parkside",
+                "official_identifier": "gss:E05012034",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Michaels",
+                "official_identifier": "gss:E05012035",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Pauls",
+                "official_identifier": "gss:E05012036",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town",
+                "official_identifier": "gss:E05012037",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watchetts",
+                "official_identifier": "gss:E05012038",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Windlesham & Chobham",
+                "official_identifier": "gss:E05012039",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Surrey Heath (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Surrey Heath",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +109,11 @@
             "base_url": "http://surreyheath.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://surreyheath.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://surreyheath.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

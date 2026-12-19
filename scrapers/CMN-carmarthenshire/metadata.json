@@ -1,4 +1,317 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Abergwili",
+                "official_identifier": "gss:W05001177",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ammanford",
+                "official_identifier": "gss:W05001178",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Betws",
+                "official_identifier": "gss:W05001179",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bigyn",
+                "official_identifier": "gss:W05001180",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Burry Port",
+                "official_identifier": "gss:W05001181",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bynea",
+                "official_identifier": "gss:W05001182",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Carmarthen Town North and South",
+                "official_identifier": "gss:W05001183",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Carmarthen Town West",
+                "official_identifier": "gss:W05001184",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cenarth and Llangeler",
+                "official_identifier": "gss:W05001185",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cilycwm",
+                "official_identifier": "gss:W05001186",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwarter Bach",
+                "official_identifier": "gss:W05001187",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cynwyl Elfed",
+                "official_identifier": "gss:W05001188",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dafen and Felinfoel",
+                "official_identifier": "gss:W05001189",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Elli",
+                "official_identifier": "gss:W05001190",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Garnant",
+                "official_identifier": "gss:W05001191",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glanamman",
+                "official_identifier": "gss:W05001192",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glanymor",
+                "official_identifier": "gss:W05001193",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glyn",
+                "official_identifier": "gss:W05001194",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gorslas",
+                "official_identifier": "gss:W05001195",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hendy",
+                "official_identifier": "gss:W05001196",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hengoed",
+                "official_identifier": "gss:W05001197",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Kidwelly and St Ishmael",
+                "official_identifier": "gss:W05001198",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Laugharne Township",
+                "official_identifier": "gss:W05001199",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanboidy",
+                "official_identifier": "gss:W05001200",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanddarog",
+                "official_identifier": "gss:W05001201",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandeilo",
+                "official_identifier": "gss:W05001202",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandovery",
+                "official_identifier": "gss:W05001203",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandybie",
+                "official_identifier": "gss:W05001204",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanegwad",
+                "official_identifier": "gss:W05001205",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfihangel Aberbythych",
+                "official_identifier": "gss:W05001206",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfihangel-ar-Arth",
+                "official_identifier": "gss:W05001207",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangadog",
+                "official_identifier": "gss:W05001208",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangennech",
+                "official_identifier": "gss:W05001209",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangunnor",
+                "official_identifier": "gss:W05001210",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangyndeyrn",
+                "official_identifier": "gss:W05001211",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llannon",
+                "official_identifier": "gss:W05001212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanybydder",
+                "official_identifier": "gss:W05001213",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lliedi",
+                "official_identifier": "gss:W05001214",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llwynhendy",
+                "official_identifier": "gss:W05001215",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Manordeilo and Salem",
+                "official_identifier": "gss:W05001216",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pembrey",
+                "official_identifier": "gss:W05001217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penygroes",
+                "official_identifier": "gss:W05001218",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontyberem",
+                "official_identifier": "gss:W05001219",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Saron",
+                "official_identifier": "gss:W05001220",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Clears and Llansteffan",
+                "official_identifier": "gss:W05001221",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Swiss Valley",
+                "official_identifier": "gss:W05001222",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trelech",
+                "official_identifier": "gss:W05001223",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trimsaran",
+                "official_identifier": "gss:W05001224",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tycroes",
+                "official_identifier": "gss:W05001225",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tyisha",
+                "official_identifier": "gss:W05001226",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitland",
+                "official_identifier": "gss:W05001227",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County of Carmarthenshire (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Carmarthenshire",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +330,11 @@
             "base_url": "http://democracy.carmarthenshire.gov.wales",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.carmarthenshire.gov.wales",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.carmarthenshire.gov.wales",
             "cms_type": "ModernGov"
         }

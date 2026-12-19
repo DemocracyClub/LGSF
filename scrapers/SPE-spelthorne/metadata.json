@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashford Common",
+                "official_identifier": "gss:E05007362",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashford East",
+                "official_identifier": "gss:E05007363",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashford North and Stanwell South",
+                "official_identifier": "gss:E05007364",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashford Town",
+                "official_identifier": "gss:E05007365",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halliford and Sunbury West",
+                "official_identifier": "gss:E05007366",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Laleham and Shepperton Green",
+                "official_identifier": "gss:E05007367",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Riverside and Laleham",
+                "official_identifier": "gss:E05007368",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shepperton Town",
+                "official_identifier": "gss:E05007369",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staines",
+                "official_identifier": "gss:E05007370",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staines South",
+                "official_identifier": "gss:E05007371",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stanwell North",
+                "official_identifier": "gss:E05007372",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sunbury Common",
+                "official_identifier": "gss:E05007373",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sunbury East",
+                "official_identifier": "gss:E05007374",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Spelthorne",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +103,11 @@
             "base_url": "https://democracy.spelthorne.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.spelthorne.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.spelthorne.gov.uk",
             "cms_type": "ModernGov"
         }

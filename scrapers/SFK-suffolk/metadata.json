@@ -1,4 +1,424 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Abbeygate & Minden",
+                "official_identifier": "SFK:abbeygate-and-minden",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Aldeburgh & Leiston",
+                "official_identifier": "SFK:aldeburgh-and-leiston",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Barrow & Thingoe",
+                "official_identifier": "SFK:barrow-and-thingoe",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Beccles & Kessingland",
+                "official_identifier": "SFK:beccles-and-kessingland",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Belstead Hills",
+                "official_identifier": "SFK:belstead-hills",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bixley",
+                "official_identifier": "SFK:bixley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blackbourn",
+                "official_identifier": "SFK:blackbourn",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blyth Estuary",
+                "official_identifier": "SFK:blyth-estuary",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bosmere",
+                "official_identifier": "SFK:bosmere",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brandon",
+                "official_identifier": "SFK:brandon",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bridge",
+                "official_identifier": "SFK:bridge",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brook",
+                "official_identifier": "SFK:brook",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bungay",
+                "official_identifier": "SFK:bungay",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Carlford",
+                "official_identifier": "SFK:carlford",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Carlton & Whitton",
+                "official_identifier": "SFK:carlton-and-whitton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Carlton Colville",
+                "official_identifier": "SFK:carlton-colville",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clare",
+                "official_identifier": "SFK:clare",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Constable",
+                "official_identifier": "SFK:constable",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cornard & Sudbury East",
+                "official_identifier": "SFK:cornard-and-sudbury-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cosford",
+                "official_identifier": "SFK:cosford",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Eastgate & Moreton Hall",
+                "official_identifier": "SFK:eastgate-and-moreton-hall",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Exning & Newmarket",
+                "official_identifier": "SFK:exning-and-newmarket",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Felixstowe Clifflands",
+                "official_identifier": "SFK:felixstowe-clifflands",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Felixstowe Maritime",
+                "official_identifier": "SFK:felixstowe-maritime",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Framlingham & Wickham Market",
+                "official_identifier": "SFK:framlingham-and-wickham-market",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gainsborough",
+                "official_identifier": "SFK:gainsborough",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gipping",
+                "official_identifier": "SFK:gipping",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gipping Valley",
+                "official_identifier": "SFK:gipping-valley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gunton",
+                "official_identifier": "SFK:gunton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hadleigh",
+                "official_identifier": "SFK:hadleigh",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Halesworth",
+                "official_identifier": "SFK:halesworth",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harbour",
+                "official_identifier": "SFK:harbour",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hardwick",
+                "official_identifier": "SFK:hardwick",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hartismere",
+                "official_identifier": "SFK:hartismere",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haverhill East & Rural",
+                "official_identifier": "SFK:haverhill-east-and-rural",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haverhill North West & Withersfield",
+                "official_identifier": "SFK:haverhill-north-west-and-withersfield",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haverhill South",
+                "official_identifier": "SFK:haverhill-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hoxne & Eye",
+                "official_identifier": "SFK:hoxne-and-eye",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kesgrave",
+                "official_identifier": "SFK:kesgrave",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kirkley & Pakefield",
+                "official_identifier": "SFK:kirkley-and-pakefield",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Martlesham",
+                "official_identifier": "SFK:martlesham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Melford",
+                "official_identifier": "SFK:melford",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mildenhall",
+                "official_identifier": "SFK:mildenhall",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newmarket & Red Lodge",
+                "official_identifier": "SFK:newmarket-and-red-lodge",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Oulton",
+                "official_identifier": "SFK:oulton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Oulton Broad & Normanston",
+                "official_identifier": "SFK:oulton-broad-and-normanston",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Peninsula",
+                "official_identifier": "SFK:peninsula",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Priory Heath",
+                "official_identifier": "SFK:priory-heath",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Row Heath",
+                "official_identifier": "SFK:row-heath",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rushmere",
+                "official_identifier": "SFK:rushmere",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rushmere St Andrew",
+                "official_identifier": "SFK:rushmere-st-andrew",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Saxmundham & District",
+                "official_identifier": "SFK:saxmundham-and-district",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Clement's",
+                "official_identifier": "SFK:st-clements",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Margaret's",
+                "official_identifier": "SFK:st-margarets",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Olaves & Tollgate",
+                "official_identifier": "SFK:st-olaves-and-tollgate",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stour Valley",
+                "official_identifier": "SFK:stour-valley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stowmarket East",
+                "official_identifier": "SFK:stowmarket-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stowmarket West",
+                "official_identifier": "SFK:stowmarket-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sudbury West",
+                "official_identifier": "SFK:sudbury-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thedwastre North",
+                "official_identifier": "SFK:thedwastre-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thedwastre South",
+                "official_identifier": "SFK:thedwastre-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thredling",
+                "official_identifier": "SFK:thredling",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Upper Gipping",
+                "official_identifier": "SFK:upper-gipping",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Walton & Trimleys",
+                "official_identifier": "SFK:walton-and-trimleys",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Westbourne",
+                "official_identifier": "SFK:westbourne",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Westgate",
+                "official_identifier": "SFK:westgate",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whitton",
+                "official_identifier": "SFK:whitton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wilford",
+                "official_identifier": "SFK:wilford",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woodbridge",
+                "official_identifier": "SFK:woodbridge",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Suffolk (Electoral Changes) Order 2022",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Suffolk",
         "created": "1974-04-01T00:00:00Z",

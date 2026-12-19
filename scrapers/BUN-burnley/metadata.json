@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bank Hall",
+                "official_identifier": "gss:E05005150",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Briercliffe",
+                "official_identifier": "gss:E05005151",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brunshaw",
+                "official_identifier": "gss:E05005152",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cliviger with Worsthorne",
+                "official_identifier": "gss:E05005153",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coal Clough with Deerplay",
+                "official_identifier": "gss:E05005154",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Daneshouse with Stoneyholme",
+                "official_identifier": "gss:E05005155",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gannow",
+                "official_identifier": "gss:E05005156",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gawthorpe",
+                "official_identifier": "gss:E05005157",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hapton with Park",
+                "official_identifier": "gss:E05005158",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lanehead",
+                "official_identifier": "gss:E05005159",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Queensgate",
+                "official_identifier": "gss:E05005160",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rosegrove with Lowerhouse",
+                "official_identifier": "gss:E05005161",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rosehill with Burnley Wood",
+                "official_identifier": "gss:E05005162",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trinity",
+                "official_identifier": "gss:E05005163",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittlefield with Ightenhill",
+                "official_identifier": "gss:E05005164",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Burnley",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +113,11 @@
             "base_url": "https://burnley.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://burnley.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://burnley.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

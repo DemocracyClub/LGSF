@@ -1,4 +1,244 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Bulwark and Thornwell",
+                "official_identifier": "gss:W05001762",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caerwent",
+                "official_identifier": "gss:W05001763",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caldicot Castle",
+                "official_identifier": "gss:W05001764",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caldicot Cross",
+                "official_identifier": "gss:W05001765",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cantref",
+                "official_identifier": "gss:W05001766",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chepstow Castle and Larkfield",
+                "official_identifier": "gss:W05001767",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Croesonen",
+                "official_identifier": "gss:W05001768",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Crucorney",
+                "official_identifier": "gss:W05001769",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Devauden",
+                "official_identifier": "gss:W05001770",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dewstow",
+                "official_identifier": "gss:W05001771",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Drybridge",
+                "official_identifier": "gss:W05001772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gobion Fawr",
+                "official_identifier": "gss:W05001773",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Goetre Fawr",
+                "official_identifier": "gss:W05001774",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Grofield",
+                "official_identifier": "gss:W05001775",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lansdown",
+                "official_identifier": "gss:W05001776",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanbadoc and Usk",
+                "official_identifier": "gss:W05001777",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanelly",
+                "official_identifier": "gss:W05001778",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfoist Fawr and Govilon",
+                "official_identifier": "gss:W05001779",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangybi Fawr",
+                "official_identifier": "gss:W05001780",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llantilio Crossenny",
+                "official_identifier": "gss:W05001781",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Magor East with Undy",
+                "official_identifier": "gss:W05001782",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Magor West",
+                "official_identifier": "gss:W05001783",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mardy",
+                "official_identifier": "gss:W05001784",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mitchel Troy and Trellech United",
+                "official_identifier": "gss:W05001785",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mount Pleasant",
+                "official_identifier": "gss:W05001786",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Osbaston",
+                "official_identifier": "gss:W05001787",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Overmonnow",
+                "official_identifier": "gss:W05001788",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Park",
+                "official_identifier": "gss:W05001789",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen Y Fal",
+                "official_identifier": "gss:W05001790",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Portskewett",
+                "official_identifier": "gss:W05001791",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Raglan",
+                "official_identifier": "gss:W05001792",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rogiet",
+                "official_identifier": "gss:W05001793",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Severn",
+                "official_identifier": "gss:W05001794",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shirenewton",
+                "official_identifier": "gss:W05001795",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Arvans",
+                "official_identifier": "gss:W05001796",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Kingsmark",
+                "official_identifier": "gss:W05001797",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Town",
+                "official_identifier": "gss:W05001798",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "West End",
+                "official_identifier": "gss:W05001799",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wyesham",
+                "official_identifier": "gss:W05001800",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The County of Monmouthshire (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Monmouthshire",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +257,11 @@
             "base_url": "https://democracy.monmouthshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.monmouthshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.monmouthshire.gov.uk",
             "cms_type": "ModernGov"
         }

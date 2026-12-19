@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Brookmans Park & Little Heath",
+                "official_identifier": "gss:E05011058",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haldens",
+                "official_identifier": "gss:E05011059",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Handside",
+                "official_identifier": "gss:E05011060",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatfield Central",
+                "official_identifier": "gss:E05011061",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatfield East",
+                "official_identifier": "gss:E05011062",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatfield South West",
+                "official_identifier": "gss:E05011063",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatfield Villages",
+                "official_identifier": "gss:E05011064",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hollybush",
+                "official_identifier": "gss:E05011065",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Howlands",
+                "official_identifier": "gss:E05011066",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northaw & Cuffley",
+                "official_identifier": "gss:E05011067",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Panshanger",
+                "official_identifier": "gss:E05011068",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peartree",
+                "official_identifier": "gss:E05011069",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sherrards",
+                "official_identifier": "gss:E05011070",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Welham Green & Hatfield South",
+                "official_identifier": "gss:E05011071",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Welwyn East",
+                "official_identifier": "gss:E05011072",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Welwyn West",
+                "official_identifier": "gss:E05011073",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "Welwyn Hatfield",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "http://democracy.welhat.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.welhat.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.welhat.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Belmont",
+                "official_identifier": "gss:E05012437",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brotton",
+                "official_identifier": "gss:E05012438",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coatham",
+                "official_identifier": "gss:E05012439",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dormanstown",
+                "official_identifier": "gss:E05012440",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eston",
+                "official_identifier": "gss:E05012441",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grangetown",
+                "official_identifier": "gss:E05012442",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guisborough",
+                "official_identifier": "gss:E05012443",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hutton",
+                "official_identifier": "gss:E05012444",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkleatham",
+                "official_identifier": "gss:E05012445",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lockwood",
+                "official_identifier": "gss:E05012446",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Loftus",
+                "official_identifier": "gss:E05012447",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Longbeck",
+                "official_identifier": "gss:E05012448",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newcomen",
+                "official_identifier": "gss:E05012449",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Normanby",
+                "official_identifier": "gss:E05012450",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ormesby",
+                "official_identifier": "gss:E05012451",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saltburn",
+                "official_identifier": "gss:E05012453",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Skelton East",
+                "official_identifier": "gss:E05012454",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Skelton West",
+                "official_identifier": "gss:E05012455",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "South Bank",
+                "official_identifier": "gss:E05012456",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Germain's",
+                "official_identifier": "gss:E05012452",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Teesville",
+                "official_identifier": "gss:E05012457",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Dyke",
+                "official_identifier": "gss:E05012458",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wheatlands",
+                "official_identifier": "gss:E05012459",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Zetland",
+                "official_identifier": "gss:E05012460",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Redcar and Cleveland (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Redcar and Cleveland",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://rcbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://rcbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://rcbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,143 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Bebington",
+                "official_identifier": "gss:E05000954",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bidston and St James",
+                "official_identifier": "gss:E05000955",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Birkenhead and Tranmere",
+                "official_identifier": "gss:E05000956",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bromborough",
+                "official_identifier": "gss:E05000957",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Clatterbridge",
+                "official_identifier": "gss:E05000958",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Claughton",
+                "official_identifier": "gss:E05000959",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Eastham",
+                "official_identifier": "gss:E05000960",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Greasby, Frankby and Irby",
+                "official_identifier": "gss:E05000961",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heswall",
+                "official_identifier": "gss:E05000962",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hoylake and Meols",
+                "official_identifier": "gss:E05000963",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Leasowe and Moreton East",
+                "official_identifier": "gss:E05000964",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Liscard",
+                "official_identifier": "gss:E05000965",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Moreton West and Saughall Massie",
+                "official_identifier": "gss:E05000966",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "New Brighton",
+                "official_identifier": "gss:E05000967",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Oxton",
+                "official_identifier": "gss:E05000968",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pensby and Thingwall",
+                "official_identifier": "gss:E05000969",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Prenton",
+                "official_identifier": "gss:E05000970",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rock Ferry",
+                "official_identifier": "gss:E05000971",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Seacombe",
+                "official_identifier": "gss:E05000972",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Upton",
+                "official_identifier": "gss:E05000973",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wallasey",
+                "official_identifier": "gss:E05000974",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Kirby and Thurstaston",
+                "official_identifier": "gss:E05000975",
+                "seats_total": 3
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Wirral",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +156,11 @@
             "base_url": "http://democracy.wirral.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.wirral.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.wirral.gov.uk",
             "cms_type": "ModernGov"
         }

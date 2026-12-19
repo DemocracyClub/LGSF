@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bean & Village Park",
+                "official_identifier": "gss:E05012392",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brent",
+                "official_identifier": "gss:E05012393",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bridge",
+                "official_identifier": "gss:E05012394",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burnham",
+                "official_identifier": "gss:E05012395",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Darenth",
+                "official_identifier": "gss:E05012396",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ebbsfleet",
+                "official_identifier": "gss:E05015466",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greenhithe & Knockhall",
+                "official_identifier": "gss:E05012398",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heath",
+                "official_identifier": "gss:E05012399",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Joyden's Wood",
+                "official_identifier": "gss:E05012400",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longfield, New Barn & Southfleet",
+                "official_identifier": "gss:E05012401",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maypole & Leyton Cross",
+                "official_identifier": "gss:E05012402",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newtown",
+                "official_identifier": "gss:E05012403",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Princes",
+                "official_identifier": "gss:E05012404",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stone Castle",
+                "official_identifier": "gss:E05012405",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stone House",
+                "official_identifier": "gss:E05012406",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swanscombe",
+                "official_identifier": "gss:E05015467",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Temple Hill",
+                "official_identifier": "gss:E05012408",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town",
+                "official_identifier": "gss:E05012409",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Hill",
+                "official_identifier": "gss:E05012410",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wilmington, Sutton-at-Hone & Hawley",
+                "official_identifier": "gss:E05012411",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Dartford (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Dartford",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://dartford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://dartford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://dartford.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

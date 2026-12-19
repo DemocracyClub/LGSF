@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Barton & Sandhills",
+                "official_identifier": "gss:E05013096",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blackbird Leys",
+                "official_identifier": "gss:E05013097",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carfax & Jericho",
+                "official_identifier": "gss:E05013098",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Churchill",
+                "official_identifier": "gss:E05013099",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cowley",
+                "official_identifier": "gss:E05013100",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cutteslowe & Sunnymead",
+                "official_identifier": "gss:E05013101",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Donnington",
+                "official_identifier": "gss:E05013102",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Headington",
+                "official_identifier": "gss:E05013103",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Headington Hill & Northway",
+                "official_identifier": "gss:E05013104",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hinksey Park",
+                "official_identifier": "gss:E05013105",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holywell",
+                "official_identifier": "gss:E05013106",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Littlemore",
+                "official_identifier": "gss:E05013107",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lye Valley",
+                "official_identifier": "gss:E05013108",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marston",
+                "official_identifier": "gss:E05013109",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northfield Brook",
+                "official_identifier": "gss:E05013110",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Osney & St Thomas",
+                "official_identifier": "gss:E05013111",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Quarry & Risinghurst",
+                "official_identifier": "gss:E05013112",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rose Hill & Iffley",
+                "official_identifier": "gss:E05013113",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Clement's",
+                "official_identifier": "gss:E05013114",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05013115",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Summertown",
+                "official_identifier": "gss:E05013116",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Temple Cowley",
+                "official_identifier": "gss:E05013117",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walton Manor",
+                "official_identifier": "gss:E05013118",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wolvercote",
+                "official_identifier": "gss:E05013119",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Oxford (Electoral Changes) Order 2019",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Oxford",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://mycouncil.oxford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://mycouncil.oxford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://mycouncil.oxford.gov.uk",
             "cms_type": "ModernGov"
         }

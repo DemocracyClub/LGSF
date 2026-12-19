@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ault Hucknall",
+                "official_identifier": "gss:E05011983",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barlborough",
+                "official_identifier": "gss:E05011984",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blackwell",
+                "official_identifier": "gss:E05011985",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bolsover East",
+                "official_identifier": "gss:E05011986",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bolsover North & Shuttlewood",
+                "official_identifier": "gss:E05011987",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bolsover South",
+                "official_identifier": "gss:E05011988",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clowne East",
+                "official_identifier": "gss:E05011989",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clowne West",
+                "official_identifier": "gss:E05011990",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elmton-with-Creswell",
+                "official_identifier": "gss:E05011991",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Langwith",
+                "official_identifier": "gss:E05011992",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pinxton",
+                "official_identifier": "gss:E05011993",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shirebrook North",
+                "official_identifier": "gss:E05011994",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shirebrook South",
+                "official_identifier": "gss:E05011995",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Normanton East",
+                "official_identifier": "gss:E05011996",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Normanton West",
+                "official_identifier": "gss:E05011997",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tibshelf",
+                "official_identifier": "gss:E05011998",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitwell",
+                "official_identifier": "gss:E05011999",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Bolsover (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Bolsover",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://committees.bolsover.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committees.bolsover.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committees.bolsover.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Central",
+                "official_identifier": "gss:E05011604",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Collington",
+                "official_identifier": "gss:E05011605",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Kewhurst",
+                "official_identifier": "gss:E05011606",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Old Town & Worsham",
+                "official_identifier": "gss:E05011607",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Pebsham & St Michaels",
+                "official_identifier": "gss:E05011608",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Sackville",
+                "official_identifier": "gss:E05011609",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill Sidley",
+                "official_identifier": "gss:E05011610",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill St Marks",
+                "official_identifier": "gss:E05011611",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bexhill St Stephens",
+                "official_identifier": "gss:E05011612",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brede & Udimore",
+                "official_identifier": "gss:E05011613",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burwash & the Weald",
+                "official_identifier": "gss:E05011614",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Catsfield & Crowhurst",
+                "official_identifier": "gss:E05011615",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastern Rother",
+                "official_identifier": "gss:E05011616",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hurst Green & Ticehurst",
+                "official_identifier": "gss:E05011617",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Battle, Netherfield & Whatlington",
+                "official_identifier": "gss:E05011618",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northern Rother",
+                "official_identifier": "gss:E05011619",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Robertsbridge",
+                "official_identifier": "gss:E05011620",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rye & Winchelsea",
+                "official_identifier": "gss:E05011621",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sedlescombe & Westfield",
+                "official_identifier": "gss:E05011622",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Battle & Telham",
+                "official_identifier": "gss:E05011623",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southern Rother",
+                "official_identifier": "gss:E05011624",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Rother (Electoral Changes) Order 2016",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Rother",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://rother.moderngov.co.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://rother.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://rother.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

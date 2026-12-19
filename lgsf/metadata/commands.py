@@ -1,7 +1,9 @@
 import ast
 import csv
+import datetime
 import json
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -10,7 +12,7 @@ from rich.table import Table
 from rich.text import Text
 
 from lgsf.commands.base import CouncilFilteringCommandBase
-from lgsf.metadata.models import CouncilMetadata
+from lgsf.metadata.models import CouncilMetadata, DivisionSetData
 from lgsf.path_utils import create_org_package, scraper_abs_path
 
 
@@ -238,6 +240,8 @@ class Command(CouncilFilteringCommandBase):
         # Update EveryElection data while preserving manual data
         metadata.update_everyelection_data(org_data)
 
+        self.update_division_set(metadata, org_data)
+
         # Auto-detect CMS and scraper info if not already set
         self.auto_update_scraper_info(metadata, scraper_path)
 
@@ -248,6 +252,68 @@ class Command(CouncilFilteringCommandBase):
         init_file = scraper_path / "__init__.py"
         if not init_file.exists():
             init_file.touch()
+
+    def update_division_set(self, metadata: CouncilMetadata, org_data):
+        """
+        Record the council's current wards or divisions and their seats.
+
+        Scrapers read this from metadata.json and never from the API, so
+        an EveryElection outage can't fail a scrape. For the same reason
+        a failure here keeps whatever was recorded last time rather than
+        blanking it.
+        """
+        today = datetime.date.today().isoformat()
+        if (org_data.get("end_date") or today) < today:
+            # A council that no longer exists has no current divisions.
+            return
+        if not org_data.get("divisionsets_url"):
+            return
+
+        try:
+            division_set = self.fetch_current_division_set(
+                org_data["divisionsets_url"], today
+            )
+        except (requests.RequestException, ValueError) as e:
+            print(
+                f"Could not fetch divisions for {org_data['official_identifier']}, "
+                f"keeping what was recorded: {e}"
+            )
+            return
+
+        metadata.division_set = (
+            DivisionSetData.from_api(division_set) if division_set else None
+        )
+
+    def fetch_current_division_set(self, divisionsets_url, today):
+        """The detail of the division set in force today, or None."""
+        current = None
+        url = divisionsets_url
+        while url:
+            data = self.get_everyelection_json(url)
+            url = data.get("next")
+            for division_set in data["results"]:
+                if division_set["start_date"] > today:
+                    continue
+                if (division_set.get("end_date") or today) < today:
+                    continue
+                if not current or division_set["start_date"] > current["start_date"]:
+                    current = division_set
+
+        if not current:
+            return None
+        return self.get_everyelection_json(current["url"])
+
+    def get_everyelection_json(self, url, attempts=3):
+        """GET from EveryElection, trying again when it answers with a 5xx."""
+        # The API writes its own links as http://
+        url = url.replace("http://", "https://", 1)
+        for attempt in range(1, attempts + 1):
+            req = requests.get(url)
+            if req.status_code < 500 or attempt == attempts:
+                break
+            time.sleep(attempt)
+        req.raise_for_status()
+        return req.json()
 
     def auto_update_scraper_info(self, metadata: CouncilMetadata, scraper_path: Path):
         """

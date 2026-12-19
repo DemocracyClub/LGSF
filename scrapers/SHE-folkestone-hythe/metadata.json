@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Broadmead",
+                "official_identifier": "gss:E05010015",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheriton",
+                "official_identifier": "gss:E05010016",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Folkestone",
+                "official_identifier": "gss:E05010017",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Folkestone Central",
+                "official_identifier": "gss:E05010018",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Folkestone Harbour",
+                "official_identifier": "gss:E05010019",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hythe",
+                "official_identifier": "gss:E05010020",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hythe Rural",
+                "official_identifier": "gss:E05010021",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Romney",
+                "official_identifier": "gss:E05010022",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Downs East",
+                "official_identifier": "gss:E05010023",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Downs West",
+                "official_identifier": "gss:E05010024",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Romney Marsh",
+                "official_identifier": "gss:E05010025",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sandgate & West Folkestone",
+                "official_identifier": "gss:E05010026",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walland & Denge Marsh",
+                "official_identifier": "gss:E05010027",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2018-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "Shepway",
         "created": "1974-04-01T00:00:00Z",
@@ -13,7 +97,7 @@
         "territory_code": "ENG",
         "url": "http://elections.democracyclub.org.uk/api/organisations/local-authority/SHE/1974-04-01/"
     },
-    "everyelectiion_data_last_updated": "2026-08-19T09:45:37.711866",
+    "everyelectiion_data_last_updated": "2026-12-19T20:24:25.764517",
     "services": {
         "councillors": {
             "base_url": "http://www.folkestone-hythe.gov.uk/moderngov/",

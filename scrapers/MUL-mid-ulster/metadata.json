@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Carntogher",
+                "official_identifier": "gss:N10000901",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Clogher Valley",
+                "official_identifier": "gss:N10000902",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Cookstown",
+                "official_identifier": "gss:N10000903",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Dungannon",
+                "official_identifier": "gss:N10000904",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Magherafelt",
+                "official_identifier": "gss:N10000905",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Moyola",
+                "official_identifier": "gss:N10000906",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Torrent",
+                "official_identifier": "gss:N10000907",
+                "seats_total": 6
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Mid Ulster",
         "created": "2015-04-01T00:00:00Z",

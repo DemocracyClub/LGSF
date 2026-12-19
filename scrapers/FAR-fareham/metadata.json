@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Avenue",
+                "official_identifier": "gss:E05015664",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fareham Park",
+                "official_identifier": "gss:E05015665",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fareham Town",
+                "official_identifier": "gss:E05015666",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fort Fareham",
+                "official_identifier": "gss:E05015667",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hill Head",
+                "official_identifier": "gss:E05015668",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hook-with-Warsash",
+                "official_identifier": "gss:E05015669",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Locks Heath",
+                "official_identifier": "gss:E05015670",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park Gate",
+                "official_identifier": "gss:E05015671",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Portchester Castle",
+                "official_identifier": "gss:E05015672",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Portchester Wicor",
+                "official_identifier": "gss:E05015673",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sarisbury & Whiteley",
+                "official_identifier": "gss:E05015674",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stubbington",
+                "official_identifier": "gss:E05015675",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Titchfield",
+                "official_identifier": "gss:E05015676",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Titchfield Common",
+                "official_identifier": "gss:E05015677",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Uplands & Funtley",
+                "official_identifier": "gss:E05015678",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wallington & Downend",
+                "official_identifier": "gss:E05015679",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Fareham (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Fareham",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "http://moderngov.fareham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.fareham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.fareham.gov.uk",
             "cms_type": "ModernGov"
         }

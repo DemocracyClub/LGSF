@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Billingham Central",
+                "official_identifier": "gss:E05014858",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Billingham East",
+                "official_identifier": "gss:E05014859",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Billingham North",
+                "official_identifier": "gss:E05014860",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Billingham South",
+                "official_identifier": "gss:E05014861",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Billingham West & Wolviston",
+                "official_identifier": "gss:E05014862",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishopsgarth & Elm Tree",
+                "official_identifier": "gss:E05014863",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eaglescliffe East",
+                "official_identifier": "gss:E05014864",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eaglescliffe West",
+                "official_identifier": "gss:E05014865",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fairfield",
+                "official_identifier": "gss:E05014866",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grangefield",
+                "official_identifier": "gss:E05014867",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hardwick & Salters Lane",
+                "official_identifier": "gss:E05014868",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hartburn",
+                "official_identifier": "gss:E05014869",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ingleby Barwick North",
+                "official_identifier": "gss:E05014870",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ingleby Barwick South",
+                "official_identifier": "gss:E05014871",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mandale & Victoria",
+                "official_identifier": "gss:E05014872",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newtown",
+                "official_identifier": "gss:E05014873",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northern Parishes",
+                "official_identifier": "gss:E05014874",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Norton Central",
+                "official_identifier": "gss:E05014875",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Norton North",
+                "official_identifier": "gss:E05014876",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Norton South",
+                "official_identifier": "gss:E05014877",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ropner",
+                "official_identifier": "gss:E05014878",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Roseworth",
+                "official_identifier": "gss:E05014879",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southern Villages",
+                "official_identifier": "gss:E05014880",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stainsby Hill",
+                "official_identifier": "gss:E05014881",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stockton Town Centre",
+                "official_identifier": "gss:E05014882",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Village",
+                "official_identifier": "gss:E05014883",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yarm",
+                "official_identifier": "gss:E05014884",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Stockton-on-Tees (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Stockton-on-Tees",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://moderngov.stockton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.stockton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.stockton.gov.uk",
             "cms_type": "ModernGov"
         }

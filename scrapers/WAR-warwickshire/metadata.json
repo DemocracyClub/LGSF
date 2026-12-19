@@ -1,4 +1,352 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Admirals & Cawston",
+                "official_identifier": "gss:E58001542",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Alcester",
+                "official_identifier": "gss:E58001543",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Arbury",
+                "official_identifier": "gss:E58001544",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Arden",
+                "official_identifier": "gss:E58001545",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Atherstone",
+                "official_identifier": "gss:E58001546",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Attleborough",
+                "official_identifier": "gss:E58001547",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Baddesley & Dordon",
+                "official_identifier": "gss:E58001548",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bedworth Central",
+                "official_identifier": "gss:E58001549",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bedworth East",
+                "official_identifier": "gss:E58001550",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bedworth North",
+                "official_identifier": "gss:E58001551",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bedworth West",
+                "official_identifier": "gss:E58001552",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Benn",
+                "official_identifier": "gss:E58001553",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bidford & Welford",
+                "official_identifier": "gss:E58001554",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bilton & Hillside",
+                "official_identifier": "gss:E58001555",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brownsover & Coton Park",
+                "official_identifier": "gss:E58001556",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Budbrooke & Bishop's Tachbrook",
+                "official_identifier": "gss:E58001557",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bulkington & Whitestone",
+                "official_identifier": "gss:E58001558",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Camp Hill",
+                "official_identifier": "gss:E58001559",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coleshill North & Water Orton",
+                "official_identifier": "gss:E58001560",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coleshill South & Arley",
+                "official_identifier": "gss:E58001561",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cubbington & Leek Wootton",
+                "official_identifier": "gss:E58001562",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dunsmore & Leam Valley",
+                "official_identifier": "gss:E58001563",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Earl Craven",
+                "official_identifier": "gss:E58001564",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Eastlands",
+                "official_identifier": "gss:E58001565",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Feldon",
+                "official_identifier": "gss:E58001566",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fosse",
+                "official_identifier": "gss:E58001567",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Galley Common",
+                "official_identifier": "gss:E58001568",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hartshill & Mancetter",
+                "official_identifier": "gss:E58001569",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hillmorton",
+                "official_identifier": "gss:E58001570",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kenilworth Park Hill",
+                "official_identifier": "gss:E58001571",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kenilworth St John's",
+                "official_identifier": "gss:E58001572",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kineton & Red Horse",
+                "official_identifier": "gss:E58001573",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kingsbury",
+                "official_identifier": "gss:E58001574",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lapworth & West Kenilworth",
+                "official_identifier": "gss:E58001575",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leamington Brunswick",
+                "official_identifier": "gss:E58001576",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leamington Clarendon",
+                "official_identifier": "gss:E58001577",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leamington Milverton",
+                "official_identifier": "gss:E58001578",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leamington North",
+                "official_identifier": "gss:E58001579",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leamington Willes",
+                "official_identifier": "gss:E58001580",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "New Bilton & Overslade",
+                "official_identifier": "gss:E58001581",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nuneaton Abbey",
+                "official_identifier": "gss:E58001582",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nuneaton East",
+                "official_identifier": "gss:E58001583",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Polesworth",
+                "official_identifier": "gss:E58001584",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shipston",
+                "official_identifier": "gss:E58001585",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Southam, Stockton & Napton",
+                "official_identifier": "gss:E58001586",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stockingford",
+                "official_identifier": "gss:E58001587",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stour & the Vale",
+                "official_identifier": "gss:E58001588",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stratford North",
+                "official_identifier": "gss:E58001589",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stratford South",
+                "official_identifier": "gss:E58001590",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stratford West",
+                "official_identifier": "gss:E58001591",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Studley",
+                "official_identifier": "gss:E58001592",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warwick North",
+                "official_identifier": "gss:E58001593",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warwick South",
+                "official_identifier": "gss:E58001594",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warwick West",
+                "official_identifier": "gss:E58001595",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Weddington",
+                "official_identifier": "gss:E58001596",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wellesbourne",
+                "official_identifier": "gss:E58001597",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whitnash",
+                "official_identifier": "gss:E58001598",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Warwickshire (Electoral Changes) Order 2015",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Warwickshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +365,11 @@
             "base_url": "https://democracy.warwickshire.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.warwickshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.warwickshire.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Arboretum",
+                "official_identifier": "gss:E05015849",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Battenhall",
+                "official_identifier": "gss:E05015850",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cathedral",
+                "official_identifier": "gss:E05015851",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Claines",
+                "official_identifier": "gss:E05015852",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dines Green & Grove Farm",
+                "official_identifier": "gss:E05015853",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fort Royal",
+                "official_identifier": "gss:E05015854",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leopard Hill",
+                "official_identifier": "gss:E05015855",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lower Wick & Pitmaston",
+                "official_identifier": "gss:E05015856",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nunnery",
+                "official_identifier": "gss:E05015857",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rainbow Hill",
+                "official_identifier": "gss:E05015858",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Clement",
+                "official_identifier": "gss:E05015859",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St John's",
+                "official_identifier": "gss:E05015860",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Nicholas",
+                "official_identifier": "gss:E05015861",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Peter's Parish",
+                "official_identifier": "gss:E05015862",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Stephen",
+                "official_identifier": "gss:E05015863",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warndon & Elbury Park",
+                "official_identifier": "gss:E05015864",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Worcester (Electoral Changes) Order 2024",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Worcester",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://committee.worcester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committee.worcester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committee.worcester.gov.uk",
             "cms_type": "ModernGov"
         }

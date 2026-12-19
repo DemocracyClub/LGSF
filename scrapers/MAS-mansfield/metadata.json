@@ -1,4 +1,226 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bancroft",
+                "official_identifier": "gss:E05014610",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Berry Hill",
+                "official_identifier": "gss:E05014611",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brick Kiln",
+                "official_identifier": "gss:E05014612",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carr Bank",
+                "official_identifier": "gss:E05014613",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central",
+                "official_identifier": "gss:E05014614",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eakring",
+                "official_identifier": "gss:E05014615",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grange Farm",
+                "official_identifier": "gss:E05014616",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holly Forest Town",
+                "official_identifier": "gss:E05014617",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hornby",
+                "official_identifier": "gss:E05014618",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kings Walk",
+                "official_identifier": "gss:E05014619",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsway Forest Town",
+                "official_identifier": "gss:E05014620",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lindhurst",
+                "official_identifier": "gss:E05014621",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ling Forest",
+                "official_identifier": "gss:E05014622",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manor",
+                "official_identifier": "gss:E05014623",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Market Warsop",
+                "official_identifier": "gss:E05014624",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maun Valley Forest Town",
+                "official_identifier": "gss:E05014625",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Meden",
+                "official_identifier": "gss:E05014626",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mill Lane",
+                "official_identifier": "gss:E05014627",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Netherfield",
+                "official_identifier": "gss:E05014628",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newlands Forest Town",
+                "official_identifier": "gss:E05014629",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oak Tree",
+                "official_identifier": "gss:E05014630",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oakham",
+                "official_identifier": "gss:E05014631",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park Hall",
+                "official_identifier": "gss:E05014632",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Penniment",
+                "official_identifier": "gss:E05014633",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pleasley",
+                "official_identifier": "gss:E05014634",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Racecourse",
+                "official_identifier": "gss:E05014635",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rock Hill",
+                "official_identifier": "gss:E05014636",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rufford",
+                "official_identifier": "gss:E05014637",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sherwood",
+                "official_identifier": "gss:E05014638",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southwell",
+                "official_identifier": "gss:E05014639",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thompsons",
+                "official_identifier": "gss:E05014640",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Vale",
+                "official_identifier": "gss:E05014641",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wainwright",
+                "official_identifier": "gss:E05014642",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warsop Carrs",
+                "official_identifier": "gss:E05014643",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Bank",
+                "official_identifier": "gss:E05014644",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yeoman Hill",
+                "official_identifier": "gss:E05014645",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Mansfield (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Mansfield District Council",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +239,11 @@
             "base_url": "https://mansfield.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://mansfield.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://mansfield.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

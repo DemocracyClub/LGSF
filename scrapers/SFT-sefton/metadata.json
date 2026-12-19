@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Ainsdale",
+                "official_identifier": "gss:E05016325",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Aintree & Maghull South",
+                "official_identifier": "gss:E05016326",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Birkdale",
+                "official_identifier": "gss:E05016327",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Blundellsands",
+                "official_identifier": "gss:E05016328",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bootle East",
+                "official_identifier": "gss:E05016329",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bootle West",
+                "official_identifier": "gss:E05016330",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cambridge",
+                "official_identifier": "gss:E05016331",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Duke's",
+                "official_identifier": "gss:E05016332",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ford",
+                "official_identifier": "gss:E05016333",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Formby East",
+                "official_identifier": "gss:E05016334",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Formby West",
+                "official_identifier": "gss:E05016335",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Great Crosby",
+                "official_identifier": "gss:E05016336",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kew",
+                "official_identifier": "gss:E05016337",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Litherland",
+                "official_identifier": "gss:E05016338",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lydiate & Maghull West",
+                "official_identifier": "gss:E05016339",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Maghull East",
+                "official_identifier": "gss:E05016340",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Meols",
+                "official_identifier": "gss:E05016341",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Netherton North",
+                "official_identifier": "gss:E05016342",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Netherton South & Orrell",
+                "official_identifier": "gss:E05016343",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Norwood",
+                "official_identifier": "gss:E05016344",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Thornton & Hightown",
+                "official_identifier": "gss:E05016345",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Waterloo",
+                "official_identifier": "gss:E05016346",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Sefton (Electoral Changes) Order 2024",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Sefton",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://modgov.sefton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://modgov.sefton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://modgov.sefton.gov.uk",
             "cms_type": "ModernGov"
         }

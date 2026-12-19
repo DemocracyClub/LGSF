@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ardingly, Balcombe & Turners Hill",
+                "official_identifier": "gss:E05014708",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashurst Wood & East Grinstead South",
+                "official_identifier": "gss:E05014709",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burgess Hill Dunstall",
+                "official_identifier": "gss:E05014710",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burgess Hill Franklands",
+                "official_identifier": "gss:E05014711",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burgess Hill Leylands",
+                "official_identifier": "gss:E05014712",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burgess Hill Meeds & Hammonds",
+                "official_identifier": "gss:E05014713",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burgess Hill St Andrews",
+                "official_identifier": "gss:E05014714",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burgess Hill Victoria",
+                "official_identifier": "gss:E05014715",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Copthorne & Worth",
+                "official_identifier": "gss:E05014716",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crawley Down",
+                "official_identifier": "gss:E05014717",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cuckfield, Bolney & Ansty",
+                "official_identifier": "gss:E05014718",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Downland Villages",
+                "official_identifier": "gss:E05014719",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Grinstead Ashplats",
+                "official_identifier": "gss:E05014720",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Grinstead Baldwins",
+                "official_identifier": "gss:E05014721",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Grinstead Herontye",
+                "official_identifier": "gss:E05014722",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Grinstead Imberhorne",
+                "official_identifier": "gss:E05014723",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Grinstead Town",
+                "official_identifier": "gss:E05014724",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Handcross & Pease Pottage",
+                "official_identifier": "gss:E05014725",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hassocks",
+                "official_identifier": "gss:E05014726",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haywards Heath Ashenground",
+                "official_identifier": "gss:E05014727",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haywards Heath Bentswood & Heath",
+                "official_identifier": "gss:E05014728",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haywards Heath Franklands",
+                "official_identifier": "gss:E05014729",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haywards Heath Lucastes & Bolnore",
+                "official_identifier": "gss:E05014730",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haywards Heath North",
+                "official_identifier": "gss:E05014731",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hurstpierpoint",
+                "official_identifier": "gss:E05014732",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lindfield",
+                "official_identifier": "gss:E05014733",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lindfield Rural & High Weald",
+                "official_identifier": "gss:E05014734",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Mid Sussex (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Mid Sussex",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "http://midsussex.moderngov.co.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://midsussex.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://midsussex.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

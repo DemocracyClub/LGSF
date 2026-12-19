@@ -1,4 +1,328 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Ashby de la Zouch",
+                "official_identifier": "gss:E58000833",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Belvoir",
+                "official_identifier": "gss:E58000834",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Birstall",
+                "official_identifier": "gss:E58000835",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blaby & Glen Parva",
+                "official_identifier": "gss:E58000836",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bradgate",
+                "official_identifier": "gss:E58000837",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Braunstone",
+                "official_identifier": "gss:E58000838",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broughton Astley",
+                "official_identifier": "gss:E58000839",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bruntingthorpe",
+                "official_identifier": "gss:E58000840",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burbage",
+                "official_identifier": "gss:E58000841",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Castle Donington & Kegworth",
+                "official_identifier": "gss:E58000842",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coalville North",
+                "official_identifier": "gss:E58000843",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coalville South",
+                "official_identifier": "gss:E58000844",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cosby & Countesthorpe",
+                "official_identifier": "gss:E58000845",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "De Montfort",
+                "official_identifier": "gss:E58000846",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Earl Shilton",
+                "official_identifier": "gss:E58000847",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "East Wigston",
+                "official_identifier": "gss:E58000848",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Enderby & Lubbesthorpe",
+                "official_identifier": "gss:E58000849",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Forest & Measham",
+                "official_identifier": "gss:E58000850",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gartree",
+                "official_identifier": "gss:E58000851",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Glenfields, Kirby Muxloe & Leicester Forests",
+                "official_identifier": "gss:E58000852",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Groby & Ratby",
+                "official_identifier": "gss:E58000853",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hollycroft",
+                "official_identifier": "gss:E58000854",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ibstock & Appleby",
+                "official_identifier": "gss:E58000855",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Launde",
+                "official_identifier": "gss:E58000856",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughborough East",
+                "official_identifier": "gss:E58000857",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughborough North",
+                "official_identifier": "gss:E58000858",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughborough North West",
+                "official_identifier": "gss:E58000859",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughborough South",
+                "official_identifier": "gss:E58000860",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughborough South West",
+                "official_identifier": "gss:E58000861",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lutterworth",
+                "official_identifier": "gss:E58000862",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mallory",
+                "official_identifier": "gss:E58000863",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Market Bosworth",
+                "official_identifier": "gss:E58000864",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Market Harborough East",
+                "official_identifier": "gss:E58000865",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Market Harborough West & Foxton",
+                "official_identifier": "gss:E58000866",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Markfield, Desford & Thornton",
+                "official_identifier": "gss:E58000867",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Melton East",
+                "official_identifier": "gss:E58000868",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Melton West",
+                "official_identifier": "gss:E58000869",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Melton Wolds",
+                "official_identifier": "gss:E58000870",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Narborough & Whetstone",
+                "official_identifier": "gss:E58000871",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Wigston",
+                "official_identifier": "gss:E58000872",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Oadby",
+                "official_identifier": "gss:E58000873",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Quorn & Barrow",
+                "official_identifier": "gss:E58000874",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rothley & Mountsorrel",
+                "official_identifier": "gss:E58000875",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shepshed",
+                "official_identifier": "gss:E58000876",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sileby & The Wolds",
+                "official_identifier": "gss:E58000877",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South & West Wigston",
+                "official_identifier": "gss:E58000878",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Marys",
+                "official_identifier": "gss:E58000879",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stoney Stanton & Croft",
+                "official_identifier": "gss:E58000880",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Syston Fosse",
+                "official_identifier": "gss:E58000881",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Syston Ridgeway",
+                "official_identifier": "gss:E58000882",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thurmaston Ridgemere",
+                "official_identifier": "gss:E58000883",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Valley",
+                "official_identifier": "gss:E58000884",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whitwick",
+                "official_identifier": "gss:E58000885",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Leicestershire (Electoral Changes) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Leicestershire",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +341,11 @@
             "base_url": "https://democracy.leics.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.leics.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.leics.gov.uk",
             "cms_type": "ModernGov"
         }

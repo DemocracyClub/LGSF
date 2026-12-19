@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bradninch",
+                "official_identifier": "gss:E05014796",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cadbury",
+                "official_identifier": "gss:E05014797",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Canonsleigh",
+                "official_identifier": "gss:E05014798",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clare & Shuttern",
+                "official_identifier": "gss:E05014799",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crediton Boniface",
+                "official_identifier": "gss:E05014800",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crediton Lawrence",
+                "official_identifier": "gss:E05014801",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cullompton Padbrook",
+                "official_identifier": "gss:E05014802",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cullompton St Andrews",
+                "official_identifier": "gss:E05014803",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cullompton Vale",
+                "official_identifier": "gss:E05014804",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halberton",
+                "official_identifier": "gss:E05014805",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lower Culm",
+                "official_identifier": "gss:E05014806",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sandford & Creedy",
+                "official_identifier": "gss:E05014807",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Silverton",
+                "official_identifier": "gss:E05014808",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Taw Vale",
+                "official_identifier": "gss:E05014809",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tiverton Castle",
+                "official_identifier": "gss:E05014810",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tiverton Cranmore",
+                "official_identifier": "gss:E05014811",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tiverton Lowman",
+                "official_identifier": "gss:E05014812",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tiverton Westexe",
+                "official_identifier": "gss:E05014813",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upper Culm",
+                "official_identifier": "gss:E05014814",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upper Yeo & Taw",
+                "official_identifier": "gss:E05014815",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Way",
+                "official_identifier": "gss:E05014816",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yeo",
+                "official_identifier": "gss:E05014817",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Mid Devon (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Mid Devon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://democracy.middevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.middevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.middevon.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,214 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abbey Hulton",
+                "official_identifier": "gss:E05014555",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Baddeley, Milton & Norton",
+                "official_identifier": "gss:E05014556",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Basford & Hartshill",
+                "official_identifier": "gss:E05014557",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bentilee, Ubberley & Townsend",
+                "official_identifier": "gss:E05014558",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Birches Head & Northwood",
+                "official_identifier": "gss:E05014559",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blurton",
+                "official_identifier": "gss:E05014560",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Boothen",
+                "official_identifier": "gss:E05014561",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bradeley & Chell Heath",
+                "official_identifier": "gss:E05014562",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bucknall & Eaton Park",
+                "official_identifier": "gss:E05014563",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burslem",
+                "official_identifier": "gss:E05014564",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burslem Park",
+                "official_identifier": "gss:E05014565",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dresden & Florence",
+                "official_identifier": "gss:E05014566",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Etruria & Hanley",
+                "official_identifier": "gss:E05014567",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fenton East",
+                "official_identifier": "gss:E05014568",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fenton West & Mount Pleasant",
+                "official_identifier": "gss:E05014569",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ford Green & Smallthorne",
+                "official_identifier": "gss:E05014570",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goldenhill & Sandyford",
+                "official_identifier": "gss:E05014571",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Chell & Packmoor",
+                "official_identifier": "gss:E05014572",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hanford, Newstead & Trentham",
+                "official_identifier": "gss:E05014573",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hanley Park, Joiner's Square & Shelton",
+                "official_identifier": "gss:E05014574",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hartshill Park & Stoke",
+                "official_identifier": "gss:E05014575",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hollybush",
+                "official_identifier": "gss:E05014576",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lightwood North & Normacot",
+                "official_identifier": "gss:E05014577",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Little Chell & Stanfield",
+                "official_identifier": "gss:E05014578",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Longton & Meir Hay South",
+                "official_identifier": "gss:E05014579",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Meir Hay North, Parkhall & Weston Coyney",
+                "official_identifier": "gss:E05014580",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Meir North",
+                "official_identifier": "gss:E05014581",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Meir Park",
+                "official_identifier": "gss:E05014582",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Meir South",
+                "official_identifier": "gss:E05014583",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Moorcroft & Sneyd Green",
+                "official_identifier": "gss:E05014584",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penkhull & Springfields",
+                "official_identifier": "gss:E05014585",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sandford Hill",
+                "official_identifier": "gss:E05014586",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Trent Vale & Oak Hill",
+                "official_identifier": "gss:E05014587",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tunstall",
+                "official_identifier": "gss:E05014588",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Stoke-on-Trent (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Stoke-on-Trent",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +227,11 @@
             "base_url": "http://www.moderngov.stoke.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.stoke.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.stoke.gov.uk",
             "cms_type": "ModernGov"
         }

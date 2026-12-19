@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Benson & Crowmarsh",
+                "official_identifier": "gss:E05009733",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Berinsfield",
+                "official_identifier": "gss:E05009734",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chalgrove",
+                "official_identifier": "gss:E05009735",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chinnor",
+                "official_identifier": "gss:E05009736",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cholsey",
+                "official_identifier": "gss:E05011701",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Didcot North East",
+                "official_identifier": "gss:E05011702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Didcot South",
+                "official_identifier": "gss:E05011703",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Didcot West",
+                "official_identifier": "gss:E05009740",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forest Hill & Holton",
+                "official_identifier": "gss:E05011704",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Garsington & Horspath",
+                "official_identifier": "gss:E05009742",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Goring",
+                "official_identifier": "gss:E05009743",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haseley Brook",
+                "official_identifier": "gss:E05011705",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Henley-on-Thames",
+                "official_identifier": "gss:E05015558",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kidmore End & Whitchurch",
+                "official_identifier": "gss:E05011707",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sandford & the Wittenhams",
+                "official_identifier": "gss:E05011708",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sonning Common",
+                "official_identifier": "gss:E05012854",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thame",
+                "official_identifier": "gss:E05009749",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wallingford",
+                "official_identifier": "gss:E05011710",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watlington",
+                "official_identifier": "gss:E05009751",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wheatley",
+                "official_identifier": "gss:E05011711",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodcote & Rotherfield",
+                "official_identifier": "gss:E05015559",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The South Oxfordshire (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "South Oxfordshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "http://democratic.southoxon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democratic.southoxon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democratic.southoxon.gov.uk",
             "cms_type": "ModernGov"
         }

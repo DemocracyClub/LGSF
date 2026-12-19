@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Ackworth, North Elmsall & Upton",
+                "official_identifier": "gss:E05016524",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Airedale & Ferry Fryston",
+                "official_identifier": "gss:E05016525",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Altofts & Whitwood",
+                "official_identifier": "gss:E05016526",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Castleford Central & Glasshoughton",
+                "official_identifier": "gss:E05016527",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Crofton, Ryhill & Walton",
+                "official_identifier": "gss:E05016528",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Featherstone",
+                "official_identifier": "gss:E05016529",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hemsworth",
+                "official_identifier": "gss:E05016530",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Horbury & South Ossett",
+                "official_identifier": "gss:E05016531",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Knottingley & Ferrybridge",
+                "official_identifier": "gss:E05016532",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Normanton",
+                "official_identifier": "gss:E05016533",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ossett",
+                "official_identifier": "gss:E05016534",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pontefract North",
+                "official_identifier": "gss:E05016535",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pontefract South",
+                "official_identifier": "gss:E05016536",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "South Elmsall & South Kirkby",
+                "official_identifier": "gss:E05016537",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stanley & Outwood East",
+                "official_identifier": "gss:E05016538",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wakefield East",
+                "official_identifier": "gss:E05016539",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wakefield North",
+                "official_identifier": "gss:E05016540",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wakefield Rural",
+                "official_identifier": "gss:E05016541",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wakefield South",
+                "official_identifier": "gss:E05016542",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wakefield West",
+                "official_identifier": "gss:E05016543",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wrenthorpe & Outwood West",
+                "official_identifier": "gss:E05016544",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Wakefield (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Wakefield",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "http://mg.wakefield.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://mg.wakefield.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://mg.wakefield.gov.uk",
             "cms_type": "ModernGov"
         }

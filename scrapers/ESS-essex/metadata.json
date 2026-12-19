@@ -1,4 +1,478 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Billericay North",
+                "official_identifier": "ESS:billericay-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bocking",
+                "official_identifier": "ESS:bocking",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Braintree Eastern",
+                "official_identifier": "ESS:braintree-eastern",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Braintree Town",
+                "official_identifier": "ESS:braintree-town",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brentwood Hutton",
+                "official_identifier": "ESS:brentwood-hutton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brentwood North",
+                "official_identifier": "ESS:brentwood-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brentwood Rural",
+                "official_identifier": "ESS:brentwood-rural",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brentwood South",
+                "official_identifier": "ESS:brentwood-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brightlingsea",
+                "official_identifier": "ESS:brightlingsea",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broomfield & Writtle",
+                "official_identifier": "ESS:broomfield-and-writtle",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burnham & Southminster",
+                "official_identifier": "ESS:burnham-and-southminster",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burstead",
+                "official_identifier": "ESS:burstead",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Canvey Island East",
+                "official_identifier": "ESS:canvey-island-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Canvey Island West",
+                "official_identifier": "ESS:canvey-island-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Castledon & Crouch",
+                "official_identifier": "ESS:castledon-and-crouch",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chelmer",
+                "official_identifier": "ESS:chelmer",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chelmsford Central",
+                "official_identifier": "ESS:chelmsford-central",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chelmsford North",
+                "official_identifier": "ESS:chelmsford-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chelmsford Springfield",
+                "official_identifier": "ESS:chelmsford-springfield",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chelmsford West",
+                "official_identifier": "ESS:chelmsford-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chigwell & Buckhurst Hill East",
+                "official_identifier": "ESS:chigwell-and-buckhurst-hill-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clacton North",
+                "official_identifier": "ESS:clacton-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clacton South",
+                "official_identifier": "ESS:clacton-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clacton West & St Osyth",
+                "official_identifier": "ESS:clacton-west-and-st-osyth",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Colchester Abbey",
+                "official_identifier": "ESS:colchester-abbey",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Colchester Lexden",
+                "official_identifier": "ESS:colchester-lexden",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Colchester Maypole",
+                "official_identifier": "ESS:colchester-maypole",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Colchester North",
+                "official_identifier": "ESS:colchester-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Colchester St Johns",
+                "official_identifier": "ESS:colchester-st-johns",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Constable",
+                "official_identifier": "ESS:constable",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Danbury & The Hanningfields",
+                "official_identifier": "ESS:danbury-and-the-hanningfields",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dunmow",
+                "official_identifier": "ESS:dunmow",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Epping & Theydon Bois",
+                "official_identifier": "ESS:epping-and-theydon-bois",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Frinton & Walton",
+                "official_identifier": "ESS:frinton-and-walton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gloucester Park",
+                "official_identifier": "ESS:gloucester-park",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Great Baddow & Galleywood",
+                "official_identifier": "ESS:great-baddow-and-galleywood",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hadleigh",
+                "official_identifier": "ESS:hadleigh",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Halstead",
+                "official_identifier": "ESS:halstead",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harlow Common & Church Langley",
+                "official_identifier": "ESS:harlow-common-and-church-langley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harlow Netteswell",
+                "official_identifier": "ESS:harlow-netteswell",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harlow Parndon & Toddbrook",
+                "official_identifier": "ESS:harlow-parndon-and-toddbrook",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harlow South West",
+                "official_identifier": "ESS:harlow-south-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harwich",
+                "official_identifier": "ESS:harwich",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hedingham",
+                "official_identifier": "ESS:hedingham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Laindon Town",
+                "official_identifier": "ESS:laindon-town",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughton North",
+                "official_identifier": "ESS:loughton-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loughton South & Buckhurst Hill West",
+                "official_identifier": "ESS:loughton-south-and-buckhurst-hill-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maldon Rural North",
+                "official_identifier": "ESS:maldon-rural-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maldon Rural South",
+                "official_identifier": "ESS:maldon-rural-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maldon Town & Heybridge",
+                "official_identifier": "ESS:maldon-town-and-heybridge",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mersea & Tiptree",
+                "official_identifier": "ESS:mersea-and-tiptree",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Weald & Nazeing",
+                "official_identifier": "ESS:north-weald-and-nazeing",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Old Harlow",
+                "official_identifier": "ESS:old-harlow",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ongar & Rural",
+                "official_identifier": "ESS:ongar-and-rural",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pitsea",
+                "official_identifier": "ESS:pitsea",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rayleigh South",
+                "official_identifier": "ESS:rayleigh-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rayleigh West",
+                "official_identifier": "ESS:rayleigh-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rochford East",
+                "official_identifier": "ESS:rochford-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rochford North",
+                "official_identifier": "ESS:rochford-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rochford South",
+                "official_identifier": "ESS:rochford-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Saffron Walden",
+                "official_identifier": "ESS:saffron-walden",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Benfleet",
+                "official_identifier": "ESS:south-benfleet",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stansted",
+                "official_identifier": "ESS:stansted",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stanway & Marks Tey",
+                "official_identifier": "ESS:stanway-and-marks-tey",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Takeley",
+                "official_identifier": "ESS:takeley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tendring Rural East",
+                "official_identifier": "ESS:tendring-rural-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tendring Rural West",
+                "official_identifier": "ESS:tendring-rural-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thaxted",
+                "official_identifier": "ESS:thaxted",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Three Fields & Great Notley",
+                "official_identifier": "ESS:three-fields-and-great-notley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thundersley",
+                "official_identifier": "ESS:thundersley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Vange",
+                "official_identifier": "ESS:vange",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Waltham Abbey",
+                "official_identifier": "ESS:waltham-abbey",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Westley Heights",
+                "official_identifier": "ESS:westley-heights",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wickford East & Bowers Gifford",
+                "official_identifier": "ESS:wickford-east-and-bowers-gifford",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Witham Town",
+                "official_identifier": "ESS:witham-town",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Witham West & Rural",
+                "official_identifier": "ESS:witham-west-and-rural",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wivenhoe St Andrew",
+                "official_identifier": "ESS:wivenhoe-st-andrew",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woodham Ferrers",
+                "official_identifier": "ESS:woodham-ferrers",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Essex (Electoral Changes) Order 2024",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Essex",
         "created": "1998-04-01T00:00:00Z",

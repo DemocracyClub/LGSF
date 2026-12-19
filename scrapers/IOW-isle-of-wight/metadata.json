@@ -1,4 +1,244 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Bembridge",
+                "official_identifier": "gss:E05013359",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Binstead & Fishbourne",
+                "official_identifier": "gss:E05013360",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brading & St Helens",
+                "official_identifier": "gss:E05013361",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brighstone, Calbourne & Shalfleet",
+                "official_identifier": "gss:E05013362",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Carisbrooke & Gunville",
+                "official_identifier": "gss:E05013363",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Central Rural",
+                "official_identifier": "gss:E05013364",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chale, Niton & Shorwell",
+                "official_identifier": "gss:E05013365",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cowes Medina",
+                "official_identifier": "gss:E05013366",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cowes North",
+                "official_identifier": "gss:E05013367",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cowes South & Northwood",
+                "official_identifier": "gss:E05013368",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cowes West & Gurnard",
+                "official_identifier": "gss:E05013369",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "East Cowes",
+                "official_identifier": "gss:E05013370",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Fairlee & Whippingham",
+                "official_identifier": "gss:E05013371",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Freshwater North & Yarmouth",
+                "official_identifier": "gss:E05013372",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Freshwater South",
+                "official_identifier": "gss:E05013373",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Haylands & Swanmore",
+                "official_identifier": "gss:E05013374",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lake North",
+                "official_identifier": "gss:E05013375",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lake South",
+                "official_identifier": "gss:E05013376",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mountjoy & Shide",
+                "official_identifier": "gss:E05013377",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Nettlestone & Seaview",
+                "official_identifier": "gss:E05013378",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newchurch, Havenstreet & Ashey",
+                "official_identifier": "gss:E05013379",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newport Central",
+                "official_identifier": "gss:E05013380",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newport West",
+                "official_identifier": "gss:E05013381",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Osborne",
+                "official_identifier": "gss:E05013382",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pan & Barton",
+                "official_identifier": "gss:E05013383",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Parkhurst & Hunnyhill",
+                "official_identifier": "gss:E05013384",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ryde Appley & Elmfield",
+                "official_identifier": "gss:E05013385",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ryde Monktonmead",
+                "official_identifier": "gss:E05013386",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ryde North West",
+                "official_identifier": "gss:E05013387",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ryde South East",
+                "official_identifier": "gss:E05013388",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ryde West",
+                "official_identifier": "gss:E05013389",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sandown North",
+                "official_identifier": "gss:E05013390",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sandown South",
+                "official_identifier": "gss:E05013391",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shanklin Central",
+                "official_identifier": "gss:E05013392",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shanklin South",
+                "official_identifier": "gss:E05013393",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Totland & Colwell",
+                "official_identifier": "gss:E05013394",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ventnor & St Lawrence",
+                "official_identifier": "gss:E05013395",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wootton Bridge",
+                "official_identifier": "gss:E05013396",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wroxall, Lowtherville & Bonchurch",
+                "official_identifier": "gss:E05013397",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Isle of Wight (Electoral Changes) Order 2020",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Isle of Wight",
         "created": "1995-04-01T00:00:00Z",
@@ -17,11 +257,11 @@
             "base_url": "https://iow.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://iow.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://iow.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

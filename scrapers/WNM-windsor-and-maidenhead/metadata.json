@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Ascot & Sunninghill",
+                "official_identifier": "gss:E05012494",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Belmont",
+                "official_identifier": "gss:E05012495",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bisham & Cookham",
+                "official_identifier": "gss:E05012496",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Boyn Hill",
+                "official_identifier": "gss:E05012497",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bray",
+                "official_identifier": "gss:E05012498",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clewer & Dedworth East",
+                "official_identifier": "gss:E05012499",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clewer & Dedworth West",
+                "official_identifier": "gss:E05012500",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clewer East",
+                "official_identifier": "gss:E05012501",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cox Green",
+                "official_identifier": "gss:E05012502",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Datchet, Horton & Wraysbury",
+                "official_identifier": "gss:E05012503",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eton & Castle",
+                "official_identifier": "gss:E05012504",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Furze Platt",
+                "official_identifier": "gss:E05012505",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hurley & Walthams",
+                "official_identifier": "gss:E05012506",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Old Windsor",
+                "official_identifier": "gss:E05012507",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oldfield",
+                "official_identifier": "gss:E05012508",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pinkneys Green",
+                "official_identifier": "gss:E05012509",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Riverside",
+                "official_identifier": "gss:E05012510",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05012511",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sunningdale & Cheapside",
+                "official_identifier": "gss:E05012512",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Windsor and Maidenhead (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Windsor and Maidenhead",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "http://rbwm.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://rbwm.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://rbwm.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

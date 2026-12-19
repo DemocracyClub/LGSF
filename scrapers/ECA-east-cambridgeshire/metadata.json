@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bottisham",
+                "official_identifier": "gss:E05015488",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burwell",
+                "official_identifier": "gss:E05011561",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Downham Villages",
+                "official_identifier": "gss:E05011562",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ely East",
+                "official_identifier": "gss:E05011563",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ely North",
+                "official_identifier": "gss:E05011564",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ely West",
+                "official_identifier": "gss:E05011565",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fordham & Isleham",
+                "official_identifier": "gss:E05011566",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haddenham",
+                "official_identifier": "gss:E05011567",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Littleport",
+                "official_identifier": "gss:E05011568",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Soham North",
+                "official_identifier": "gss:E05011569",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Soham South",
+                "official_identifier": "gss:E05011570",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stretham",
+                "official_identifier": "gss:E05011571",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton",
+                "official_identifier": "gss:E05011572",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodditton",
+                "official_identifier": "gss:E05015489",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The East Cambridgeshire (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Cambridgeshire",
         "created": "1974-04-01T00:00:00Z",

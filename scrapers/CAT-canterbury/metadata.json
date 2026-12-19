@@ -1,4 +1,137 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Barton",
+                "official_identifier": "gss:E05012990",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beltinge",
+                "official_identifier": "gss:E05010392",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blean Forest",
+                "official_identifier": "gss:E05010393",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chartham & Stone Street",
+                "official_identifier": "gss:E05012991",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chestfield",
+                "official_identifier": "gss:E05010395",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gorrell",
+                "official_identifier": "gss:E05010396",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greenhill",
+                "official_identifier": "gss:E05010397",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Herne & Broomfield",
+                "official_identifier": "gss:E05010398",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heron",
+                "official_identifier": "gss:E05010399",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Stour & Adisham",
+                "official_identifier": "gss:E05012953",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nailbourne",
+                "official_identifier": "gss:E05012954",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northgate",
+                "official_identifier": "gss:E05010402",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Reculver",
+                "official_identifier": "gss:E05012955",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seasalter",
+                "official_identifier": "gss:E05010404",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Stephens",
+                "official_identifier": "gss:E05010405",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sturry",
+                "official_identifier": "gss:E05012956",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swalecliffe",
+                "official_identifier": "gss:E05010407",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tankerton",
+                "official_identifier": "gss:E05010408",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Bay",
+                "official_identifier": "gss:E05010409",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westgate",
+                "official_identifier": "gss:E05010410",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wincheap",
+                "official_identifier": "gss:E05010411",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The Canterbury (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Canterbury",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +150,11 @@
             "base_url": "https://democracy.canterbury.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.canterbury.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.canterbury.gov.uk",
             "cms_type": "ModernGov"
         }

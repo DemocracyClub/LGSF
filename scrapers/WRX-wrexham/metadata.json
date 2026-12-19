@@ -1,4 +1,304 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Acrefair North",
+                "official_identifier": "gss:W05001713",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Acton and Maesydre",
+                "official_identifier": "gss:W05001714",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bangor Is-y-Coed",
+                "official_identifier": "gss:W05001715",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Borras Park",
+                "official_identifier": "gss:W05001716",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bronington and Hanmer",
+                "official_identifier": "gss:W05001717",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brymbo",
+                "official_identifier": "gss:W05001718",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bryn Cefn",
+                "official_identifier": "gss:W05001719",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brynyffynnon",
+                "official_identifier": "gss:W05001720",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cartrefle",
+                "official_identifier": "gss:W05001721",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cefn East",
+                "official_identifier": "gss:W05001722",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cefn West",
+                "official_identifier": "gss:W05001723",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chirk North",
+                "official_identifier": "gss:W05001724",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chirk South",
+                "official_identifier": "gss:W05001725",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coedpoeth",
+                "official_identifier": "gss:W05001726",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dyffryn Ceiriog",
+                "official_identifier": "gss:W05001727",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Erddig",
+                "official_identifier": "gss:W05001728",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Esclusham",
+                "official_identifier": "gss:W05001729",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Garden Village",
+                "official_identifier": "gss:W05001730",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gresford East and West",
+                "official_identifier": "gss:W05001731",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Grosvenor",
+                "official_identifier": "gss:W05001732",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwenfro",
+                "official_identifier": "gss:W05001733",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwersyllt East",
+                "official_identifier": "gss:W05001734",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwersyllt North",
+                "official_identifier": "gss:W05001735",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwersyllt South",
+                "official_identifier": "gss:W05001736",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwersyllt West",
+                "official_identifier": "gss:W05001737",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hermitage",
+                "official_identifier": "gss:W05001738",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Holt",
+                "official_identifier": "gss:W05001739",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Little Acton",
+                "official_identifier": "gss:W05001740",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangollen Rural",
+                "official_identifier": "gss:W05001741",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llay",
+                "official_identifier": "gss:W05001742",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Marchwiel",
+                "official_identifier": "gss:W05001743",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Marford and Hoseley",
+                "official_identifier": "gss:W05001744",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Minera",
+                "official_identifier": "gss:W05001745",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "New Broughton",
+                "official_identifier": "gss:W05001746",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Offa",
+                "official_identifier": "gss:W05001747",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Overton and Maelor South",
+                "official_identifier": "gss:W05001748",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pant and Johnstown",
+                "official_identifier": "gss:W05001749",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penycae",
+                "official_identifier": "gss:W05001750",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penycae and Ruabon South",
+                "official_identifier": "gss:W05001751",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ponciau",
+                "official_identifier": "gss:W05001752",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Queensway",
+                "official_identifier": "gss:W05001753",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhos",
+                "official_identifier": "gss:W05001754",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhosnesni",
+                "official_identifier": "gss:W05001755",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rossett",
+                "official_identifier": "gss:W05001756",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ruabon",
+                "official_identifier": "gss:W05001757",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Smithfield",
+                "official_identifier": "gss:W05001758",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stansty",
+                "official_identifier": "gss:W05001759",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitegate",
+                "official_identifier": "gss:W05001760",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wynnstay",
+                "official_identifier": "gss:W05001761",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The County Borough of Wrexham (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Wrexham",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +317,11 @@
             "base_url": "https://moderngov.wrexham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.wrexham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.wrexham.gov.uk",
             "cms_type": "ModernGov"
         }

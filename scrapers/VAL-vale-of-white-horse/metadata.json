@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abingdon Abbey Northcourt",
+                "official_identifier": "gss:E05009754",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Abingdon Caldecott",
+                "official_identifier": "gss:E05009755",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Abingdon Dunmore",
+                "official_identifier": "gss:E05012970",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Abingdon Fitzharris",
+                "official_identifier": "gss:E05009757",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Abingdon Peachcroft",
+                "official_identifier": "gss:E05012971",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blewbury & Harwell",
+                "official_identifier": "gss:E05011713",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Botley & Sunningwell",
+                "official_identifier": "gss:E05015562",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cumnor",
+                "official_identifier": "gss:E05011714",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Drayton",
+                "official_identifier": "gss:E05011715",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Faringdon",
+                "official_identifier": "gss:E05012973",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grove North",
+                "official_identifier": "gss:E05012974",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hendreds",
+                "official_identifier": "gss:E05012975",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kennington & Radley",
+                "official_identifier": "gss:E05015563",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingston Bagpuize",
+                "official_identifier": "gss:E05012992",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marcham",
+                "official_identifier": "gss:E05012977",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ridgeway",
+                "official_identifier": "gss:E05009769",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stanford",
+                "official_identifier": "gss:E05009770",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Steventon & the Hanneys",
+                "official_identifier": "gss:E05009771",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton Courtenay",
+                "official_identifier": "gss:E05011717",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thames",
+                "official_identifier": "gss:E05011718",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wantage & Grove Brook",
+                "official_identifier": "gss:E05012978",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wantage Charlton",
+                "official_identifier": "gss:E05012979",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watchfield & Shrivenham",
+                "official_identifier": "gss:E05012980",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wootton",
+                "official_identifier": "gss:E05011719",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Vale of White Horse (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Vale of White Horse",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "http://democratic.whitehorsedc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democratic.whitehorsedc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democratic.whitehorsedc.gov.uk",
             "cms_type": "ModernGov"
         }

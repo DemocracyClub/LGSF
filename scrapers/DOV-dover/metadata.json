@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alkham & Capel-le-Ferne",
+                "official_identifier": "gss:E05012855",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Aylesham, Eythorne & Shepherdswell",
+                "official_identifier": "gss:E05012856",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckland",
+                "official_identifier": "gss:E05012857",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dover Downs & River",
+                "official_identifier": "gss:E05012858",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastry Rural",
+                "official_identifier": "gss:E05012859",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Guston, Kingsdown & St Margaret's-at-Cliffe",
+                "official_identifier": "gss:E05012860",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Stour & Ashstone",
+                "official_identifier": "gss:E05012861",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maxton & Elms Vale",
+                "official_identifier": "gss:E05012862",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Middle Deal",
+                "official_identifier": "gss:E05012863",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mill Hill",
+                "official_identifier": "gss:E05012864",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Deal",
+                "official_identifier": "gss:E05012865",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sandwich",
+                "official_identifier": "gss:E05012867",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Radigunds",
+                "official_identifier": "gss:E05012866",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tower Hamlets",
+                "official_identifier": "gss:E05012868",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town & Castle",
+                "official_identifier": "gss:E05012869",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walmer",
+                "official_identifier": "gss:E05012870",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitfield",
+                "official_identifier": "gss:E05012871",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Dover (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Dover",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "http://moderngov.dover.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.dover.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.dover.gov.uk",
             "cms_type": "ModernGov"
         }

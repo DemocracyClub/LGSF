@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Altham",
+                "official_identifier": "gss:E05005206",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barnfield",
+                "official_identifier": "gss:E05005207",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Baxenden",
+                "official_identifier": "gss:E05005208",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central",
+                "official_identifier": "gss:E05005209",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Church",
+                "official_identifier": "gss:E05005210",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clayton-le-Moors",
+                "official_identifier": "gss:E05005211",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Huncoat",
+                "official_identifier": "gss:E05005212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Immanuel",
+                "official_identifier": "gss:E05005213",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milnshaw",
+                "official_identifier": "gss:E05005214",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Netherton",
+                "official_identifier": "gss:E05005215",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Overton",
+                "official_identifier": "gss:E05005216",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peel",
+                "official_identifier": "gss:E05005217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rishton",
+                "official_identifier": "gss:E05005218",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Spring Hill",
+                "official_identifier": "gss:E05005221",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Andrew's",
+                "official_identifier": "gss:E05005219",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Oswald's",
+                "official_identifier": "gss:E05005220",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Hyndburn",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://democracy.hyndburnbc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.hyndburnbc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.hyndburnbc.gov.uk",
             "cms_type": "ModernGov"
         }

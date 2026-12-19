@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bere Ferrers",
+                "official_identifier": "gss:E05010550",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bridestowe",
+                "official_identifier": "gss:E05010551",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckland Monachorum",
+                "official_identifier": "gss:E05010552",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burrator",
+                "official_identifier": "gss:E05010553",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chagford",
+                "official_identifier": "gss:E05010554",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dartmoor",
+                "official_identifier": "gss:E05010555",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Drewsteignton",
+                "official_identifier": "gss:E05010556",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exbourne",
+                "official_identifier": "gss:E05010557",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatherleigh",
+                "official_identifier": "gss:E05010558",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mary Tavy",
+                "official_identifier": "gss:E05010559",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milton Ford",
+                "official_identifier": "gss:E05010560",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Okehampton North",
+                "official_identifier": "gss:E05010561",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Okehampton South",
+                "official_identifier": "gss:E05010562",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Tawton",
+                "official_identifier": "gss:E05010563",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tamarside",
+                "official_identifier": "gss:E05010564",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tavistock North",
+                "official_identifier": "gss:E05010565",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tavistock South East",
+                "official_identifier": "gss:E05010566",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tavistock South West",
+                "official_identifier": "gss:E05010567",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "West Devon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://democracy.swdevon.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.swdevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.swdevon.gov.uk",
             "cms_type": "ModernGov"
         }

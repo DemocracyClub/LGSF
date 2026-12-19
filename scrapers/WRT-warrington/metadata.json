@@ -1,4 +1,143 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Appleton",
+                "official_identifier": "gss:E05011024",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bewsey & Whitecross",
+                "official_identifier": "gss:E05011025",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Birchwood",
+                "official_identifier": "gss:E05011026",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burtonwood & Winwick",
+                "official_identifier": "gss:E05011027",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chapelford & Old Hall",
+                "official_identifier": "gss:E05011028",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Culcheth, Glazebury & Croft",
+                "official_identifier": "gss:E05011029",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fairfield & Howley",
+                "official_identifier": "gss:E05011030",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grappenhall",
+                "official_identifier": "gss:E05011031",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Sankey North & Whittle Hall",
+                "official_identifier": "gss:E05011032",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Sankey South",
+                "official_identifier": "gss:E05011033",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Latchford East",
+                "official_identifier": "gss:E05011034",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Latchford West",
+                "official_identifier": "gss:E05011035",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lymm North & Thelwall",
+                "official_identifier": "gss:E05011036",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lymm South",
+                "official_identifier": "gss:E05011037",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Orford",
+                "official_identifier": "gss:E05011038",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penketh & Cuerdley",
+                "official_identifier": "gss:E05011039",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Poplars & Hulme",
+                "official_identifier": "gss:E05011040",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Poulton North",
+                "official_identifier": "gss:E05011041",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Poulton South",
+                "official_identifier": "gss:E05011042",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rixton & Woolston",
+                "official_identifier": "gss:E05011043",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stockton Heath",
+                "official_identifier": "gss:E05011044",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westbrook",
+                "official_identifier": "gss:E05011045",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2028-05-03",
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "Warrington",
         "created": "1998-04-01T00:00:00Z",

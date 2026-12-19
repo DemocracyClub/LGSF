@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbey Hill",
+                "official_identifier": "gss:E05010673",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Annesley & Kirkby Woodhouse",
+                "official_identifier": "gss:E05010674",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashfields",
+                "official_identifier": "gss:E05010675",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carsic",
+                "official_identifier": "gss:E05010676",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greenwood & Summit",
+                "official_identifier": "gss:E05010692",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hucknall Central",
+                "official_identifier": "gss:E05010678",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hucknall North",
+                "official_identifier": "gss:E05010679",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hucknall South",
+                "official_identifier": "gss:E05010680",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hucknall West",
+                "official_identifier": "gss:E05010681",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Huthwaite & Brierley",
+                "official_identifier": "gss:E05010682",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsway",
+                "official_identifier": "gss:E05010684",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirkby Cross & Portland",
+                "official_identifier": "gss:E05010685",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Larwood",
+                "official_identifier": "gss:E05010686",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leamington",
+                "official_identifier": "gss:E05010687",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Selston",
+                "official_identifier": "gss:E05010689",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Skegby",
+                "official_identifier": "gss:E05010690",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stanton Hill & Teversal",
+                "official_identifier": "gss:E05010691",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton Central & New Cross",
+                "official_identifier": "gss:E05010677",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton Junction & Harlow Wood",
+                "official_identifier": "gss:E05010693",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton St Mary's",
+                "official_identifier": "gss:E05010688",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Dales",
+                "official_identifier": "gss:E05010694",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Underwood",
+                "official_identifier": "gss:E05010695",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westwood & Jacksdale",
+                "official_identifier": "gss:E05010683",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "Ashfield electoral ward name change Dec 2020",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Ashfield",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +161,11 @@
             "base_url": "https://democracy.ashfield.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.ashfield.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.ashfield.gov.uk",
             "cms_type": "ModernGov"
         }

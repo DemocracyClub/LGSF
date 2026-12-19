@@ -1,4 +1,76 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bush Fair",
+                "official_identifier": "gss:E05015680",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Church Langley North & Newhall",
+                "official_identifier": "gss:E05015681",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Church Langley South & Potter Street",
+                "official_identifier": "gss:E05015682",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Parndon",
+                "official_identifier": "gss:E05015683",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Latton Bush & Stewards",
+                "official_identifier": "gss:E05015684",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Parndon & Town Centre",
+                "official_identifier": "gss:E05015685",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mark Hall",
+                "official_identifier": "gss:E05015686",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Netteswell",
+                "official_identifier": "gss:E05015687",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Harlow",
+                "official_identifier": "gss:E05015688",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Passmores",
+                "official_identifier": "gss:E05015689",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sumners & Kingsmoor",
+                "official_identifier": "gss:E05015690",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Harlow (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Harlow",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +89,11 @@
             "base_url": "https://harlow.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://harlow.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://harlow.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

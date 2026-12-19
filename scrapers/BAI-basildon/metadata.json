@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Billericay East",
+                "official_identifier": "gss:E05015637",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Billericay West",
+                "official_identifier": "gss:E05015638",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burstead",
+                "official_identifier": "gss:E05015639",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castledon & Crouch",
+                "official_identifier": "gss:E05015640",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fryerns",
+                "official_identifier": "gss:E05015641",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Laindon Park",
+                "official_identifier": "gss:E05015642",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Langdon Hills",
+                "official_identifier": "gss:E05015643",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lee Chapel North",
+                "official_identifier": "gss:E05015644",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nethermayne",
+                "official_identifier": "gss:E05015645",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pitsea North West",
+                "official_identifier": "gss:E05015646",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pitsea South East",
+                "official_identifier": "gss:E05015647",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Martin's",
+                "official_identifier": "gss:E05015648",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wickford North",
+                "official_identifier": "gss:E05015649",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wickford Park",
+                "official_identifier": "gss:E05015650",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Basildon (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Basildon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://www.basildonmeetings.info",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://www.basildonmeetings.info",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://www.basildonmeetings.info",
             "cms_type": "ModernGov"
         }

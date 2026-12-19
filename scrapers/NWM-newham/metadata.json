@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Beckton",
+                "official_identifier": "gss:E05013904",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Boleyn",
+                "official_identifier": "gss:E05013905",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Canning Town North",
+                "official_identifier": "gss:E05013906",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Canning Town South",
+                "official_identifier": "gss:E05013907",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Custom House",
+                "official_identifier": "gss:E05013908",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Ham",
+                "official_identifier": "gss:E05013909",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Ham South",
+                "official_identifier": "gss:E05013910",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Forest Gate North",
+                "official_identifier": "gss:E05013911",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Forest Gate South",
+                "official_identifier": "gss:E05013912",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Green Street East",
+                "official_identifier": "gss:E05013913",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Green Street West",
+                "official_identifier": "gss:E05013914",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Little Ilford",
+                "official_identifier": "gss:E05013915",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Manor Park",
+                "official_identifier": "gss:E05013916",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Maryland",
+                "official_identifier": "gss:E05013917",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Plaistow North",
+                "official_identifier": "gss:E05013918",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Plaistow South",
+                "official_identifier": "gss:E05013919",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Plaistow West & Canning Town East",
+                "official_identifier": "gss:E05013920",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Plashet",
+                "official_identifier": "gss:E05013921",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Royal Albert",
+                "official_identifier": "gss:E05013922",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Royal Victoria",
+                "official_identifier": "gss:E05013923",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stratford",
+                "official_identifier": "gss:E05013924",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stratford Olympic Park",
+                "official_identifier": "gss:E05013925",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wall End",
+                "official_identifier": "gss:E05013926",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Ham",
+                "official_identifier": "gss:E05013927",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Newham (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "London Borough of Newham",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://mgov.newham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://mgov.newham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://mgov.newham.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Acle",
+                "official_identifier": "gss:E05005757",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Aylsham",
+                "official_identifier": "gss:E05005758",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blofield with South Walsham",
+                "official_identifier": "gss:E05005759",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brundall",
+                "official_identifier": "gss:E05005760",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burlingham",
+                "official_identifier": "gss:E05005761",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buxton",
+                "official_identifier": "gss:E05005762",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coltishall",
+                "official_identifier": "gss:E05015560",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Drayton North",
+                "official_identifier": "gss:E05005764",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Drayton South",
+                "official_identifier": "gss:E05005765",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eynesford",
+                "official_identifier": "gss:E05005766",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Witchingham",
+                "official_identifier": "gss:E05005767",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hellesdon North West",
+                "official_identifier": "gss:E05005768",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hellesdon South East",
+                "official_identifier": "gss:E05005769",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hevingham",
+                "official_identifier": "gss:E05005770",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horsford and Felthorpe",
+                "official_identifier": "gss:E05005771",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marshes",
+                "official_identifier": "gss:E05005772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Catton and Sprowston West",
+                "official_identifier": "gss:E05005773",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Plumstead",
+                "official_identifier": "gss:E05005774",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Reepham",
+                "official_identifier": "gss:E05005775",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Spixworth with St Faiths",
+                "official_identifier": "gss:E05015561",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sprowston Central",
+                "official_identifier": "gss:E05005777",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sprowston East",
+                "official_identifier": "gss:E05005778",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Taverham North",
+                "official_identifier": "gss:E05005779",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Taverham South",
+                "official_identifier": "gss:E05005780",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thorpe St Andrew North West",
+                "official_identifier": "gss:E05005781",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thorpe St Andrew South East",
+                "official_identifier": "gss:E05005782",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wroxham",
+                "official_identifier": "gss:E05005783",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Broadland (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Broadland",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://democracy.southnorfolkandbroadland.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.southnorfolkandbroadland.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.southnorfolkandbroadland.gov.uk",
             "cms_type": "ModernGov"
         }

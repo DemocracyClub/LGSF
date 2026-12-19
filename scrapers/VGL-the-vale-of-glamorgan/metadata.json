@@ -1,4 +1,155 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Baruc",
+                "official_identifier": "gss:W05001379",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Buttrills",
+                "official_identifier": "gss:W05001380",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cadoc",
+                "official_identifier": "gss:W05001381",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Castleland",
+                "official_identifier": "gss:W05001382",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cornerswell",
+                "official_identifier": "gss:W05001383",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Court",
+                "official_identifier": "gss:W05001384",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cowbridge",
+                "official_identifier": "gss:W05001385",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dinas Powys",
+                "official_identifier": "gss:W05001386",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dyfan",
+                "official_identifier": "gss:W05001387",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gibbonsdown",
+                "official_identifier": "gss:W05001388",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Illtyd",
+                "official_identifier": "gss:W05001389",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandough",
+                "official_identifier": "gss:W05001390",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandow",
+                "official_identifier": "gss:W05001391",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llantwit Major",
+                "official_identifier": "gss:W05001392",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Peterston-super-Ely",
+                "official_identifier": "gss:W05001393",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Plymouth",
+                "official_identifier": "gss:W05001394",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhoose",
+                "official_identifier": "gss:W05001395",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Athan",
+                "official_identifier": "gss:W05001396",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Augustine's",
+                "official_identifier": "gss:W05001399",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Bride's Major",
+                "official_identifier": "gss:W05001397",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Nicholas and Llancarfan",
+                "official_identifier": "gss:W05001398",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stanwell",
+                "official_identifier": "gss:W05001400",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sully",
+                "official_identifier": "gss:W05001401",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wenvoe",
+                "official_identifier": "gss:W05001402",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County Borough of the Vale of Glamorgan (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "The Vale of Glamorgan",
         "created": "1996-04-01T00:00:00Z",

@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bletchingley & Nutfield",
+                "official_identifier": "gss:E05015885",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burstow, Horne & Outwood",
+                "official_identifier": "gss:E05015886",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chaldon",
+                "official_identifier": "gss:E05015887",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dormansland & Felbridge",
+                "official_identifier": "gss:E05015888",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godstone",
+                "official_identifier": "gss:E05015889",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harestone",
+                "official_identifier": "gss:E05015890",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Limpsfield",
+                "official_identifier": "gss:E05015891",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lingfield & Crowhurst",
+                "official_identifier": "gss:E05015892",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oxted North",
+                "official_identifier": "gss:E05015893",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oxted South",
+                "official_identifier": "gss:E05015894",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Portley & Queens Park",
+                "official_identifier": "gss:E05015895",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tatsfield & Titsey",
+                "official_identifier": "gss:E05015896",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Valley",
+                "official_identifier": "gss:E05015897",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warlingham East & Chelsham & Farleigh",
+                "official_identifier": "gss:E05015898",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warlingham West",
+                "official_identifier": "gss:E05015899",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westway",
+                "official_identifier": "gss:E05015900",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whyteleafe",
+                "official_identifier": "gss:E05015901",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woldingham",
+                "official_identifier": "gss:E05015902",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Tandridge (Electoral Changes) Order 2024",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Tandridge",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +133,11 @@
             "base_url": "https://tandridge.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://tandridge.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://tandridge.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

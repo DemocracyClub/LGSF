@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Berechurch",
+                "official_identifier": "gss:E05010827",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05010828",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greenstead",
+                "official_identifier": "gss:E05010829",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Highwoods",
+                "official_identifier": "gss:E05010830",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lexden & Braiswick",
+                "official_identifier": "gss:E05010831",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marks Tey & Layer",
+                "official_identifier": "gss:E05010832",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mersea & Pyefleet",
+                "official_identifier": "gss:E05010833",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mile End",
+                "official_identifier": "gss:E05010834",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Town & Christ Church",
+                "official_identifier": "gss:E05010835",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Heath & The Hythe",
+                "official_identifier": "gss:E05010836",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Prettygate",
+                "official_identifier": "gss:E05010837",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural North",
+                "official_identifier": "gss:E05010838",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shrub End",
+                "official_identifier": "gss:E05010840",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Anne's & St John's",
+                "official_identifier": "gss:E05010839",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stanway",
+                "official_identifier": "gss:E05010841",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tiptree",
+                "official_identifier": "gss:E05010842",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wivenhoe",
+                "official_identifier": "gss:E05010843",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "Colchester",
         "created": "1974-04-01T00:00:00Z",

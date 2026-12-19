@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Belfairs",
+                "official_identifier": "gss:E05002212",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blenheim Park",
+                "official_identifier": "gss:E05002213",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chalkwell",
+                "official_identifier": "gss:E05002214",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eastwood Park",
+                "official_identifier": "gss:E05002215",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kursaal",
+                "official_identifier": "gss:E05002216",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leigh",
+                "official_identifier": "gss:E05002217",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Milton",
+                "official_identifier": "gss:E05002218",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Prittlewell",
+                "official_identifier": "gss:E05002219",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shoeburyness",
+                "official_identifier": "gss:E05002222",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southchurch",
+                "official_identifier": "gss:E05002223",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Laurence",
+                "official_identifier": "gss:E05002220",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Luke's",
+                "official_identifier": "gss:E05002221",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thorpe",
+                "official_identifier": "gss:E05002224",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Victoria",
+                "official_identifier": "gss:E05002225",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Leigh",
+                "official_identifier": "gss:E05002227",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Shoebury",
+                "official_identifier": "gss:E05002228",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westborough",
+                "official_identifier": "gss:E05002226",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Southend-on-Sea",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "http://democracy.southend.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.southend.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.southend.gov.uk",
             "cms_type": "ModernGov"
         }

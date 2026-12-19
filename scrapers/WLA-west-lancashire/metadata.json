@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aughton & Holborn",
+                "official_identifier": "gss:E05014929",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burscough Bridge & Rufford",
+                "official_identifier": "gss:E05014930",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burscough Town",
+                "official_identifier": "gss:E05014931",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Meols & Hesketh Bank",
+                "official_identifier": "gss:E05014932",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Skelmersdale",
+                "official_identifier": "gss:E05014933",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ormskirk East",
+                "official_identifier": "gss:E05014934",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ormskirk West",
+                "official_identifier": "gss:E05014935",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural North East",
+                "official_identifier": "gss:E05014936",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural South",
+                "official_identifier": "gss:E05014937",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural West",
+                "official_identifier": "gss:E05014938",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Skelmersdale North",
+                "official_identifier": "gss:E05014939",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Skelmersdale South",
+                "official_identifier": "gss:E05014940",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tanhouse & Skelmersdale Town Centre",
+                "official_identifier": "gss:E05014941",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tarleton Village",
+                "official_identifier": "gss:E05014942",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Up Holland",
+                "official_identifier": "gss:E05014943",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The West Lancashire (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "West Lancashire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +113,11 @@
             "base_url": "https://democracy.westlancs.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.westlancs.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.westlancs.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,64 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Devonshire",
+                "official_identifier": "gss:E05011574",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hampden Park",
+                "official_identifier": "gss:E05011575",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Langney",
+                "official_identifier": "gss:E05011576",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Meads",
+                "official_identifier": "gss:E05011577",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Town",
+                "official_identifier": "gss:E05011578",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ratton",
+                "official_identifier": "gss:E05011579",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sovereign",
+                "official_identifier": "gss:E05011581",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Anthony's",
+                "official_identifier": "gss:E05011580",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upperton",
+                "official_identifier": "gss:E05011582",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Eastbourne (Electoral Changes) Order 2016",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Eastbourne",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +77,11 @@
             "base_url": "https://democracy.lewes-eastbourne.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.lewes-eastbourne.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.lewes-eastbourne.gov.uk",
             "cms_type": "ModernGov"
         }

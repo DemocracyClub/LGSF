@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Aldridge Central & South",
+                "official_identifier": "gss:E05016433",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Aldridge North & Walsall Wood",
+                "official_identifier": "gss:E05016434",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Beechdale, Leamore & Reedswood",
+                "official_identifier": "gss:E05016435",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bentley & Darlaston North",
+                "official_identifier": "gss:E05016436",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bloxwich East & Blakenall Heath",
+                "official_identifier": "gss:E05016437",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bloxwich West",
+                "official_identifier": "gss:E05016438",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brownhills",
+                "official_identifier": "gss:E05016439",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Darlaston South",
+                "official_identifier": "gss:E05016440",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Harden, Goscote & Ryecroft",
+                "official_identifier": "gss:E05016441",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "New Invention",
+                "official_identifier": "gss:E05016442",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Paddock",
+                "official_identifier": "gss:E05016443",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Palfrey & The Delves",
+                "official_identifier": "gss:E05016444",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pelsall",
+                "official_identifier": "gss:E05016445",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pheasey Park Farm",
+                "official_identifier": "gss:E05016446",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pleck",
+                "official_identifier": "gss:E05016447",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rushall-Shelfield",
+                "official_identifier": "gss:E05016448",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Short Heath",
+                "official_identifier": "gss:E05016449",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Matthew's",
+                "official_identifier": "gss:E05016450",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Streetly",
+                "official_identifier": "gss:E05016451",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Willenhall",
+                "official_identifier": "gss:E05016452",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Walsall (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Walsall",
         "created": "1974-04-01T00:00:00Z",

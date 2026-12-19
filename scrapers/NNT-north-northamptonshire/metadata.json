@@ -1,4 +1,196 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Avondale Grange",
+                "official_identifier": "gss:E05016203",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Barton Seagrave & Burton Latimer",
+                "official_identifier": "gss:E05016204",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brickhill & Queensway",
+                "official_identifier": "gss:E05016205",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Corby West",
+                "official_identifier": "gss:E05016206",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Croyland & Swanspool",
+                "official_identifier": "gss:E05016207",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Desborough",
+                "official_identifier": "gss:E05016208",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Earls Barton",
+                "official_identifier": "gss:E05016209",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Finedon",
+                "official_identifier": "gss:E05016210",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Geddington & Stanion",
+                "official_identifier": "gss:E05016211",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gretton & Weldon",
+                "official_identifier": "gss:E05016212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hatton Park",
+                "official_identifier": "gss:E05016213",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Higham Ferrers",
+                "official_identifier": "gss:E05016214",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Irchester",
+                "official_identifier": "gss:E05016215",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Irthlingborough",
+                "official_identifier": "gss:E05016216",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ise",
+                "official_identifier": "gss:E05016217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kettering Central",
+                "official_identifier": "gss:E05016218",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kettering North",
+                "official_identifier": "gss:E05016219",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingswood",
+                "official_identifier": "gss:E05016220",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lloyds & Corby Village",
+                "official_identifier": "gss:E05016221",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakley",
+                "official_identifier": "gss:E05016222",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oundle",
+                "official_identifier": "gss:E05016223",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pemberton",
+                "official_identifier": "gss:E05016224",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pipers Hill",
+                "official_identifier": "gss:E05016225",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Raunds",
+                "official_identifier": "gss:E05016226",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rothwell & Mawsley",
+                "official_identifier": "gss:E05016227",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rushden Lakes",
+                "official_identifier": "gss:E05016228",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rushden South",
+                "official_identifier": "gss:E05016229",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Michael",
+                "official_identifier": "gss:E05016230",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Peter",
+                "official_identifier": "gss:E05016231",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thrapston",
+                "official_identifier": "gss:E05016232",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Victoria",
+                "official_identifier": "gss:E05016233",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The North Northamptonshire (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "North Northamptonshire",
         "created": "2020-05-07T00:00:00Z",
@@ -17,11 +209,11 @@
             "base_url": "https://northnorthants.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://northnorthants.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://northnorthants.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

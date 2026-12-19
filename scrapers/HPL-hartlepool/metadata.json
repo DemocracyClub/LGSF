@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Burn Valley",
+                "official_identifier": "gss:E05013038",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "De Bruce",
+                "official_identifier": "gss:E05013039",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fens & Greatham",
+                "official_identifier": "gss:E05013040",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Foggy Furze",
+                "official_identifier": "gss:E05013041",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hart",
+                "official_identifier": "gss:E05013042",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Headland & Harbour",
+                "official_identifier": "gss:E05013043",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Manor House",
+                "official_identifier": "gss:E05013044",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rossmere",
+                "official_identifier": "gss:E05013045",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rural West",
+                "official_identifier": "gss:E05013046",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Seaton",
+                "official_identifier": "gss:E05013047",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Throston",
+                "official_identifier": "gss:E05013048",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Victoria",
+                "official_identifier": "gss:E05013049",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Hartlepool (Electoral Changes) Order 2019",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Hartlepool",
         "created": "1996-04-01T00:00:00Z",

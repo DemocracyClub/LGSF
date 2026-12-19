@@ -1,4 +1,532 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Altarnun & Stoke Climsland",
+                "official_identifier": "gss:E05013837",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bodmin St Mary's & St Leonard",
+                "official_identifier": "gss:E05013273",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bodmin St Petroc's",
+                "official_identifier": "gss:E05013274",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bude",
+                "official_identifier": "gss:E05013275",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Callington & St Dominic",
+                "official_identifier": "gss:E05013276",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Calstock",
+                "official_identifier": "gss:E05013277",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Camborne Roskear & Tuckingmill",
+                "official_identifier": "gss:E05013278",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Camborne Trelowarren",
+                "official_identifier": "gss:E05013279",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Camborne West & Treswithian",
+                "official_identifier": "gss:E05013280",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Camelford & Boscastle",
+                "official_identifier": "gss:E05013281",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Constantine, Mabe & Mawnan",
+                "official_identifier": "gss:E05013282",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Crowan, Sithney & Wendron",
+                "official_identifier": "gss:E05013838",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Falmouth Arwenack",
+                "official_identifier": "gss:E05013284",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Falmouth Boslowick",
+                "official_identifier": "gss:E05013839",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Falmouth Penwerris",
+                "official_identifier": "gss:E05013286",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Falmouth Trescobeas & Budock",
+                "official_identifier": "gss:E05013840",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Feock & Kea",
+                "official_identifier": "gss:E05013288",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Four Lanes, Beacon & Troon",
+                "official_identifier": "gss:E05013289",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Fowey, Tywardreath & Par",
+                "official_identifier": "gss:E05013290",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gloweth, Malabar & Shortlanesend",
+                "official_identifier": "gss:E05013291",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwinear-Gwithian & Hayle East",
+                "official_identifier": "gss:E05013292",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hayle West",
+                "official_identifier": "gss:E05013293",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Helston North",
+                "official_identifier": "gss:E05013841",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Helston South & Meneage",
+                "official_identifier": "gss:E05013295",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Illogan & Portreath",
+                "official_identifier": "gss:E05013842",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Land's End",
+                "official_identifier": "gss:E05013297",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lanivet, Blisland & Bodmin St Lawrence",
+                "official_identifier": "gss:E05013298",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lanner, Stithians & Gwennap",
+                "official_identifier": "gss:E05013843",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Launceston North & North Petherwin",
+                "official_identifier": "gss:E05013844",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Launceston South",
+                "official_identifier": "gss:E05013301",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Liskeard Central",
+                "official_identifier": "gss:E05016235",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Liskeard South & Dobwalls",
+                "official_identifier": "gss:E05013303",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Long Rock, Marazion & St Erth",
+                "official_identifier": "gss:E05013845",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Looe East & Deviock",
+                "official_identifier": "gss:E05013305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Looe West, Pelynt, Lansallos & Lanteglos",
+                "official_identifier": "gss:E05013306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lostwithiel & Lanreath",
+                "official_identifier": "gss:E05013307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ludgvan, Madron, Gulval & Heamoor",
+                "official_identifier": "gss:E05013308",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lynher",
+                "official_identifier": "gss:E05013309",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mevagissey & St Austell Bay",
+                "official_identifier": "gss:E05013846",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mousehole, Newlyn & St Buryan",
+                "official_identifier": "gss:E05013311",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mullion & St Keverne",
+                "official_identifier": "gss:E05013312",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mylor, Perranarworthal & Ponsanooth",
+                "official_identifier": "gss:E05013313",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newquay Central & Pentire",
+                "official_identifier": "gss:E05013314",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newquay Porth & Tretherras",
+                "official_identifier": "gss:E05013315",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newquay Trenance",
+                "official_identifier": "gss:E05013847",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Padstow",
+                "official_identifier": "gss:E05013317",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penryn",
+                "official_identifier": "gss:E05013848",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penwithick & Boscoppa",
+                "official_identifier": "gss:E05013319",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penzance East",
+                "official_identifier": "gss:E05013320",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penzance Promenade",
+                "official_identifier": "gss:E05013321",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Perranporth",
+                "official_identifier": "gss:E05013849",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pool & Tehidy",
+                "official_identifier": "gss:E05013323",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Porthleven, Breage & Germoe",
+                "official_identifier": "gss:E05013324",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Poundstock",
+                "official_identifier": "gss:E05013325",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Probus & St Erme",
+                "official_identifier": "gss:E05013850",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rame Peninsula & St Germans",
+                "official_identifier": "gss:E05013327",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Redruth Central, Carharrack & St Day",
+                "official_identifier": "gss:E05013851",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Redruth North",
+                "official_identifier": "gss:E05013329",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Redruth South",
+                "official_identifier": "gss:E05013330",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Roche & Bugle",
+                "official_identifier": "gss:E05013331",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Saltash Essa",
+                "official_identifier": "gss:E05013348",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Saltash Tamar",
+                "official_identifier": "gss:E05013349",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Saltash Trematon & Landrake",
+                "official_identifier": "gss:E05013350",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Agnes",
+                "official_identifier": "gss:E05013852",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Austell Bethel & Holmbush",
+                "official_identifier": "gss:E05013853",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Austell Central & Gover",
+                "official_identifier": "gss:E05013854",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Austell Poltair & Mount Charles",
+                "official_identifier": "gss:E05013836",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Blazey",
+                "official_identifier": "gss:E05013336",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Cleer & Menheniot",
+                "official_identifier": "gss:E05016234",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Columb Major, St Mawgan & St Wenn",
+                "official_identifier": "gss:E05013338",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Columb Minor & Colan",
+                "official_identifier": "gss:E05013855",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Dennis & St Enoder",
+                "official_identifier": "gss:E05013856",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Goran, Tregony & the Roseland",
+                "official_identifier": "gss:E05013341",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Ives East, Lelant & Carbis Bay",
+                "official_identifier": "gss:E05013857",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Ives West & Towednack",
+                "official_identifier": "gss:E05013858",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Mewan & Grampound",
+                "official_identifier": "gss:E05013859",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Newlyn East, Cubert & Goonhavern",
+                "official_identifier": "gss:E05013860",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Stephen-in-Brannel",
+                "official_identifier": "gss:E05013346",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Teath & Tintagel",
+                "official_identifier": "gss:E05013347",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stratton, Kilkhampton & Morwenstow",
+                "official_identifier": "gss:E05013351",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Threemilestone & Chacewater",
+                "official_identifier": "gss:E05013861",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Torpoint",
+                "official_identifier": "gss:E05013353",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Truro Boscawen & Redannick",
+                "official_identifier": "gss:E05013354",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Truro Moresk & Trehaverne",
+                "official_identifier": "gss:E05013355",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Truro Tregolls",
+                "official_identifier": "gss:E05013356",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wadebridge East & St Minver",
+                "official_identifier": "gss:E05013357",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wadebridge West & St Mabyn",
+                "official_identifier": "gss:E05013358",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Cornwall (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Cornwall",
         "created": "2009-04-01T00:00:00Z",
@@ -17,11 +545,11 @@
             "base_url": "https://democracy.cornwall.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.cornwall.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.cornwall.gov.uk",
             "cms_type": "ModernGov"
         }

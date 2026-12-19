@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Beacon & Bents",
+                "official_identifier": "gss:E05016262",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bede",
+                "official_identifier": "gss:E05016263",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Biddick & All Saints",
+                "official_identifier": "gss:E05016264",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Boldon Colliery",
+                "official_identifier": "gss:E05016265",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cleadon Park & Harton Moor",
+                "official_identifier": "gss:E05016266",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cleadon Village & East Boldon",
+                "official_identifier": "gss:E05016267",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fellgate & Hedworth",
+                "official_identifier": "gss:E05016268",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Harton",
+                "official_identifier": "gss:E05016269",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hebburn North",
+                "official_identifier": "gss:E05016270",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hebburn South",
+                "official_identifier": "gss:E05016271",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Horsley Hill & Westoe Crown",
+                "official_identifier": "gss:E05016272",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Monkton",
+                "official_identifier": "gss:E05016273",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Primrose",
+                "official_identifier": "gss:E05016274",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Simonside & Rekendyke",
+                "official_identifier": "gss:E05016275",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Park",
+                "official_identifier": "gss:E05016276",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Westoe",
+                "official_identifier": "gss:E05016277",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whitburn & Marsden",
+                "official_identifier": "gss:E05016278",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whiteleas",
+                "official_identifier": "gss:E05016279",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The South Tyneside (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "South Tyneside",
         "created": "1974-04-01T00:00:00Z",

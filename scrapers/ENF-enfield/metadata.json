@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Arnos Grove",
+                "official_identifier": "gss:E05013672",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bowes",
+                "official_identifier": "gss:E05013673",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brimsdown",
+                "official_identifier": "gss:E05013674",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bullsmoor",
+                "official_identifier": "gss:E05013675",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bush Hill Park",
+                "official_identifier": "gss:E05013676",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Carterhatch",
+                "official_identifier": "gss:E05013677",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cockfosters",
+                "official_identifier": "gss:E05013678",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Edmonton Green",
+                "official_identifier": "gss:E05013679",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Enfield Lock",
+                "official_identifier": "gss:E05013680",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Grange Park",
+                "official_identifier": "gss:E05013681",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Haselbury",
+                "official_identifier": "gss:E05013682",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Highfield",
+                "official_identifier": "gss:E05013683",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Jubilee",
+                "official_identifier": "gss:E05013684",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lower Edmonton",
+                "official_identifier": "gss:E05013685",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "New Southgate",
+                "official_identifier": "gss:E05013686",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Oakwood",
+                "official_identifier": "gss:E05013687",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Palmers Green",
+                "official_identifier": "gss:E05013688",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Ponders End",
+                "official_identifier": "gss:E05013689",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Ridgeway",
+                "official_identifier": "gss:E05013690",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Southbury",
+                "official_identifier": "gss:E05013691",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Southgate",
+                "official_identifier": "gss:E05013692",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Town",
+                "official_identifier": "gss:E05013693",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Upper Edmonton",
+                "official_identifier": "gss:E05013694",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Whitewebbs",
+                "official_identifier": "gss:E05013695",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Winchmore Hill",
+                "official_identifier": "gss:E05013696",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The London Borough of Enfield (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Enfield",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "https://governance.enfield.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://governance.enfield.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://governance.enfield.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05015507",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Allestree",
+                "official_identifier": "gss:E05015508",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Alvaston North",
+                "official_identifier": "gss:E05015509",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Alvaston South",
+                "official_identifier": "gss:E05015510",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Arboretum",
+                "official_identifier": "gss:E05015511",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blagreaves",
+                "official_identifier": "gss:E05015512",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chaddesden East",
+                "official_identifier": "gss:E05015513",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chaddesden North",
+                "official_identifier": "gss:E05015514",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chaddesden West",
+                "official_identifier": "gss:E05015515",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chellaston & Shelton Lock",
+                "official_identifier": "gss:E05015516",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Darley",
+                "official_identifier": "gss:E05015517",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Littleover",
+                "official_identifier": "gss:E05015518",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mackworth & New Zealand",
+                "official_identifier": "gss:E05015519",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mickleover",
+                "official_identifier": "gss:E05015520",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Normanton",
+                "official_identifier": "gss:E05015521",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakwood",
+                "official_identifier": "gss:E05015522",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sinfin & Osmaston",
+                "official_identifier": "gss:E05015523",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Spondon",
+                "official_identifier": "gss:E05015524",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Derby (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Derby",
         "created": "1997-04-01T00:00:00Z",

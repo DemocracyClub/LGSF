@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Anderston/City/Yorkhill",
+                "official_identifier": "gss:S13002976",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Baillieston",
+                "official_identifier": "gss:S13002986",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Calton",
+                "official_identifier": "gss:S13002975",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Canal",
+                "official_identifier": "gss:S13002982",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cardonald",
+                "official_identifier": "gss:S13002970",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dennistoun",
+                "official_identifier": "gss:S13002988",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Drumchapel/Anniesland",
+                "official_identifier": "gss:S13002980",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Centre",
+                "official_identifier": "gss:S13002984",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Garscadden/Scotstounhill",
+                "official_identifier": "gss:S13002979",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Govan",
+                "official_identifier": "gss:S13002971",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Greater Pollok",
+                "official_identifier": "gss:S13002969",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hillhead",
+                "official_identifier": "gss:S13002977",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Langside",
+                "official_identifier": "gss:S13002973",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Linn",
+                "official_identifier": "gss:S13002967",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Maryhill",
+                "official_identifier": "gss:S13002981",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newlands/Auldburn",
+                "official_identifier": "gss:S13002968",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North East",
+                "official_identifier": "gss:S13003133",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Partick East/Kelvindale",
+                "official_identifier": "gss:S13002989",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pollokshields",
+                "official_identifier": "gss:S13002972",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shettleston",
+                "official_identifier": "gss:S13002985",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southside Central",
+                "official_identifier": "gss:S13002974",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Springburn/Robroyston",
+                "official_identifier": "gss:S13002983",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Victoria Park",
+                "official_identifier": "gss:S13002978",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Glasgow and North Lanarkshire Boundaries Amendment Order 2018",
+        "start_date": "2019-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "Glasgow City",
         "created": "1996-04-01T00:00:00Z",

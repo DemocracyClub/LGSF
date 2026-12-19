@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Anglesey",
+                "official_identifier": "gss:E05014473",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bagots & Needwood",
+                "official_identifier": "gss:E05014474",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blythe",
+                "official_identifier": "gss:E05014475",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Branston",
+                "official_identifier": "gss:E05014476",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brizlincote",
+                "official_identifier": "gss:E05014477",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burton & Eton",
+                "official_identifier": "gss:E05014478",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crown",
+                "official_identifier": "gss:E05014479",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dove",
+                "official_identifier": "gss:E05014480",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heath",
+                "official_identifier": "gss:E05014481",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horninglow & Outwoods",
+                "official_identifier": "gss:E05014482",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shobnall",
+                "official_identifier": "gss:E05014483",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stapenhill",
+                "official_identifier": "gss:E05014484",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stramshall & Weaver",
+                "official_identifier": "gss:E05014485",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stretton",
+                "official_identifier": "gss:E05014486",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town",
+                "official_identifier": "gss:E05014487",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Winshill",
+                "official_identifier": "gss:E05014488",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The East Staffordshire (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Staffordshire",
         "created": "1974-04-01T00:00:00Z",

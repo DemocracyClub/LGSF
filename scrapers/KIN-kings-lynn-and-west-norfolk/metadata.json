@@ -1,4 +1,220 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Airfield",
+                "official_identifier": "gss:E05012321",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bircham with Rudhams",
+                "official_identifier": "gss:E05012322",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brancaster",
+                "official_identifier": "gss:E05012323",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burnham Market & Docking",
+                "official_identifier": "gss:E05012324",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clenchwarton",
+                "official_identifier": "gss:E05012325",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Denver",
+                "official_identifier": "gss:E05012326",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dersingham",
+                "official_identifier": "gss:E05012327",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Downham Old Town",
+                "official_identifier": "gss:E05012328",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Downham",
+                "official_identifier": "gss:E05012329",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Emneth & Outwell",
+                "official_identifier": "gss:E05012330",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fairstead",
+                "official_identifier": "gss:E05012331",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Feltwell",
+                "official_identifier": "gss:E05012332",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gayton & Grimston",
+                "official_identifier": "gss:E05012333",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gaywood Chase",
+                "official_identifier": "gss:E05012334",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gaywood Clock",
+                "official_identifier": "gss:E05012335",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gaywood North Bank",
+                "official_identifier": "gss:E05012336",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heacham",
+                "official_identifier": "gss:E05012337",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hunstanton",
+                "official_identifier": "gss:E05012338",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Massingham with Castle Acre",
+                "official_identifier": "gss:E05012339",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Methwold",
+                "official_identifier": "gss:E05012340",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Downham",
+                "official_identifier": "gss:E05012341",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Lynn",
+                "official_identifier": "gss:E05012342",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Snettisham",
+                "official_identifier": "gss:E05012344",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "South & West Lynn",
+                "official_identifier": "gss:E05012345",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Downham",
+                "official_identifier": "gss:E05012346",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Springwood",
+                "official_identifier": "gss:E05012347",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St. Margaret's with St. Nicholas",
+                "official_identifier": "gss:E05012343",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Terrington",
+                "official_identifier": "gss:E05012348",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Woottons",
+                "official_identifier": "gss:E05012349",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tilney, Mershe Lande & Wiggenhall",
+                "official_identifier": "gss:E05012350",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upwell & Delph",
+                "official_identifier": "gss:E05012351",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walsoken, West Walton & Walpole",
+                "official_identifier": "gss:E05012352",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watlington",
+                "official_identifier": "gss:E05012353",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Winch",
+                "official_identifier": "gss:E05012354",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wissey",
+                "official_identifier": "gss:E05012355",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The King's Lynn and West Norfolk (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "King's Lynn and West Norfolk",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +233,11 @@
             "base_url": "http://democracy.west-norfolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.west-norfolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.west-norfolk.gov.uk",
             "cms_type": "ModernGov"
         }

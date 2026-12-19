@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ansdell & Fairhaven",
+                "official_identifier": "gss:E05014538",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashton",
+                "official_identifier": "gss:E05014539",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carnegie",
+                "official_identifier": "gss:E05014540",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Freckleton Village",
+                "official_identifier": "gss:E05014541",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heyhouses",
+                "official_identifier": "gss:E05014542",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kilgrimol",
+                "official_identifier": "gss:E05014543",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kilnhouse",
+                "official_identifier": "gss:E05014544",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirkham",
+                "official_identifier": "gss:E05014545",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lytham East",
+                "official_identifier": "gss:E05014546",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lytham West",
+                "official_identifier": "gss:E05014547",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Medlar-with-Wesham",
+                "official_identifier": "gss:E05014548",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park",
+                "official_identifier": "gss:E05014549",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural East Fylde",
+                "official_identifier": "gss:E05014550",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural North Fylde",
+                "official_identifier": "gss:E05014551",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staining",
+                "official_identifier": "gss:E05014552",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warton",
+                "official_identifier": "gss:E05014553",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wrea Green with Westby",
+                "official_identifier": "gss:E05014554",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Fylde (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Fylde",
         "created": "1974-04-01T00:00:00Z",

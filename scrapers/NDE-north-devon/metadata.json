@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Barnstaple Central",
+                "official_identifier": "gss:E05012412",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barnstaple with Pilton",
+                "official_identifier": "gss:E05012413",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barnstaple with Westacott",
+                "official_identifier": "gss:E05012414",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bickington",
+                "official_identifier": "gss:E05012415",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Nympton",
+                "official_identifier": "gss:E05012416",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bratton Fleming",
+                "official_identifier": "gss:E05012417",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braunton East",
+                "official_identifier": "gss:E05012418",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braunton West & Georgeham",
+                "official_identifier": "gss:E05012419",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chittlehampton",
+                "official_identifier": "gss:E05012420",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chulmleigh",
+                "official_identifier": "gss:E05012421",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Combe Martin",
+                "official_identifier": "gss:E05012422",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fremington",
+                "official_identifier": "gss:E05012423",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heanton Punchardon",
+                "official_identifier": "gss:E05012424",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ilfracombe East",
+                "official_identifier": "gss:E05012425",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ilfracombe West",
+                "official_identifier": "gss:E05012426",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Instow",
+                "official_identifier": "gss:E05012427",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Landkey",
+                "official_identifier": "gss:E05012428",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lynton & Lynmouth",
+                "official_identifier": "gss:E05012429",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marwood",
+                "official_identifier": "gss:E05012430",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mortehoe",
+                "official_identifier": "gss:E05012431",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newport",
+                "official_identifier": "gss:E05012432",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Molton",
+                "official_identifier": "gss:E05012433",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Roundswell",
+                "official_identifier": "gss:E05012434",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Molton",
+                "official_identifier": "gss:E05012435",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witheridge",
+                "official_identifier": "gss:E05012436",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The North Devon (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "North Devon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "https://democracy.northdevon.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.northdevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.northdevon.gov.uk",
             "cms_type": "ModernGov"
         }

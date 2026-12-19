@@ -1,4 +1,226 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Ashtead",
+                "official_identifier": "ESY:ashtead",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Banstead, Woodmansterne & Chipstead",
+                "official_identifier": "ESY:banstead-woodmansterne-chipstead",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bookham & Fetcham West",
+                "official_identifier": "ESY:bookham-fetcham-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Caterham Hill",
+                "official_identifier": "ESY:caterham-hill",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Caterham Valley",
+                "official_identifier": "ESY:caterham-valley",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cobham & Oxshott South",
+                "official_identifier": "ESY:cobham-oxshott-south",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dorking",
+                "official_identifier": "ESY:dorking",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dorking Hills",
+                "official_identifier": "ESY:dorking-hills",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dorking Rural",
+                "official_identifier": "ESY:dorking-rural",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Earlswood & Reigate South",
+                "official_identifier": "ESY:earlswood-reigate-south",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Epsom Town & Downs",
+                "official_identifier": "ESY:epsom-town-downs",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Epsom West",
+                "official_identifier": "ESY:epsom-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Esher, Claygate & Oxshott North",
+                "official_identifier": "ESY:esher-claygate-oxshott-north",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ewell Court, Auriol & Cuddington",
+                "official_identifier": "ESY:ewell-court-auriol-cuddington",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ewell Village, Stoneleigh & Nonsuch",
+                "official_identifier": "ESY:ewell-village-stoneleigh-nonsuch",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Godstone",
+                "official_identifier": "ESY:godstone",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hersham",
+                "official_identifier": "ESY:hersham",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Horley East",
+                "official_identifier": "ESY:horley-east",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Horley West, Salfords & Sidlow",
+                "official_identifier": "ESY:horley-west-salfords-sidlow",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leatherhead & Fetcham East",
+                "official_identifier": "ESY:leatherhead-fetcham-east",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lingfield",
+                "official_identifier": "ESY:lingfield",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Long Ditton, Hinchley Wood & Weston Green",
+                "official_identifier": "ESY:long-ditton-hinchley-wood-weston-green",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Merstham & Banstead South",
+                "official_identifier": "ESY:merstham-banstead-south",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nork & Tattenhams",
+                "official_identifier": "ESY:nork-tattenhams",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oxted",
+                "official_identifier": "ESY:oxted",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Redhill East & North Earlswood",
+                "official_identifier": "ESY:redhill-east-north-earlswood",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Redhill West & Meadvale",
+                "official_identifier": "ESY:redhill-west-meadvale",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Reigate",
+                "official_identifier": "ESY:reigate",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tadworth, Walton & Kingswood",
+                "official_identifier": "ESY:tadworth-walton-kingswood",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thames Ditton & East Molesey",
+                "official_identifier": "ESY:thames-ditton-east-molesey",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Walton",
+                "official_identifier": "ESY:walton",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Walton South & Oatlands",
+                "official_identifier": "ESY:walton-south-oatlands",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Warlingham",
+                "official_identifier": "ESY:warlingham",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Ewell",
+                "official_identifier": "ESY:west-ewell",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Molesey",
+                "official_identifier": "ESY:west-molesey",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weybridge",
+                "official_identifier": "ESY:weybridge",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Surrey (Structural Changes) Order 2026",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "East Surrey",
         "created": "2026-01-28T13:22:59.626989Z",

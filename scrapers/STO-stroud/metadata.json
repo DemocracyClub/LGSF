@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Amberley and Woodchester",
+                "official_identifier": "gss:E05013187",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Berkeley Vale",
+                "official_identifier": "gss:E05010969",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bisley",
+                "official_identifier": "gss:E05013188",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cainscross",
+                "official_identifier": "gss:E05013212",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cam East",
+                "official_identifier": "gss:E05010972",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cam West",
+                "official_identifier": "gss:E05010973",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chalford",
+                "official_identifier": "gss:E05013189",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coaley & Uley",
+                "official_identifier": "gss:E05010975",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dursley",
+                "official_identifier": "gss:E05010976",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hardwicke",
+                "official_identifier": "gss:E05015846",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingswood",
+                "official_identifier": "gss:E05013191",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Minchinhampton",
+                "official_identifier": "gss:E05013192",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nailsworth",
+                "official_identifier": "gss:E05013193",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Painswick & Upton",
+                "official_identifier": "gss:E05010981",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Randwick, Whiteshill & Ruscombe",
+                "official_identifier": "gss:E05010982",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rodborough",
+                "official_identifier": "gss:E05013194",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Severn",
+                "official_identifier": "gss:E05015847",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stonehouse",
+                "official_identifier": "gss:E05015848",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stroud Central",
+                "official_identifier": "gss:E05010986",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stroud Farmhill & Paganhill",
+                "official_identifier": "gss:E05010987",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stroud Slade",
+                "official_identifier": "gss:E05010988",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stroud Trinity",
+                "official_identifier": "gss:E05013197",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stroud Uplands",
+                "official_identifier": "gss:E05010990",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stroud Valley",
+                "official_identifier": "gss:E05010991",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Stanleys",
+                "official_identifier": "gss:E05010992",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thrupp",
+                "official_identifier": "gss:E05013198",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wotton-under-Edge",
+                "official_identifier": "gss:E05013199",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Stroud (Electoral Changes) Order 2024",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Stroud",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://stroud.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://stroud.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://stroud.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

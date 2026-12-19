@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Blackmore & Doddinghurst",
+                "official_identifier": "gss:E05015651",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brentwood North",
+                "official_identifier": "gss:E05015652",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brentwood South",
+                "official_identifier": "gss:E05015653",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brentwood West",
+                "official_identifier": "gss:E05015654",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brizes, Stondon Massey & South Weald",
+                "official_identifier": "gss:E05015655",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Herongate, Ingrave & West Horndon",
+                "official_identifier": "gss:E05015656",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hutton East",
+                "official_identifier": "gss:E05015657",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hutton North",
+                "official_identifier": "gss:E05015658",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hutton South",
+                "official_identifier": "gss:E05015659",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ingatestone, Fryerning & Mountnessing",
+                "official_identifier": "gss:E05015660",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pilgrims Hatch",
+                "official_identifier": "gss:E05015661",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shenfield",
+                "official_identifier": "gss:E05015662",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warley",
+                "official_identifier": "gss:E05015663",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Brentwood (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Brentwood",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +101,11 @@
             "base_url": "http://brentwood.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://brentwood.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://brentwood.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

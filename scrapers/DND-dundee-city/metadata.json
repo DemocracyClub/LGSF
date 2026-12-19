@@ -1,4 +1,58 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Coldside",
+                "official_identifier": "gss:S13002548",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East End",
+                "official_identifier": "gss:S13002551",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lochee",
+                "official_identifier": "gss:S13002546",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Maryfield",
+                "official_identifier": "gss:S13002549",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North East",
+                "official_identifier": "gss:S13002830",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strathmartine",
+                "official_identifier": "gss:S13002545",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "The Ferry",
+                "official_identifier": "gss:S13002552",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "West End",
+                "official_identifier": "gss:S13002547",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "2007 Boundaries",
+        "start_date": "2007-10-18"
+    },
     "everyelectiion_data": {
         "common_name": "Dundee City",
         "created": "1996-04-01T00:00:00Z",

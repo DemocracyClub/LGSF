@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05013864",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Battle",
+                "official_identifier": "gss:E05013865",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Caversham",
+                "official_identifier": "gss:E05013866",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Caversham Heights",
+                "official_identifier": "gss:E05013867",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Church",
+                "official_identifier": "gss:E05013868",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coley",
+                "official_identifier": "gss:E05013869",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Emmer Green",
+                "official_identifier": "gss:E05013870",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Katesgrove",
+                "official_identifier": "gss:E05013871",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kentwood",
+                "official_identifier": "gss:E05013872",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Norcot",
+                "official_identifier": "gss:E05013873",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Park",
+                "official_identifier": "gss:E05013874",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Redlands",
+                "official_identifier": "gss:E05013875",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southcote",
+                "official_identifier": "gss:E05013876",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thames",
+                "official_identifier": "gss:E05013877",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tilehurst",
+                "official_identifier": "gss:E05013878",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitley",
+                "official_identifier": "gss:E05013879",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Reading (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Reading",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "http://democracy.reading.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.reading.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.reading.gov.uk",
             "cms_type": "ModernGov"
         }

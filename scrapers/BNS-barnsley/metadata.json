@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Athersley & New Lodge",
+                "official_identifier": "gss:E05016567",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Central",
+                "official_identifier": "gss:E05016568",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cudworth",
+                "official_identifier": "gss:E05016569",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Darfield & Great Houghton",
+                "official_identifier": "gss:E05016570",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Darton East",
+                "official_identifier": "gss:E05016571",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Darton West",
+                "official_identifier": "gss:E05016572",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dearne North",
+                "official_identifier": "gss:E05016573",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dearne South",
+                "official_identifier": "gss:E05016574",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dodworth, Stainborough & Tankersley",
+                "official_identifier": "gss:E05016575",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hoyland Milton",
+                "official_identifier": "gss:E05016576",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingstone",
+                "official_identifier": "gss:E05016577",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Monk Bretton",
+                "official_identifier": "gss:E05016578",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "North East",
+                "official_identifier": "gss:E05016579",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Old Town",
+                "official_identifier": "gss:E05016580",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Penistone East",
+                "official_identifier": "gss:E05016581",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Penistone West",
+                "official_identifier": "gss:E05016582",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rockingham",
+                "official_identifier": "gss:E05016583",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Royston",
+                "official_identifier": "gss:E05016584",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stairfoot",
+                "official_identifier": "gss:E05016585",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wombwell",
+                "official_identifier": "gss:E05016586",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Worsbrough",
+                "official_identifier": "gss:E05016587",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Barnsley (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Barnsley",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "http://barnsleymbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://barnsleymbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://barnsleymbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashdon",
+                "official_identifier": "gss:E05009910",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broad Oak & the Hallingburys",
+                "official_identifier": "gss:E05009911",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clavering",
+                "official_identifier": "gss:E05009912",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Debden & Wimbish",
+                "official_identifier": "gss:E05009913",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elsenham & Henham",
+                "official_identifier": "gss:E05009914",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Felsted & Stebbing",
+                "official_identifier": "gss:E05009915",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Flitch Green & Little Dunmow",
+                "official_identifier": "gss:E05009916",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Dunmow North",
+                "official_identifier": "gss:E05014489",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Dunmow South & Barnston",
+                "official_identifier": "gss:E05009918",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatfield Heath",
+                "official_identifier": "gss:E05009919",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "High Easter & the Rodings",
+                "official_identifier": "gss:E05009920",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Littlebury, Chesterford & Wenden Lofts",
+                "official_identifier": "gss:E05009921",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newport",
+                "official_identifier": "gss:E05009922",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Saffron Walden Audley",
+                "official_identifier": "gss:E05009923",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Saffron Walden Castle",
+                "official_identifier": "gss:E05009924",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Saffron Walden Shire",
+                "official_identifier": "gss:E05009925",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stansted North",
+                "official_identifier": "gss:E05009926",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stansted South & Birchanger",
+                "official_identifier": "gss:E05009927",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stort Valley",
+                "official_identifier": "gss:E05009928",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Takeley",
+                "official_identifier": "gss:E05009929",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thaxted & the Eastons",
+                "official_identifier": "gss:E05014490",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Sampfords",
+                "official_identifier": "gss:E05009931",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Uttlesford (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Uttlesford",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://uttlesford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://uttlesford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://uttlesford.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

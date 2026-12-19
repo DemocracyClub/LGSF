@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alrewas & Fradley",
+                "official_identifier": "gss:E05010651",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Armitage with Handsacre",
+                "official_identifier": "gss:E05010652",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boley Park",
+                "official_identifier": "gss:E05010653",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boney Hay & Central",
+                "official_identifier": "gss:E05010654",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bourne Vale",
+                "official_identifier": "gss:E05010655",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chadsmead",
+                "official_identifier": "gss:E05010656",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chase Terrace",
+                "official_identifier": "gss:E05010657",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chasetown",
+                "official_identifier": "gss:E05010658",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Colton & the Ridwares",
+                "official_identifier": "gss:E05010659",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Curborough",
+                "official_identifier": "gss:E05010660",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fazeley",
+                "official_identifier": "gss:E05010661",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hammerwich with Wall",
+                "official_identifier": "gss:E05010662",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Highfield",
+                "official_identifier": "gss:E05010663",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leomansley",
+                "official_identifier": "gss:E05010664",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Aston & Stonnall",
+                "official_identifier": "gss:E05010665",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longdon",
+                "official_identifier": "gss:E05010666",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mease Valley",
+                "official_identifier": "gss:E05010667",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shenstone",
+                "official_identifier": "gss:E05010669",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St John's",
+                "official_identifier": "gss:E05010668",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stowe",
+                "official_identifier": "gss:E05010670",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Summerfield & All Saints",
+                "official_identifier": "gss:E05010671",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittington & Streethay",
+                "official_identifier": "gss:E05010672",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Lichfield",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://democracy.lichfielddc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.lichfielddc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.lichfielddc.gov.uk",
             "cms_type": "ModernGov"
         }

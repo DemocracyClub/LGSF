@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aethwy",
+                "official_identifier": "gss:W05001492",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bodowyr",
+                "official_identifier": "gss:W05001493",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bro Aberffraw",
+                "official_identifier": "gss:W05001494",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bro'r Llynnoedd",
+                "official_identifier": "gss:W05001495",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Canolbarth M\u00f4n",
+                "official_identifier": "gss:W05001496",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cefni",
+                "official_identifier": "gss:W05001497",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Crigyll",
+                "official_identifier": "gss:W05001498",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lligwy",
+                "official_identifier": "gss:W05001499",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Parc a'r Mynydd",
+                "official_identifier": "gss:W05001500",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Seiriol",
+                "official_identifier": "gss:W05001501",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Talybolion",
+                "official_identifier": "gss:W05001502",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tref Cybi",
+                "official_identifier": "gss:W05001503",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Twrcelyn",
+                "official_identifier": "gss:W05001504",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ynys Gybi",
+                "official_identifier": "gss:W05001505",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The County of the Isle of Anglesey (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Isle of Anglesey",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://democracy.anglesey.gov.wales",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.anglesey.gov.wales",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.anglesey.gov.wales",
             "cms_type": "ModernGov"
         }

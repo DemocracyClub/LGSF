@@ -1,4 +1,545 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aire Valley",
+                "official_identifier": "gss:E05014250",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aiskew & Leeming",
+                "official_identifier": "gss:E05014251",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Amotherby & Ampleforth",
+                "official_identifier": "gss:E05014252",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Appleton Roebuck & Church Fenton",
+                "official_identifier": "gss:E05014253",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Barlby & Riccall",
+                "official_identifier": "gss:E05014254",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bedale",
+                "official_identifier": "gss:E05014255",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bentham & Ingleton",
+                "official_identifier": "gss:E05014256",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bilton & Nidd Gorge",
+                "official_identifier": "gss:E05014258",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bilton Grange & New Park",
+                "official_identifier": "gss:E05014257",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Boroughbridge & Claro",
+                "official_identifier": "gss:E05014259",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brayton & Barlow",
+                "official_identifier": "gss:E05014260",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Camblesforth & Carlton",
+                "official_identifier": "gss:E05014261",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Castle",
+                "official_identifier": "gss:E05014262",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Catterick Village & Brompton-on-Swale",
+                "official_identifier": "gss:E05014263",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cawood & Escrick",
+                "official_identifier": "gss:E05014264",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cayton",
+                "official_identifier": "gss:E05014265",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cliffe & North Duffield",
+                "official_identifier": "gss:E05014266",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coppice Valley & Duchy",
+                "official_identifier": "gss:E05014267",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Danby & Mulgrave",
+                "official_identifier": "gss:E05014268",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Derwent Valley & Moor",
+                "official_identifier": "gss:E05014269",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Easingwold",
+                "official_identifier": "gss:E05014270",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Eastfield",
+                "official_identifier": "gss:E05014271",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Esk Valley & Coast",
+                "official_identifier": "gss:E05014272",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Fairfax & Starbeck",
+                "official_identifier": "gss:E05014273",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Falsgrave & Stepney",
+                "official_identifier": "gss:E05014274",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Filey",
+                "official_identifier": "gss:E05014275",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glusburn, Cross Hills & Sutton-in-Craven",
+                "official_identifier": "gss:E05014277",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Great Ayton",
+                "official_identifier": "gss:E05014276",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Harlow & St. Georges",
+                "official_identifier": "gss:E05014278",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Helmsley & Sinnington",
+                "official_identifier": "gss:E05014281",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "High Harrogate & Kingsley",
+                "official_identifier": "gss:E05014279",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hillside & Raskelf",
+                "official_identifier": "gss:E05014282",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hipswell & Colburn",
+                "official_identifier": "gss:E05014280",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Huby & Tollerton",
+                "official_identifier": "gss:E05014283",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hunmanby & Sherburn",
+                "official_identifier": "gss:E05014284",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hutton Rudby & Osmotherley",
+                "official_identifier": "gss:E05014285",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Killinghall, Hampsthwaite & Saltergate",
+                "official_identifier": "gss:E05014286",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Kirkbymoorside & Dales",
+                "official_identifier": "gss:E05014287",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Knaresborough East",
+                "official_identifier": "gss:E05014288",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Knaresborough West",
+                "official_identifier": "gss:E05014289",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Leyburn & Middleham",
+                "official_identifier": "gss:E05014290",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Malton",
+                "official_identifier": "gss:E05014291",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Masham & Fountains",
+                "official_identifier": "gss:E05014292",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mid Craven",
+                "official_identifier": "gss:E05014294",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Monk Fryston & South Milford",
+                "official_identifier": "gss:E05014293",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Morton-on-Swale & Appleton Wiske",
+                "official_identifier": "gss:E05014295",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newby",
+                "official_identifier": "gss:E05014296",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "North Richmondshire",
+                "official_identifier": "gss:E05014297",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Northallerton North & Brompton",
+                "official_identifier": "gss:E05014298",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Northallerton South",
+                "official_identifier": "gss:E05014299",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Northstead",
+                "official_identifier": "gss:E05014301",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Norton",
+                "official_identifier": "gss:E05014300",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oatlands & Pannal",
+                "official_identifier": "gss:E05014302",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Osgoldcross",
+                "official_identifier": "gss:E05014303",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ouseburn",
+                "official_identifier": "gss:E05014304",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pateley Bridge & Nidderdale",
+                "official_identifier": "gss:E05014305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pickering",
+                "official_identifier": "gss:E05014306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Richmond",
+                "official_identifier": "gss:E05014307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ripon Minster & Moorside",
+                "official_identifier": "gss:E05014308",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ripon Ure Bank & Spa",
+                "official_identifier": "gss:E05014309",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Romanby",
+                "official_identifier": "gss:E05014310",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Scalby & the Coast",
+                "official_identifier": "gss:E05014311",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Scotton & Lower Wensleydale",
+                "official_identifier": "gss:E05014312",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Seamer",
+                "official_identifier": "gss:E05014313",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Selby East",
+                "official_identifier": "gss:E05014314",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Selby West",
+                "official_identifier": "gss:E05014315",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Settle & Penyghent",
+                "official_identifier": "gss:E05014316",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sherburn in Elmet",
+                "official_identifier": "gss:E05014317",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sheriff Hutton & Derwent",
+                "official_identifier": "gss:E05014318",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Skipton East & South",
+                "official_identifier": "gss:E05014319",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Skipton North & Embsay-with-Eastby",
+                "official_identifier": "gss:E05014320",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Skipton West & West Craven",
+                "official_identifier": "gss:E05014321",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sowerby & Topcliffe",
+                "official_identifier": "gss:E05014322",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Spofforth with Lower Wharfedale & Tockwith",
+                "official_identifier": "gss:E05014323",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stokesley",
+                "official_identifier": "gss:E05014325",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stray, Woodlands & Hookstone",
+                "official_identifier": "gss:E05014324",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tadcaster",
+                "official_identifier": "gss:E05014326",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Thirsk",
+                "official_identifier": "gss:E05014327",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Thornton Dale & Wolds",
+                "official_identifier": "gss:E05014328",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Thorpe Willoughby & Hambleton",
+                "official_identifier": "gss:E05014329",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Upper Dales",
+                "official_identifier": "gss:E05014330",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Valley Gardens & Central Harrogate",
+                "official_identifier": "gss:E05014331",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Washburn & Birstwith",
+                "official_identifier": "gss:E05014332",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wathvale & Bishop Monkton",
+                "official_identifier": "gss:E05014333",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Weaponness & Ramshill",
+                "official_identifier": "gss:E05014334",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wharfedale",
+                "official_identifier": "gss:E05014335",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitby Streonshalh",
+                "official_identifier": "gss:E05014336",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitby West",
+                "official_identifier": "gss:E05014337",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Woodlands",
+                "official_identifier": "gss:E05014338",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The North Yorkshire (Structural Changes) Order 2022",
+        "start_date": "2023-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "North Yorkshire",
         "created": "2023-07-12T11:49:22.704819Z",
@@ -17,11 +558,11 @@
             "base_url": "https://edemocracy.northyorks.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://edemocracy.northyorks.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://edemocracy.northyorks.gov.uk",
             "cms_type": "ModernGov"
         }

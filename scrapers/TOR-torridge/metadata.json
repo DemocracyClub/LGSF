@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Appledore",
+                "official_identifier": "gss:E05011916",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bideford East",
+                "official_identifier": "gss:E05011917",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bideford North",
+                "official_identifier": "gss:E05011918",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bideford South",
+                "official_identifier": "gss:E05011919",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bideford West",
+                "official_identifier": "gss:E05011920",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadheath",
+                "official_identifier": "gss:E05011921",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Torrington",
+                "official_identifier": "gss:E05011922",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartland",
+                "official_identifier": "gss:E05011923",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holsworthy",
+                "official_identifier": "gss:E05011924",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milton & Tamarside",
+                "official_identifier": "gss:E05011925",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Monkleigh & Putford",
+                "official_identifier": "gss:E05011926",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northam",
+                "official_identifier": "gss:E05011927",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shebbear & Langtree",
+                "official_identifier": "gss:E05011928",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Two Rivers & Three Moors",
+                "official_identifier": "gss:E05011929",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westward Ho!",
+                "official_identifier": "gss:E05011930",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Winkleigh",
+                "official_identifier": "gss:E05011931",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Torridge (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Torridge",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://democracy.torridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.torridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.torridge.gov.uk",
             "cms_type": "ModernGov"
         }

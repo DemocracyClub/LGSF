@@ -1,4 +1,76 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "East Berwickshire",
+                "official_identifier": "gss:S13002767",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Galashiels and District",
+                "official_identifier": "gss:S13002763",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hawick and Denholm",
+                "official_identifier": "gss:S13002770",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hawick and Hermitage",
+                "official_identifier": "gss:S13002771",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Jedburgh and District",
+                "official_identifier": "gss:S13002769",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kelso and District",
+                "official_identifier": "gss:S13002768",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leaderdale and Melrose",
+                "official_identifier": "gss:S13002765",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mid Berwickshire",
+                "official_identifier": "gss:S13002766",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Selkirkshire",
+                "official_identifier": "gss:S13002764",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tweeddale East",
+                "official_identifier": "gss:S13002762",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tweeddale West",
+                "official_identifier": "gss:S13002761",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2007 Boundaries",
+        "start_date": "2007-10-18"
+    },
     "everyelectiion_data": {
         "common_name": "Scottish Borders",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +89,11 @@
             "base_url": "http://scottishborders.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://scottishborders.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://scottishborders.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

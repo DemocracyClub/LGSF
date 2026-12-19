@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Althorne",
+                "official_identifier": "gss:E05004190",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burnham-on-Crouch North",
+                "official_identifier": "gss:E05004191",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burnham-on-Crouch South",
+                "official_identifier": "gss:E05004192",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Totham",
+                "official_identifier": "gss:E05004193",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heybridge East",
+                "official_identifier": "gss:E05004194",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heybridge West",
+                "official_identifier": "gss:E05004195",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maldon East",
+                "official_identifier": "gss:E05004196",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maldon North",
+                "official_identifier": "gss:E05004197",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maldon South",
+                "official_identifier": "gss:E05004198",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maldon West",
+                "official_identifier": "gss:E05004199",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mayland",
+                "official_identifier": "gss:E05004200",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Purleigh",
+                "official_identifier": "gss:E05004201",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southminster",
+                "official_identifier": "gss:E05004202",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tillingham",
+                "official_identifier": "gss:E05004203",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tollesbury",
+                "official_identifier": "gss:E05004204",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tolleshunt D'arcy",
+                "official_identifier": "gss:E05004205",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wickham Bishops and Woodham",
+                "official_identifier": "gss:E05004206",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Maldon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://democracy.maldon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.maldon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.maldon.gov.uk",
             "cms_type": "ModernGov"
         }

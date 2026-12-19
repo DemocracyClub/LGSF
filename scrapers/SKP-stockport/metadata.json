@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Bramhall North",
+                "official_identifier": "gss:E05015014",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bramhall South & Woodford",
+                "official_identifier": "gss:E05015015",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bredbury & Woodley",
+                "official_identifier": "gss:E05015016",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bredbury Green & Romiley",
+                "official_identifier": "gss:E05015017",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brinnington & Stockport Central",
+                "official_identifier": "gss:E05015018",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cheadle East & Cheadle Hulme North",
+                "official_identifier": "gss:E05015019",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cheadle Hulme South",
+                "official_identifier": "gss:E05015020",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cheadle West & Gatley",
+                "official_identifier": "gss:E05015021",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Davenport & Cale Green",
+                "official_identifier": "gss:E05015022",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Edgeley",
+                "official_identifier": "gss:E05015023",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hazel Grove",
+                "official_identifier": "gss:E05015024",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heald Green",
+                "official_identifier": "gss:E05015025",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heatons North",
+                "official_identifier": "gss:E05015026",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heatons South",
+                "official_identifier": "gss:E05015027",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Manor",
+                "official_identifier": "gss:E05015028",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Marple North",
+                "official_identifier": "gss:E05015029",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Marple South & High Lane",
+                "official_identifier": "gss:E05015030",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Norbury & Woodsmoor",
+                "official_identifier": "gss:E05015031",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Offerton",
+                "official_identifier": "gss:E05015032",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Reddish North",
+                "official_identifier": "gss:E05015033",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Reddish South",
+                "official_identifier": "gss:E05015034",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Stockport (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Stockport",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://democracy.stockport.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.stockport.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.stockport.gov.uk",
             "cms_type": "ModernGov"
         }

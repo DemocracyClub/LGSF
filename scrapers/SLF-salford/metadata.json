@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Barton & Winton",
+                "official_identifier": "gss:E05013018",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Blackfriars & Trinity",
+                "official_identifier": "gss:E05013019",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Boothstown & Ellenbrook",
+                "official_identifier": "gss:E05013020",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Broughton",
+                "official_identifier": "gss:E05013021",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cadishead & Lower Irlam",
+                "official_identifier": "gss:E05013022",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Claremont",
+                "official_identifier": "gss:E05013023",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Eccles",
+                "official_identifier": "gss:E05013024",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Higher Irlam & Peel Green",
+                "official_identifier": "gss:E05013025",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kersal & Broughton Park",
+                "official_identifier": "gss:E05013026",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Little Hulton",
+                "official_identifier": "gss:E05013027",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ordsall",
+                "official_identifier": "gss:E05013028",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pendlebury & Clifton",
+                "official_identifier": "gss:E05013029",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pendleton & Charlestown",
+                "official_identifier": "gss:E05013030",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Quays",
+                "official_identifier": "gss:E05013031",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Swinton & Wardley",
+                "official_identifier": "gss:E05013032",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Swinton Park",
+                "official_identifier": "gss:E05013033",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Walkden North",
+                "official_identifier": "gss:E05013034",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Walkden South",
+                "official_identifier": "gss:E05013035",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Weaste & Seedley",
+                "official_identifier": "gss:E05013036",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Worsley & Westwood Park",
+                "official_identifier": "gss:E05013037",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Salford (Electoral Changes) Order 2019",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Salford City Council",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://sccdemocracy.salford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://sccdemocracy.salford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://sccdemocracy.salford.gov.uk",
             "cms_type": "ModernGov"
         }

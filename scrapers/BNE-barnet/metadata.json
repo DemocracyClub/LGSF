@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Barnet Vale",
+                "official_identifier": "gss:E05013628",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brunswick Park",
+                "official_identifier": "gss:E05013629",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Burnt Oak",
+                "official_identifier": "gss:E05013630",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Childs Hill",
+                "official_identifier": "gss:E05013631",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Colindale North",
+                "official_identifier": "gss:E05013632",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Colindale South",
+                "official_identifier": "gss:E05013633",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cricklewood",
+                "official_identifier": "gss:E05013634",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Barnet",
+                "official_identifier": "gss:E05013635",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Finchley",
+                "official_identifier": "gss:E05013636",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Edgware",
+                "official_identifier": "gss:E05013637",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Edgwarebury",
+                "official_identifier": "gss:E05013638",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Finchley Church End",
+                "official_identifier": "gss:E05013639",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Friern Barnet",
+                "official_identifier": "gss:E05013640",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Garden Suburb",
+                "official_identifier": "gss:E05013641",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Golders Green",
+                "official_identifier": "gss:E05013642",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hendon",
+                "official_identifier": "gss:E05013643",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "High Barnet",
+                "official_identifier": "gss:E05013644",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mill Hill",
+                "official_identifier": "gss:E05013645",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Totteridge & Woodside",
+                "official_identifier": "gss:E05013646",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Underhill",
+                "official_identifier": "gss:E05013647",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Finchley",
+                "official_identifier": "gss:E05013648",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Hendon",
+                "official_identifier": "gss:E05013649",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Whetstone",
+                "official_identifier": "gss:E05013650",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Woodhouse",
+                "official_identifier": "gss:E05013651",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The London Borough of Barnet (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Barnet",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://barnet.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://barnet.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://barnet.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

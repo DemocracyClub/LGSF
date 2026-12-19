@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aldershot Park",
+                "official_identifier": "gss:E05008989",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cherrywood",
+                "official_identifier": "gss:E05008990",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cove and Southwood",
+                "official_identifier": "gss:E05008991",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Empress",
+                "official_identifier": "gss:E05008992",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fernhill",
+                "official_identifier": "gss:E05008993",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Knellwood",
+                "official_identifier": "gss:E05008994",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manor Park",
+                "official_identifier": "gss:E05008995",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Town",
+                "official_identifier": "gss:E05008996",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rowhill",
+                "official_identifier": "gss:E05008997",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St John's",
+                "official_identifier": "gss:E05008998",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Mark's",
+                "official_identifier": "gss:E05008999",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wellington",
+                "official_identifier": "gss:E05009000",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Heath",
+                "official_identifier": "gss:E05009001",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2012 Boundaries",
+        "start_date": "2012-05-31"
+    },
     "everyelectiion_data": {
         "common_name": "Rushmoor",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +101,11 @@
             "base_url": "https://democracy.rushmoor.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.rushmoor.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.rushmoor.gov.uk",
             "cms_type": "ModernGov"
         }

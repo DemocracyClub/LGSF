@@ -1,4 +1,58 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Ayr East",
+                "official_identifier": "gss:S13003090",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ayr North",
+                "official_identifier": "gss:S13003089",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ayr West",
+                "official_identifier": "gss:S13003091",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Girvan and South Carrick",
+                "official_identifier": "gss:S13003094",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kyle",
+                "official_identifier": "gss:S13003092",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Maybole, North Carrick and Coylton",
+                "official_identifier": "gss:S13003093",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Prestwick",
+                "official_identifier": "gss:S13003088",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Troon",
+                "official_identifier": "gss:S13003087",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The South Ayrshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "South Ayrshire",
         "created": "1996-04-01T00:00:00Z",

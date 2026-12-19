@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Brampton East & Boythorpe",
+                "official_identifier": "gss:E05015170",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brampton West & Loundsley Green",
+                "official_identifier": "gss:E05015171",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brimington North",
+                "official_identifier": "gss:E05015172",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brimington South",
+                "official_identifier": "gss:E05015173",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockwell",
+                "official_identifier": "gss:E05015174",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dunston",
+                "official_identifier": "gss:E05015175",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hasland",
+                "official_identifier": "gss:E05015176",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Linacre",
+                "official_identifier": "gss:E05015177",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rother",
+                "official_identifier": "gss:E05015178",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Spire",
+                "official_identifier": "gss:E05015179",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staveley Central",
+                "official_identifier": "gss:E05015180",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staveley North",
+                "official_identifier": "gss:E05015181",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staveley South",
+                "official_identifier": "gss:E05015182",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walton",
+                "official_identifier": "gss:E05015183",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittington",
+                "official_identifier": "gss:E05015184",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittington Moor",
+                "official_identifier": "gss:E05015185",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Chesterfield (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Chesterfield",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "http://chesterfield.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://chesterfield.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://chesterfield.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

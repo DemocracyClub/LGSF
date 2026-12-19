@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bishopstoke",
+                "official_identifier": "gss:E05011187",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Botley",
+                "official_identifier": "gss:E05011188",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bursledon & Hound North",
+                "official_identifier": "gss:E05011189",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chandler's Ford",
+                "official_identifier": "gss:E05011190",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastleigh Central",
+                "official_identifier": "gss:E05011191",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastleigh North",
+                "official_identifier": "gss:E05011192",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastleigh South",
+                "official_identifier": "gss:E05011193",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fair Oak & Horton Heath",
+                "official_identifier": "gss:E05011194",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hamble & Netley",
+                "official_identifier": "gss:E05011195",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hedge End North",
+                "official_identifier": "gss:E05011196",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hedge End South",
+                "official_identifier": "gss:E05011197",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hiltingbury",
+                "official_identifier": "gss:E05011198",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "West End North",
+                "official_identifier": "gss:E05011199",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West End South",
+                "official_identifier": "gss:E05011200",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Eastleigh (Electoral Changes) Order 2016",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Eastleigh",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://meetings.eastleigh.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://meetings.eastleigh.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://meetings.eastleigh.gov.uk",
             "cms_type": "ModernGov"
         }

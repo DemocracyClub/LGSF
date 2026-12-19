@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Enniskillen",
+                "official_identifier": "gss:N10000601",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Erne East",
+                "official_identifier": "gss:N10000602",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Erne North",
+                "official_identifier": "gss:N10000603",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Erne West",
+                "official_identifier": "gss:N10000604",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Mid Tyrone",
+                "official_identifier": "gss:N10000605",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Omagh",
+                "official_identifier": "gss:N10000606",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "West Tyrone",
+                "official_identifier": "gss:N10000607",
+                "seats_total": 6
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Fermanagh and Omagh",
         "created": "2015-04-01T00:00:00Z",

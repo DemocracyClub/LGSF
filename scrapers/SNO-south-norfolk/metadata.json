@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Beck Vale, Dickleburgh & Scole",
+                "official_identifier": "gss:E05011866",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bressingham & Burston",
+                "official_identifier": "gss:E05011867",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brooke",
+                "official_identifier": "gss:E05011868",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bunwell",
+                "official_identifier": "gss:E05011869",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central Wymondham",
+                "official_identifier": "gss:E05011870",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cringleford",
+                "official_identifier": "gss:E05011871",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Diss & Roydon",
+                "official_identifier": "gss:E05011872",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ditchingham & Earsham",
+                "official_identifier": "gss:E05012851",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Easton",
+                "official_identifier": "gss:E05011874",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forncett",
+                "official_identifier": "gss:E05011875",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harleston",
+                "official_identifier": "gss:E05012852",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hempnall",
+                "official_identifier": "gss:E05011877",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hethersett",
+                "official_identifier": "gss:E05011878",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hingham & Deopham",
+                "official_identifier": "gss:E05011879",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loddon & Chedgrave",
+                "official_identifier": "gss:E05011880",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mulbarton & Stoke Holy Cross",
+                "official_identifier": "gss:E05011881",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Costessey",
+                "official_identifier": "gss:E05011882",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newton Flotman",
+                "official_identifier": "gss:E05011883",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Wymondham",
+                "official_identifier": "gss:E05011884",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Costessey",
+                "official_identifier": "gss:E05011885",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Poringland, Framinghams & Trowse",
+                "official_identifier": "gss:E05011886",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rockland",
+                "official_identifier": "gss:E05011887",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Wymondham",
+                "official_identifier": "gss:E05011888",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratton",
+                "official_identifier": "gss:E05011889",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thurlton",
+                "official_identifier": "gss:E05011890",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wicklewood",
+                "official_identifier": "gss:E05011891",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The South Norfolk (Electoral Changes) Order 2017, 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "South Norfolk",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "https://democracy.southnorfolkandbroadland.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.southnorfolkandbroadland.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.southnorfolkandbroadland.gov.uk",
             "cms_type": "ModernGov"
         }

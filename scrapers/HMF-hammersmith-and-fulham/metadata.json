@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Addison",
+                "official_identifier": "gss:E05013733",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Avonmore",
+                "official_identifier": "gss:E05013734",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brook Green",
+                "official_identifier": "gss:E05013735",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "College Park & Old Oak",
+                "official_identifier": "gss:E05013736",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Coningham",
+                "official_identifier": "gss:E05013737",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fulham Reach",
+                "official_identifier": "gss:E05013738",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fulham Town",
+                "official_identifier": "gss:E05013739",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Grove",
+                "official_identifier": "gss:E05013740",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hammersmith Broadway",
+                "official_identifier": "gss:E05013741",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lillie",
+                "official_identifier": "gss:E05013742",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Munster",
+                "official_identifier": "gss:E05013743",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Palace & Hurlingham",
+                "official_identifier": "gss:E05013744",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Parsons Green & Sandford",
+                "official_identifier": "gss:E05013745",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Ravenscourt",
+                "official_identifier": "gss:E05013746",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Sands End",
+                "official_identifier": "gss:E05013747",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Shepherd's Bush Green",
+                "official_identifier": "gss:E05013748",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Walham Green",
+                "official_identifier": "gss:E05013749",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wendell Park",
+                "official_identifier": "gss:E05013750",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Kensington",
+                "official_identifier": "gss:E05013751",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "White City",
+                "official_identifier": "gss:E05013752",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wormholt",
+                "official_identifier": "gss:E05013753",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The London Borough of Hammersmith & Fulham (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Hammersmith and Fulham",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://democracy.lbhf.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.lbhf.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.lbhf.gov.uk",
             "cms_type": "ModernGov"
         }

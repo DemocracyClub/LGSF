@@ -1,4 +1,70 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Amington",
+                "official_identifier": "gss:E05007066",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Belgrave",
+                "official_identifier": "gss:E05007067",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bolehall",
+                "official_identifier": "gss:E05007068",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05007069",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Glascote",
+                "official_identifier": "gss:E05007070",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mercian",
+                "official_identifier": "gss:E05007071",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Spital",
+                "official_identifier": "gss:E05007072",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stonydelph",
+                "official_identifier": "gss:E05007073",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trinity",
+                "official_identifier": "gss:E05007074",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wilnecote",
+                "official_identifier": "gss:E05007075",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Tamworth",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +83,11 @@
             "base_url": "https://tamworth.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://tamworth.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://tamworth.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

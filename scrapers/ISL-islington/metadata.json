@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Arsenal",
+                "official_identifier": "gss:E05013697",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Barnsbury",
+                "official_identifier": "gss:E05013698",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bunhill",
+                "official_identifier": "gss:E05013699",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Caledonian",
+                "official_identifier": "gss:E05013700",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Canonbury",
+                "official_identifier": "gss:E05013701",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clerkenwell",
+                "official_identifier": "gss:E05013702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Finsbury Park",
+                "official_identifier": "gss:E05013703",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Highbury",
+                "official_identifier": "gss:E05013704",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hillrise",
+                "official_identifier": "gss:E05013705",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Holloway",
+                "official_identifier": "gss:E05013706",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Junction",
+                "official_identifier": "gss:E05013707",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Laycock",
+                "official_identifier": "gss:E05013708",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mildmay",
+                "official_identifier": "gss:E05013709",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Mary's & St James'",
+                "official_identifier": "gss:E05013710",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Peter's & Canalside",
+                "official_identifier": "gss:E05013711",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tollington",
+                "official_identifier": "gss:E05013712",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tufnell Park",
+                "official_identifier": "gss:E05013713",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Islington (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Islington",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "http://democracy.islington.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.islington.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.islington.gov.uk",
             "cms_type": "ModernGov"
         }

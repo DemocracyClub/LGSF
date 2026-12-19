@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Amblecote",
+                "official_identifier": "gss:E05015903",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Belle Vale",
+                "official_identifier": "gss:E05015904",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brierley Hill & Wordsley South",
+                "official_identifier": "gss:E05015905",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brockmoor & Pensnett",
+                "official_identifier": "gss:E05015906",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Castle & Priory",
+                "official_identifier": "gss:E05015907",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Coseley",
+                "official_identifier": "gss:E05015908",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cradley North & Wollescote",
+                "official_identifier": "gss:E05015909",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Gornal",
+                "official_identifier": "gss:E05015910",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Halesowen North",
+                "official_identifier": "gss:E05015911",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Halesowen South",
+                "official_identifier": "gss:E05015912",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hayley Green & Cradley South",
+                "official_identifier": "gss:E05015913",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingswinford North & Wall Heath",
+                "official_identifier": "gss:E05015914",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingswinford South",
+                "official_identifier": "gss:E05015915",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lye & Stourbridge North",
+                "official_identifier": "gss:E05015916",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Netherton & Holly Hall",
+                "official_identifier": "gss:E05015917",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Norton",
+                "official_identifier": "gss:E05015918",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pedmore & Stourbridge East",
+                "official_identifier": "gss:E05015919",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Quarry Bank & Dudley Wood",
+                "official_identifier": "gss:E05015920",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sedgley",
+                "official_identifier": "gss:E05015921",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St. James's",
+                "official_identifier": "gss:E05015922",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St. Thomas's",
+                "official_identifier": "gss:E05015923",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Upper Gornal & Woodsetton",
+                "official_identifier": "gss:E05015924",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wollaston & Stourbridge Town",
+                "official_identifier": "gss:E05015925",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wordsley North",
+                "official_identifier": "gss:E05015926",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "Dudley",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Dudley",
         "created": "1974-04-01T00:00:00Z",

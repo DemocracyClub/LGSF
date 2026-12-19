@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Buckhurst Hill East & Whitebridge",
+                "official_identifier": "gss:E05015724",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckhurst Hill West",
+                "official_identifier": "gss:E05015725",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chigwell with Lambourne",
+                "official_identifier": "gss:E05015726",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Epping East",
+                "official_identifier": "gss:E05015727",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Epping West & Rural",
+                "official_identifier": "gss:E05015728",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grange Hill",
+                "official_identifier": "gss:E05015729",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughton Fairmead",
+                "official_identifier": "gss:E05015730",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughton Forest",
+                "official_identifier": "gss:E05015731",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughton Roding",
+                "official_identifier": "gss:E05015732",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughton St John's",
+                "official_identifier": "gss:E05015733",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Weald Bassett",
+                "official_identifier": "gss:E05015734",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ongar",
+                "official_identifier": "gss:E05015735",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Roydon & Lower Nazeing",
+                "official_identifier": "gss:E05015736",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rural East",
+                "official_identifier": "gss:E05015737",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Theydon Bois with Passingford",
+                "official_identifier": "gss:E05015738",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waltham Abbey North",
+                "official_identifier": "gss:E05015739",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waltham Abbey South & Rural",
+                "official_identifier": "gss:E05015740",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waltham Abbey West",
+                "official_identifier": "gss:E05015741",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Epping Forest (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Epping Forest",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "http://rds.eppingforestdc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://rds.eppingforestdc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://rds.eppingforestdc.gov.uk",
             "cms_type": "ModernGov"
         }

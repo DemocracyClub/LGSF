@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alfold, Dunsfold & Hascombe",
+                "official_identifier": "gss:E05015146",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bramley & Wonersh",
+                "official_identifier": "gss:E05015147",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chiddingfold",
+                "official_identifier": "gss:E05015148",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cranleigh East",
+                "official_identifier": "gss:E05015149",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cranleigh West",
+                "official_identifier": "gss:E05015150",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elstead & Peper Harow",
+                "official_identifier": "gss:E05015151",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ewhurst & Ellens Green",
+                "official_identifier": "gss:E05015152",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Bourne",
+                "official_identifier": "gss:E05015153",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Castle",
+                "official_identifier": "gss:E05015154",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Firgrove",
+                "official_identifier": "gss:E05015155",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Heath End",
+                "official_identifier": "gss:E05015156",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Moor Park",
+                "official_identifier": "gss:E05015157",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham North West",
+                "official_identifier": "gss:E05015158",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Rowledge",
+                "official_identifier": "gss:E05015159",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnham Weybourne",
+                "official_identifier": "gss:E05015160",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godalming Binscombe & Charterhouse",
+                "official_identifier": "gss:E05015161",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godalming Central & Ockford",
+                "official_identifier": "gss:E05015162",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godalming Farncombe & Catteshall",
+                "official_identifier": "gss:E05015163",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godalming Holloway",
+                "official_identifier": "gss:E05015164",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haslemere East",
+                "official_identifier": "gss:E05015165",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haslemere West",
+                "official_identifier": "gss:E05015166",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hindhead & Beacon Hill",
+                "official_identifier": "gss:E05015167",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milford & Witley",
+                "official_identifier": "gss:E05015168",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Western Commons",
+                "official_identifier": "gss:E05015169",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Waverley (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Waverley",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +169,11 @@
             "base_url": "https://modgov.waverley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://modgov.waverley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://modgov.waverley.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,287 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aberaman",
+                "official_identifier": "gss:W05001071",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Abercynon",
+                "official_identifier": "gss:W05001072",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberdare East",
+                "official_identifier": "gss:W05001073",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberdare West and Llwydcoed",
+                "official_identifier": "gss:W05001074",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Beddau and Tyn-y-nant",
+                "official_identifier": "gss:W05001075",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brynna and Llanharan",
+                "official_identifier": "gss:W05001076",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Church Village",
+                "official_identifier": "gss:W05001077",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cilfynydd",
+                "official_identifier": "gss:W05001078",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwm Clydach",
+                "official_identifier": "gss:W05001079",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwmbach",
+                "official_identifier": "gss:W05001080",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cymer",
+                "official_identifier": "gss:W05001081",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ferndale and Maerdy",
+                "official_identifier": "gss:W05001082",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gilfach-goch",
+                "official_identifier": "gss:W05001083",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glyn-coch",
+                "official_identifier": "gss:W05001084",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Graig and Pontypridd West",
+                "official_identifier": "gss:W05001085",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hawthorn and Lower Rhydfelen",
+                "official_identifier": "gss:W05001086",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hirwaun, Penderyn and Rhigos",
+                "official_identifier": "gss:W05001087",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanharry",
+                "official_identifier": "gss:W05001088",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llantrisant and Talbot Green",
+                "official_identifier": "gss:W05001089",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llantwit Fardre",
+                "official_identifier": "gss:W05001090",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llwyn-y-pia",
+                "official_identifier": "gss:W05001091",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mountain Ash",
+                "official_identifier": "gss:W05001092",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen-y-graig",
+                "official_identifier": "gss:W05001095",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen-y-waun",
+                "official_identifier": "gss:W05001096",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penrhiw-ceibr",
+                "official_identifier": "gss:W05001093",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pentre",
+                "official_identifier": "gss:W05001094",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontyclun Central",
+                "official_identifier": "gss:W05001097",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontyclun East",
+                "official_identifier": "gss:W05001098",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontyclun West",
+                "official_identifier": "gss:W05001099",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontypridd Town",
+                "official_identifier": "gss:W05001100",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Porth",
+                "official_identifier": "gss:W05001101",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhydfelen Central",
+                "official_identifier": "gss:W05001102",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Taff's Well",
+                "official_identifier": "gss:W05001103",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ton-teg",
+                "official_identifier": "gss:W05001104",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tonypandy",
+                "official_identifier": "gss:W05001105",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tonyrefail East",
+                "official_identifier": "gss:W05001106",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tonyrefail West",
+                "official_identifier": "gss:W05001107",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trallwng",
+                "official_identifier": "gss:W05001108",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trealaw",
+                "official_identifier": "gss:W05001109",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Treforest",
+                "official_identifier": "gss:W05001110",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Treherbert",
+                "official_identifier": "gss:W05001111",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Treorchy",
+                "official_identifier": "gss:W05001112",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tylorstown and Ynyshir",
+                "official_identifier": "gss:W05001113",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Upper Rhydfelen and Glyn-taf",
+                "official_identifier": "gss:W05001114",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ynysybwl",
+                "official_identifier": "gss:W05001115",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ystrad",
+                "official_identifier": "gss:W05001116",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County Borough of Rhondda Cynon Taf (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Rhondda Cynon Taf",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +300,11 @@
             "base_url": "https://rctcbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://rctcbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://rctcbc.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

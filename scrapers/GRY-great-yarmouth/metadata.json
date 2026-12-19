@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bradwell North",
+                "official_identifier": "gss:E05005784",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bradwell South and Hopton",
+                "official_identifier": "gss:E05005785",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Caister North",
+                "official_identifier": "gss:E05005786",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Caister South",
+                "official_identifier": "gss:E05005787",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central And Northgate",
+                "official_identifier": "gss:E05005788",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Claydon",
+                "official_identifier": "gss:E05005789",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Flegg",
+                "official_identifier": "gss:E05005790",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fleggburgh",
+                "official_identifier": "gss:E05005791",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gorleston",
+                "official_identifier": "gss:E05005792",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lothingland",
+                "official_identifier": "gss:E05005793",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Magdalen",
+                "official_identifier": "gss:E05005794",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nelson",
+                "official_identifier": "gss:E05005795",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ormesby",
+                "official_identifier": "gss:E05005796",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southtown and Cobholm",
+                "official_identifier": "gss:E05005798",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Andrews",
+                "official_identifier": "gss:E05005797",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Flegg",
+                "official_identifier": "gss:E05005799",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yarmouth North",
+                "official_identifier": "gss:E05005800",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Great Yarmouth",
         "created": "1974-04-01T00:00:00Z",

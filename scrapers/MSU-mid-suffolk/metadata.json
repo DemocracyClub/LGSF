@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bacton",
+                "official_identifier": "gss:E05012589",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Battisford & Ringshall",
+                "official_identifier": "gss:E05012590",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blakenham",
+                "official_identifier": "gss:E05012591",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bramford",
+                "official_identifier": "gss:E05012592",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chilton",
+                "official_identifier": "gss:E05012593",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Claydon & Barham",
+                "official_identifier": "gss:E05012594",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Combs Ford",
+                "official_identifier": "gss:E05012595",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Debenham",
+                "official_identifier": "gss:E05012596",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elmswell & Woolpit",
+                "official_identifier": "gss:E05012597",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eye",
+                "official_identifier": "gss:E05012598",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fressingfield",
+                "official_identifier": "gss:E05012599",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gislingham",
+                "official_identifier": "gss:E05012600",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haughley, Stowupland & Wetherden",
+                "official_identifier": "gss:E05012601",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hoxne & Worlingworth",
+                "official_identifier": "gss:E05012602",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mendlesham",
+                "official_identifier": "gss:E05012603",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Needham Market",
+                "official_identifier": "gss:E05012604",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Onehouse",
+                "official_identifier": "gss:E05012605",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Palgrave",
+                "official_identifier": "gss:E05012606",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rattlesden",
+                "official_identifier": "gss:E05012607",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rickinghall",
+                "official_identifier": "gss:E05012608",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Peter's",
+                "official_identifier": "gss:E05012609",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stonham",
+                "official_identifier": "gss:E05012610",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stow Thorney",
+                "official_identifier": "gss:E05012611",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stradbroke & Laxfield",
+                "official_identifier": "gss:E05012612",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thurston",
+                "official_identifier": "gss:E05012613",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walsham-le-Willows",
+                "official_identifier": "gss:E05012614",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Mid Suffolk (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Mid Suffolk",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "http://baberghmidsuffolk.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://baberghmidsuffolk.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://baberghmidsuffolk.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

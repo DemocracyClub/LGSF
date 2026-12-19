@@ -1,4 +1,394 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Alfreton & Somercotes",
+                "official_identifier": "gss:E58001858",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Alport & Duffield",
+                "official_identifier": "gss:E58001859",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashbourne South",
+                "official_identifier": "gss:E58001860",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Aston",
+                "official_identifier": "gss:E58001861",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bakewell",
+                "official_identifier": "gss:E58001862",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Barlborough & Clowne",
+                "official_identifier": "gss:E58001863",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bolsover",
+                "official_identifier": "gss:E58001864",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Breadsall & West Hallam",
+                "official_identifier": "gss:E58001865",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Breaston",
+                "official_identifier": "gss:E58001866",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brimington",
+                "official_identifier": "gss:E58001867",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Buxton North & East",
+                "official_identifier": "gss:E58001868",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Buxton South & West",
+                "official_identifier": "gss:E58001869",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chapel & Hope Valley",
+                "official_identifier": "gss:E58001870",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clay Cross & Tupton",
+                "official_identifier": "gss:E58001871",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Codnor, Aldercar, Langley Mill & Loscoe",
+                "official_identifier": "gss:E58001872",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Derwent Valley",
+                "official_identifier": "gss:E58001873",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dovedale & Ashbourne North",
+                "official_identifier": "gss:E58001874",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dronfield & Unstone",
+                "official_identifier": "gss:E58001875",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dronfield Woodhouse & Walton",
+                "official_identifier": "gss:E58001876",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dunston",
+                "official_identifier": "gss:E58001877",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Eckington & Coal Aston",
+                "official_identifier": "gss:E58001878",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Elmton with Creswell & Whitwell",
+                "official_identifier": "gss:E58001879",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Etherow",
+                "official_identifier": "gss:E58001880",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Etwall & Findern",
+                "official_identifier": "gss:E58001881",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Glossop North",
+                "official_identifier": "gss:E58001882",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Glossop South",
+                "official_identifier": "gss:E58001883",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hardwick",
+                "official_identifier": "gss:E58001884",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hasland & Rother",
+                "official_identifier": "gss:E58001885",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Heanor",
+                "official_identifier": "gss:E58001886",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hilton",
+                "official_identifier": "gss:E58001887",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horsley",
+                "official_identifier": "gss:E58001888",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ilkeston Central",
+                "official_identifier": "gss:E58001889",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ilkeston North",
+                "official_identifier": "gss:E58001890",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ilkeston South & Kirk Hallam",
+                "official_identifier": "gss:E58001891",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Killamarsh & Renishaw",
+                "official_identifier": "gss:E58001892",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Linacre & Loundsley Green",
+                "official_identifier": "gss:E58001893",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Linton",
+                "official_identifier": "gss:E58001894",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Long Eaton North",
+                "official_identifier": "gss:E58001895",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Long Eaton South",
+                "official_identifier": "gss:E58001896",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Matlock",
+                "official_identifier": "gss:E58001897",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Melbourne & Woodville",
+                "official_identifier": "gss:E58001898",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "New Mills & Hayfield",
+                "official_identifier": "gss:E58001899",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Belper",
+                "official_identifier": "gss:E58001900",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Wingfield, Pilsley & Morton",
+                "official_identifier": "gss:E58001901",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Repton & Stenson",
+                "official_identifier": "gss:E58001902",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ripley East",
+                "official_identifier": "gss:E58001903",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ripley West & Crich",
+                "official_identifier": "gss:E58001904",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sandiacre",
+                "official_identifier": "gss:E58001905",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sawley",
+                "official_identifier": "gss:E58001906",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shirebrook & Pleasley",
+                "official_identifier": "gss:E58001907",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shirland & Wingerworth South",
+                "official_identifier": "gss:E58001908",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Belper & Holbrook",
+                "official_identifier": "gss:E58001909",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Normanton & Pinxton",
+                "official_identifier": "gss:E58001910",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Spire",
+                "official_identifier": "gss:E58001911",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Staveley",
+                "official_identifier": "gss:E58001912",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Staveley North & Whittington",
+                "official_identifier": "gss:E58001913",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sutton",
+                "official_identifier": "gss:E58001914",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swadlincote East",
+                "official_identifier": "gss:E58001915",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swadlincote South",
+                "official_identifier": "gss:E58001916",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swadlincote West",
+                "official_identifier": "gss:E58001917",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swanwick & Riddings",
+                "official_identifier": "gss:E58001918",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Walton, Brampton & Boythorpe",
+                "official_identifier": "gss:E58001919",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whaley Bridge",
+                "official_identifier": "gss:E58001920",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wirksworth",
+                "official_identifier": "gss:E58001921",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Derbyshire (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Derbyshire",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +407,11 @@
             "base_url": "http://democracy.derbyshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.derbyshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.derbyshire.gov.uk",
             "cms_type": "ModernGov"
         }

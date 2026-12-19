@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alfreton",
+                "official_identifier": "gss:E05014690",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Alport & South West Parishes",
+                "official_identifier": "gss:E05014691",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Belper East",
+                "official_identifier": "gss:E05014692",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Belper North",
+                "official_identifier": "gss:E05014693",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Belper South",
+                "official_identifier": "gss:E05014694",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Codnor, Langley Mill & Aldercar",
+                "official_identifier": "gss:E05014695",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crich & South Wingfield",
+                "official_identifier": "gss:E05014696",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Duffield & Quarndon",
+                "official_identifier": "gss:E05014697",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heage & Ambergate",
+                "official_identifier": "gss:E05014698",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heanor East",
+                "official_identifier": "gss:E05014699",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heanor West & Loscoe",
+                "official_identifier": "gss:E05014700",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ironville & Riddings",
+                "official_identifier": "gss:E05014701",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kilburn, Denby, Holbrook & Horsley",
+                "official_identifier": "gss:E05014702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ripley",
+                "official_identifier": "gss:E05014703",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ripley & Marehay",
+                "official_identifier": "gss:E05014704",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Smalley, Shipley & Horsley Woodhouse",
+                "official_identifier": "gss:E05014705",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Somercotes",
+                "official_identifier": "gss:E05014706",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swanwick",
+                "official_identifier": "gss:E05014707",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Amber Valley (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Amber Valley",
         "created": "1974-04-01T00:00:00Z",

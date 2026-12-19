@@ -1,4 +1,401 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aberdyfi",
+                "official_identifier": "gss:W05001506",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Abererch",
+                "official_identifier": "gss:W05001507",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Abermaw",
+                "official_identifier": "gss:W05001508",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Abersoch gyda Llanengan",
+                "official_identifier": "gss:W05001509",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Arllechwedd",
+                "official_identifier": "gss:W05001510",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Arthog a Llangelynnin",
+                "official_identifier": "gss:W05001511",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bethel a'r Felinheli",
+                "official_identifier": "gss:W05001512",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bowydd a'r Rhiw",
+                "official_identifier": "gss:W05001513",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brithdir and Llanfachreth/Ganllwyd/Llanelltyd",
+                "official_identifier": "gss:W05001514",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bro Dysynni",
+                "official_identifier": "gss:W05001515",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cadnant",
+                "official_identifier": "gss:W05001516",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Canol Bangor",
+                "official_identifier": "gss:W05001517",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Canol Bethesda",
+                "official_identifier": "gss:W05001518",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Canol Tref Caernarfon",
+                "official_identifier": "gss:W05001519",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Clynnog",
+                "official_identifier": "gss:W05001520",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Corris a Mawddwy",
+                "official_identifier": "gss:W05001521",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Criccieth",
+                "official_identifier": "gss:W05001522",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwm-y-glo",
+                "official_identifier": "gss:W05001523",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "De Dolgellau",
+                "official_identifier": "gss:W05001524",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "De Pwllheli",
+                "official_identifier": "gss:W05001525",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Deiniolen",
+                "official_identifier": "gss:W05001526",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dewi",
+                "official_identifier": "gss:W05001527",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Diffwys a Maenofferen",
+                "official_identifier": "gss:W05001528",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dolbenmaen",
+                "official_identifier": "gss:W05001529",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dwyrain Bangor",
+                "official_identifier": "gss:W05001530",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dwyrain Porthmadog",
+                "official_identifier": "gss:W05001531",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dyffryn Ardudwy",
+                "official_identifier": "gss:W05001532",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Efailnewydd a Buan",
+                "official_identifier": "gss:W05001533",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gerlan",
+                "official_identifier": "gss:W05001534",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glaslyn",
+                "official_identifier": "gss:W05001535",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glyder",
+                "official_identifier": "gss:W05001536",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gogledd Dolgellau",
+                "official_identifier": "gss:W05001537",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gogledd Pwllheli",
+                "official_identifier": "gss:W05001538",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gorllewin Porthmadog",
+                "official_identifier": "gss:W05001539",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gorllewin Tywyn",
+                "official_identifier": "gss:W05001540",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Harlech a Llanbedr",
+                "official_identifier": "gss:W05001541",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Hendre",
+                "official_identifier": "gss:W05001542",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanbedrog gyda Mynytho",
+                "official_identifier": "gss:W05001543",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanberis",
+                "official_identifier": "gss:W05001544",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandderfel",
+                "official_identifier": "gss:W05001545",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanllyfni",
+                "official_identifier": "gss:W05001546",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanrug",
+                "official_identifier": "gss:W05001547",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanuwchllyn",
+                "official_identifier": "gss:W05001548",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanwnda",
+                "official_identifier": "gss:W05001549",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanystumdwy",
+                "official_identifier": "gss:W05001550",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Menai",
+                "official_identifier": "gss:W05001551",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Morfa Nefyn a Thudweiliog",
+                "official_identifier": "gss:W05001552",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Morfa Tywyn",
+                "official_identifier": "gss:W05001553",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Nefyn",
+                "official_identifier": "gss:W05001554",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Peblig",
+                "official_identifier": "gss:W05001555",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen draw Ll\u0177n",
+                "official_identifier": "gss:W05001556",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen-y-groes",
+                "official_identifier": "gss:W05001559",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penisa'r-waun",
+                "official_identifier": "gss:W05001557",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penrhyndeudraeth",
+                "official_identifier": "gss:W05001558",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rachub",
+                "official_identifier": "gss:W05001560",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Teigl",
+                "official_identifier": "gss:W05001561",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trawsfynydd",
+                "official_identifier": "gss:W05001562",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tre-garth a Mynydd Llandyg\u00e1i",
+                "official_identifier": "gss:W05001563",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tryfan",
+                "official_identifier": "gss:W05001564",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Waunfawr",
+                "official_identifier": "gss:W05001565",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Y Bala",
+                "official_identifier": "gss:W05001566",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Y Bontnewydd",
+                "official_identifier": "gss:W05001567",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Y Faenol",
+                "official_identifier": "gss:W05001568",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Y Groeslon",
+                "official_identifier": "gss:W05001569",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Yr Eifl",
+                "official_identifier": "gss:W05001570",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County of Gwynedd (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Gwynedd",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +414,11 @@
             "base_url": "https://democracy.cyngor.gwynedd.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.gwynedd.llyw.cymru",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.gwynedd.llyw.cymru",
             "cms_type": "ModernGov"
         }

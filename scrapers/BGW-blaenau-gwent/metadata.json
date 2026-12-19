@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Abertillery and Six Bells",
+                "official_identifier": "gss:W05001256",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Beaufort",
+                "official_identifier": "gss:W05001257",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blaina",
+                "official_identifier": "gss:W05001258",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brynmawr",
+                "official_identifier": "gss:W05001259",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwm",
+                "official_identifier": "gss:W05001260",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwmtillery",
+                "official_identifier": "gss:W05001261",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ebbw Vale North",
+                "official_identifier": "gss:W05001262",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ebbw Vale South",
+                "official_identifier": "gss:W05001263",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Georgetown",
+                "official_identifier": "gss:W05001264",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanhilleth",
+                "official_identifier": "gss:W05001265",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Nantyglo",
+                "official_identifier": "gss:W05001266",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rassau and Garnlydan",
+                "official_identifier": "gss:W05001267",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sirhowy",
+                "official_identifier": "gss:W05001268",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tredegar",
+                "official_identifier": "gss:W05001269",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The County Borough of Blaenau Gwent (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Blaenau Gwent",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "http://democracy.blaenau-gwent.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.blaenau-gwent.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.blaenau-gwent.gov.uk",
             "cms_type": "ModernGov"
         }

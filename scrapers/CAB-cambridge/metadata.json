@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05013050",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Arbury",
+                "official_identifier": "gss:E05013051",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05013052",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cherry Hinton",
+                "official_identifier": "gss:E05013053",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coleridge",
+                "official_identifier": "gss:E05013054",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Chesterton",
+                "official_identifier": "gss:E05013055",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "King's Hedges",
+                "official_identifier": "gss:E05013056",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Market",
+                "official_identifier": "gss:E05013057",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newnham",
+                "official_identifier": "gss:E05013058",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Petersfield",
+                "official_identifier": "gss:E05013059",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Queen Edith's",
+                "official_identifier": "gss:E05013060",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Romsey",
+                "official_identifier": "gss:E05013061",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trumpington",
+                "official_identifier": "gss:E05013062",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Chesterton",
+                "official_identifier": "gss:E05013063",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Cambridge (Electoral Changes) Order 2019",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Cambridge",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://democracy.cambridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.cambridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.cambridge.gov.uk",
             "cms_type": "ModernGov"
         }

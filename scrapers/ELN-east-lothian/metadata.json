@@ -1,4 +1,46 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Dunbar and East Linton",
+                "official_identifier": "gss:S13002913",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haddington and Lammermuir",
+                "official_identifier": "gss:S13002912",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Musselburgh",
+                "official_identifier": "gss:S13002908",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Berwick Coastal",
+                "official_identifier": "gss:S13002911",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Preston, Seton and Gosford",
+                "official_identifier": "gss:S13002909",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tranent, Wallyford and Macmerry",
+                "official_identifier": "gss:S13002910",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The East Lothian (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Lothian",
         "created": "1996-04-01T00:00:00Z",

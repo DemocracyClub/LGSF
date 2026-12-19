@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Aird and Loch Ness",
+                "official_identifier": "gss:S13003001",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Badenoch and Strathspey",
+                "official_identifier": "gss:S13003009",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Black Isle",
+                "official_identifier": "gss:S13002998",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Caol and Mallaig",
+                "official_identifier": "gss:S13003000",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cromarty Firth",
+                "official_identifier": "gss:S13002995",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Culloden and Ardersier",
+                "official_identifier": "gss:S13003006",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dingwall and Seaforth",
+                "official_identifier": "gss:S13002997",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Sutherland and Edderton",
+                "official_identifier": "gss:S13002993",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eilean a\u2032 Che\u00f2",
+                "official_identifier": "gss:S13002999",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fort William and Ardnamurchan",
+                "official_identifier": "gss:S13003010",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverness Central",
+                "official_identifier": "gss:S13003003",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverness Millburn",
+                "official_identifier": "gss:S13003005",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverness Ness-side",
+                "official_identifier": "gss:S13003004",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverness South",
+                "official_identifier": "gss:S13003008",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverness West",
+                "official_identifier": "gss:S13003002",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nairn and Cawdor",
+                "official_identifier": "gss:S13003007",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "North, West and Central Sutherland",
+                "official_identifier": "gss:S13002990",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tain and Easter Ross",
+                "official_identifier": "gss:S13002996",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thurso and Northwest Caithness",
+                "official_identifier": "gss:S13002991",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wester Ross, Strathpeffer and Lochalsh",
+                "official_identifier": "gss:S13002994",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wick and East Caithness",
+                "official_identifier": "gss:S13002992",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Highland (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Highland",
         "created": "1996-04-01T00:00:00Z",

@@ -1,4 +1,221 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Backwell",
+                "official_identifier": "gss:E05010276",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Banwell & Winscombe",
+                "official_identifier": "gss:E05010277",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blagdon & Churchill",
+                "official_identifier": "gss:E05010278",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clevedon East",
+                "official_identifier": "gss:E05010279",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clevedon South",
+                "official_identifier": "gss:E05010280",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clevedon Walton",
+                "official_identifier": "gss:E05010281",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clevedon West",
+                "official_identifier": "gss:E05010282",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clevedon Yeo",
+                "official_identifier": "gss:E05010283",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Congresbury & Puxton",
+                "official_identifier": "gss:E05010284",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gordano Valley",
+                "official_identifier": "gss:E05010285",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hutton & Locking",
+                "official_identifier": "gss:E05010286",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Long Ashton",
+                "official_identifier": "gss:E05010287",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nailsea Golden Valley",
+                "official_identifier": "gss:E05010288",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nailsea West End",
+                "official_identifier": "gss:E05010289",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nailsea Yeo",
+                "official_identifier": "gss:E05010290",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nailsea Youngwood",
+                "official_identifier": "gss:E05010291",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pill",
+                "official_identifier": "gss:E05010292",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portishead East",
+                "official_identifier": "gss:E05010293",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portishead North",
+                "official_identifier": "gss:E05010294",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portishead South",
+                "official_identifier": "gss:E05010295",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portishead West",
+                "official_identifier": "gss:E05010296",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Central",
+                "official_identifier": "gss:E05010298",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Hillside",
+                "official_identifier": "gss:E05010299",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Kewstoke",
+                "official_identifier": "gss:E05010300",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Mid Worle",
+                "official_identifier": "gss:E05010301",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Milton",
+                "official_identifier": "gss:E05010302",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare North Worle",
+                "official_identifier": "gss:E05010303",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare South",
+                "official_identifier": "gss:E05010297",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare South Worle",
+                "official_identifier": "gss:E05010304",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Uphill",
+                "official_identifier": "gss:E05010305",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston-super-Mare Winterstoke",
+                "official_identifier": "gss:E05010306",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wick St Lawrence & St Georges",
+                "official_identifier": "gss:E05010307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winford",
+                "official_identifier": "gss:E05010308",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wrington",
+                "official_identifier": "gss:E05010309",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yatton",
+                "official_identifier": "gss:E05010310",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The North Somerset (Electoral Changes) Order 2014",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "North Somerset",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +234,11 @@
             "base_url": "http://n-somerset.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://n-somerset.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://n-somerset.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

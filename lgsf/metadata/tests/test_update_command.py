@@ -207,3 +207,130 @@ def test_service_name_follows_the_service_option():
     command = make_command()
     command.options = {"service": "minutes"}
     assert command.service_name == "minutes"
+
+
+class TestUpdateDivisionSet:
+    """
+    The council's current wards and seats come from its division sets.
+
+    The set in force today is the one recorded: not one that has ended,
+    and not one that starts at a future election.
+    """
+
+    SETS_URL = (
+        "https://elections.democracyclub.org.uk/api/organisations/"
+        "local-authority/KIR/1974-04-01/divisionsets/"
+    )
+
+    def org(self, **extra):
+        return {
+            **org("KIR"),
+            "end_date": None,
+            # The API writes its own links as http://
+            "divisionsets_url": self.SETS_URL.replace("https://", "http://"),
+            **extra,
+        }
+
+    def division_set(self, start, end=None, seats=3):
+        return {
+            "url": f"{self.SETS_URL}{start}/".replace("https://", "http://"),
+            "start_date": start,
+            "end_date": end,
+            "short_title": f"{start[:4]} Boundaries",
+            "divisions": [{"name": "Abbey", "seats_total": seats}],
+        }
+
+    @pytest.fixture
+    def api(self, monkeypatch):
+        """Three sets: one ended, one current, one yet to start."""
+        sets = [
+            self.division_set("2004-06-10", "2023-05-03", seats=1),
+            self.division_set("2023-05-04", seats=2),
+            self.division_set("2999-05-04", seats=3),
+        ]
+        responses = {self.SETS_URL: [{"next": None, "results": sets}]}
+        for division_set in sets:
+            responses[f"{self.SETS_URL}{division_set['start_date']}/"] = [division_set]
+        requested = []
+
+        class Response(FakeResponse):
+            def __init__(self, payload, status_code=200):
+                super().__init__(payload)
+                self.status_code = status_code
+
+            def raise_for_status(self):
+                if self.status_code >= 400:
+                    import requests
+
+                    raise requests.HTTPError(f"{self.status_code} error")
+
+        def fake_get(url, **kwargs):
+            requested.append(url)
+            queue = responses[url]
+            payload = queue.pop(0) if len(queue) > 1 else queue[0]
+            if isinstance(payload, int):
+                return Response(None, status_code=payload)
+            return Response(payload)
+
+        monkeypatch.setattr("lgsf.metadata.commands.requests.get", fake_get)
+        monkeypatch.setattr("lgsf.metadata.commands.time.sleep", lambda s: None)
+        return responses, requested
+
+    def test_records_the_set_in_force_today(self, api):
+        from lgsf.metadata.models import CouncilMetadata
+
+        metadata = CouncilMetadata()
+
+        make_command().update_division_set(metadata, self.org())
+
+        assert metadata.division_set.start_date == "2023-05-04"
+        assert metadata.seats_total == 2
+
+    def test_tries_again_when_the_api_answers_with_a_502(self, api):
+        from lgsf.metadata.models import CouncilMetadata
+
+        responses, requested = api
+        responses[self.SETS_URL].insert(0, 502)
+        metadata = CouncilMetadata()
+
+        make_command().update_division_set(metadata, self.org())
+
+        assert requested.count(self.SETS_URL) == 2
+        assert metadata.seats_total == 2
+
+    def test_keeps_what_was_recorded_when_the_api_stays_down(self, api, capsys):
+        from lgsf.metadata.models import CouncilMetadata, DivisionSetData
+
+        responses, requested = api
+        responses[self.SETS_URL] = [502]
+        metadata = CouncilMetadata()
+        metadata.division_set = DivisionSetData.from_api(
+            self.division_set("2023-05-04", seats=2)
+        )
+
+        make_command().update_division_set(metadata, self.org())
+
+        assert metadata.seats_total == 2
+        assert "Could not fetch divisions for KIR" in capsys.readouterr().out
+
+    def test_a_council_that_has_been_abolished_is_not_asked_about(self, api):
+        from lgsf.metadata.models import CouncilMetadata
+
+        responses, requested = api
+        metadata = CouncilMetadata()
+
+        make_command().update_division_set(metadata, self.org(end_date="2019-03-31"))
+
+        assert requested == []
+        assert metadata.division_set is None
+
+    def test_a_council_with_no_current_set_records_none(self, api):
+        from lgsf.metadata.models import CouncilMetadata
+
+        responses, requested = api
+        responses[self.SETS_URL] = [{"next": None, "results": []}]
+        metadata = CouncilMetadata()
+
+        make_command().update_division_set(metadata, self.org())
+
+        assert metadata.division_set is None

@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Crotlieve",
+                "official_identifier": "gss:N10001001",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Downpatrick",
+                "official_identifier": "gss:N10001002",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Newry",
+                "official_identifier": "gss:N10001003",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Rowallane",
+                "official_identifier": "gss:N10001004",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Slieve Croob",
+                "official_identifier": "gss:N10001005",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Slieve Gullion",
+                "official_identifier": "gss:N10001006",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "The Mournes",
+                "official_identifier": "gss:N10001007",
+                "seats_total": 7
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Newry, Mourne and Down ",
         "created": "2015-04-01T00:00:00Z",

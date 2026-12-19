@@ -1,4 +1,209 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Alston and Fellside",
+                "official_identifier": "gss:E05014217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Appleby and Brough",
+                "official_identifier": "gss:E05014218",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bowness and Lyth",
+                "official_identifier": "gss:E05014219",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burton and Holme",
+                "official_identifier": "gss:E05014220",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coniston and Hawkshead",
+                "official_identifier": "gss:E05014221",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dalton North",
+                "official_identifier": "gss:E05014222",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dalton South",
+                "official_identifier": "gss:E05014223",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eamont and Shap",
+                "official_identifier": "gss:E05014224",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eden and Lyvennet Vale",
+                "official_identifier": "gss:E05014225",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grange and Cartmel",
+                "official_identifier": "gss:E05014226",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Greystoke and Ullswater",
+                "official_identifier": "gss:E05014227",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hawcoat and Newbarns",
+                "official_identifier": "gss:E05014228",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hesket and Lazonby",
+                "official_identifier": "gss:E05014229",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "High Furness",
+                "official_identifier": "gss:E05014230",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kendal Castle",
+                "official_identifier": "gss:E05014231",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kendal Highgate",
+                "official_identifier": "gss:E05014232",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kendal Nether",
+                "official_identifier": "gss:E05014233",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kendal South",
+                "official_identifier": "gss:E05014234",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kendal Strickland and Fell",
+                "official_identifier": "gss:E05014235",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kent Estuary",
+                "official_identifier": "gss:E05014236",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkby Stephen and Tebay",
+                "official_identifier": "gss:E05014237",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Levens and Crooklands",
+                "official_identifier": "gss:E05014238",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Low Furness",
+                "official_identifier": "gss:E05014239",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Old Barrow and Hindpool",
+                "official_identifier": "gss:E05014240",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ormsgill and Parkside",
+                "official_identifier": "gss:E05014241",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penrith North",
+                "official_identifier": "gss:E05014242",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penrith South",
+                "official_identifier": "gss:E05014243",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Risedale and Roosecote",
+                "official_identifier": "gss:E05014244",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sedbergh and Kirkby Lonsdale",
+                "official_identifier": "gss:E05014245",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ulverston",
+                "official_identifier": "gss:E05014246",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upper Kent",
+                "official_identifier": "gss:E05014247",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Walney Island",
+                "official_identifier": "gss:E05014248",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Windermere and Ambleside",
+                "official_identifier": "gss:E05014249",
+                "seats_total": 3
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The Cumbria (Structural Changes) Order 2022",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Westmorland and Furness",
         "created": "2022-03-23T12:57:20.379652Z",
@@ -17,11 +222,11 @@
             "base_url": "https://westmorlandandfurness.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://westmorlandandfurness.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://westmorlandandfurness.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

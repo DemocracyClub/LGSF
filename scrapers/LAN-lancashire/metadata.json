@@ -1,4 +1,502 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Accrington North",
+                "official_identifier": "gss:E58000751",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Accrington South",
+                "official_identifier": "gss:E58000752",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Accrington West & Oswaldtwistle Central",
+                "official_identifier": "gss:E58000753",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brierfield & Nelson West",
+                "official_identifier": "gss:E58000754",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burnley Central East",
+                "official_identifier": "gss:E58000755",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burnley Central West",
+                "official_identifier": "gss:E58000756",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burnley North East",
+                "official_identifier": "gss:E58000757",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burnley Rural",
+                "official_identifier": "gss:E58000758",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burnley South West",
+                "official_identifier": "gss:E58000759",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burscough & Rufford",
+                "official_identifier": "gss:E58000760",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chorley Central",
+                "official_identifier": "gss:E58000761",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chorley North",
+                "official_identifier": "gss:E58000762",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chorley Rural East",
+                "official_identifier": "gss:E58000763",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chorley Rural West",
+                "official_identifier": "gss:E58000764",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chorley South",
+                "official_identifier": "gss:E58000765",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clayton with Whittle",
+                "official_identifier": "gss:E58000766",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cleveleys East",
+                "official_identifier": "gss:E58000767",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cleveleys South & Carleton",
+                "official_identifier": "gss:E58000768",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clitheroe",
+                "official_identifier": "gss:E58000769",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Euxton, Buckshaw & Astley",
+                "official_identifier": "gss:E58000770",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fleetwood East",
+                "official_identifier": "gss:E58000771",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fleetwood West & Cleveleys West",
+                "official_identifier": "gss:E58000772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fylde East",
+                "official_identifier": "gss:E58000773",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fylde South",
+                "official_identifier": "gss:E58000774",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fylde West",
+                "official_identifier": "gss:E58000775",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Great Harwood, Rishton & Clayton-le-Moors",
+                "official_identifier": "gss:E58000776",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Heysham",
+                "official_identifier": "gss:E58000777",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hoghton with Wheelton",
+                "official_identifier": "gss:E58000778",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lancaster Central",
+                "official_identifier": "gss:E58000779",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lancaster East",
+                "official_identifier": "gss:E58000780",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lancaster Rural East",
+                "official_identifier": "gss:E58000781",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lancaster Rural North",
+                "official_identifier": "gss:E58000782",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lancaster South East",
+                "official_identifier": "gss:E58000783",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leyland Central",
+                "official_identifier": "gss:E58000784",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leyland South",
+                "official_identifier": "gss:E58000785",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Longridge with Bowland",
+                "official_identifier": "gss:E58000786",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lostock Hall & Bamber Bridge",
+                "official_identifier": "gss:E58000787",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lytham",
+                "official_identifier": "gss:E58000788",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mid-Rossendale",
+                "official_identifier": "gss:E58000789",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Morecambe Central",
+                "official_identifier": "gss:E58000790",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Morecambe North",
+                "official_identifier": "gss:E58000791",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Morecambe South",
+                "official_identifier": "gss:E58000792",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Moss Side & Farington",
+                "official_identifier": "gss:E58000793",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nelson East",
+                "official_identifier": "gss:E58000794",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ormskirk",
+                "official_identifier": "gss:E58000795",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Oswaldtwistle",
+                "official_identifier": "gss:E58000796",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Padiham & Burnley West",
+                "official_identifier": "gss:E58000797",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pendle Central",
+                "official_identifier": "gss:E58000798",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pendle Hill",
+                "official_identifier": "gss:E58000799",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pendle Rural",
+                "official_identifier": "gss:E58000800",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Penwortham East & Walton-le-Dale",
+                "official_identifier": "gss:E58000801",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Penwortham West",
+                "official_identifier": "gss:E58000802",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Poulton-le-Fylde",
+                "official_identifier": "gss:E58000803",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston Central East",
+                "official_identifier": "gss:E58000804",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston Central West",
+                "official_identifier": "gss:E58000805",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston City",
+                "official_identifier": "gss:E58000806",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston East",
+                "official_identifier": "gss:E58000807",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston North",
+                "official_identifier": "gss:E58000808",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston Rural",
+                "official_identifier": "gss:E58000809",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston South East",
+                "official_identifier": "gss:E58000810",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston South West",
+                "official_identifier": "gss:E58000811",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Preston West",
+                "official_identifier": "gss:E58000812",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ribble Valley North East",
+                "official_identifier": "gss:E58000813",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ribble Valley South West",
+                "official_identifier": "gss:E58000814",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rossendale East",
+                "official_identifier": "gss:E58000815",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rossendale South",
+                "official_identifier": "gss:E58000816",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rossendale West",
+                "official_identifier": "gss:E58000817",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Skelmersdale Central",
+                "official_identifier": "gss:E58000818",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Skelmersdale East",
+                "official_identifier": "gss:E58000819",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Skelmersdale West",
+                "official_identifier": "gss:E58000820",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Skerton",
+                "official_identifier": "gss:E58000821",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Ribble East",
+                "official_identifier": "gss:E58000822",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Ribble West",
+                "official_identifier": "gss:E58000823",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Annes North",
+                "official_identifier": "gss:E58000824",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Annes South",
+                "official_identifier": "gss:E58000825",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thornton & Hambleton",
+                "official_identifier": "gss:E58000826",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Lancashire East",
+                "official_identifier": "gss:E58000827",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Lancashire North",
+                "official_identifier": "gss:E58000828",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Lancashire West",
+                "official_identifier": "gss:E58000829",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whitworth & Bacup",
+                "official_identifier": "gss:E58000830",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wyre Rural Central",
+                "official_identifier": "gss:E58000831",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wyre Rural East",
+                "official_identifier": "gss:E58000832",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Lancashire (Electoral Changes) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Lancashire",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +515,11 @@
             "base_url": "http://council.lancashire.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://council.lancashire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://council.lancashire.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bannockburn",
+                "official_identifier": "gss:S13003121",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunblane and Bridge of Allan",
+                "official_identifier": "gss:S13003117",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Forth and Endrick",
+                "official_identifier": "gss:S13003116",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stirling East",
+                "official_identifier": "gss:S13003120",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stirling North",
+                "official_identifier": "gss:S13003118",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stirling West",
+                "official_identifier": "gss:S13003119",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Trossachs and Teith",
+                "official_identifier": "gss:S13003115",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Stirling (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Stirling",
         "created": "1996-04-01T00:00:00Z",

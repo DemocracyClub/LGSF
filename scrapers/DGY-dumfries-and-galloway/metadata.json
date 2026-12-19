@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abbey",
+                "official_identifier": "gss:S13002884",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Annandale East and Eskdale",
+                "official_identifier": "gss:S13002891",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Annandale North",
+                "official_identifier": "gss:S13002890",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Annandale South",
+                "official_identifier": "gss:S13002889",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle Douglas and Crocketford",
+                "official_identifier": "gss:S13002883",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dee and Glenkens",
+                "official_identifier": "gss:S13002882",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lochar",
+                "official_identifier": "gss:S13002887",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mid Galloway and Wigtown West",
+                "official_identifier": "gss:S13002881",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mid and Upper Nithsdale",
+                "official_identifier": "gss:S13002886",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nith",
+                "official_identifier": "gss:S13002888",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "North West Dumfries",
+                "official_identifier": "gss:S13002885",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stranraer and the Rhins",
+                "official_identifier": "gss:S13002880",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Dumfries and Galloway (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Dumfries and Galloway",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +95,11 @@
             "base_url": "https://dumfriesgalloway.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://dumfriesgalloway.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://dumfriesgalloway.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

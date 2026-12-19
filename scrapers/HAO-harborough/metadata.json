@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Billesdon & Tilton",
+                "official_identifier": "gss:E05011964",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bosworth",
+                "official_identifier": "gss:E05011965",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broughton Astley - Primethorpe & Sutton",
+                "official_identifier": "gss:E05011966",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broughton Astley South & Leire",
+                "official_identifier": "gss:E05011967",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dunton",
+                "official_identifier": "gss:E05011968",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fleckney",
+                "official_identifier": "gss:E05011969",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Glen",
+                "official_identifier": "gss:E05011970",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kibworths",
+                "official_identifier": "gss:E05011971",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lubenham",
+                "official_identifier": "gss:E05011972",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lutterworth East",
+                "official_identifier": "gss:E05011973",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lutterworth West",
+                "official_identifier": "gss:E05011974",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Market Harborough - Great Bowden & Arden",
+                "official_identifier": "gss:E05011975",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Market Harborough - Little Bowden",
+                "official_identifier": "gss:E05011976",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Market Harborough - Logan",
+                "official_identifier": "gss:E05011977",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Market Harborough - Welland",
+                "official_identifier": "gss:E05011978",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Misterton",
+                "official_identifier": "gss:E05011979",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nevill",
+                "official_identifier": "gss:E05011980",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thurnby & Houghton",
+                "official_identifier": "gss:E05011981",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ullesthorpe",
+                "official_identifier": "gss:E05011982",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Harborough (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Harborough",
         "created": "1974-04-01T00:00:00Z",

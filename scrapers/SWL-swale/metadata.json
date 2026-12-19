@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05009544",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bobbing, Iwade and Lower Halstow",
+                "official_identifier": "gss:E05009545",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Borden and Grove Park",
+                "official_identifier": "gss:E05009546",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boughton and Courtenay",
+                "official_identifier": "gss:E05009547",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chalkwell",
+                "official_identifier": "gss:E05009548",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Downs",
+                "official_identifier": "gss:E05009549",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartlip, Newington and Upchurch",
+                "official_identifier": "gss:E05009550",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Homewood",
+                "official_identifier": "gss:E05009551",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kemsley",
+                "official_identifier": "gss:E05009552",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milton Regis",
+                "official_identifier": "gss:E05009553",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Minster Cliffs",
+                "official_identifier": "gss:E05009554",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Murston",
+                "official_identifier": "gss:E05009555",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Priory",
+                "official_identifier": "gss:E05009556",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Queenborough and Halfway",
+                "official_identifier": "gss:E05009557",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Roman",
+                "official_identifier": "gss:E05009558",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sheerness",
+                "official_identifier": "gss:E05009560",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sheppey Central",
+                "official_identifier": "gss:E05009561",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sheppey East",
+                "official_identifier": "gss:E05009562",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Ann's",
+                "official_identifier": "gss:E05009559",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Teynham and Lynsted",
+                "official_identifier": "gss:E05009563",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Meads",
+                "official_identifier": "gss:E05009564",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watling",
+                "official_identifier": "gss:E05009565",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Downs",
+                "official_identifier": "gss:E05009566",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodstock",
+                "official_identifier": "gss:E05009567",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Swale",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://democracy.swale.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://services.swale.gov.uk/meetings",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://services.swale.gov.uk/meetings",
             "cms_type": "ModernGov"
         }

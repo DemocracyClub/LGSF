@@ -1,4 +1,430 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Angmering & Findon",
+                "official_identifier": "gss:E58001599",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Arundel & Courtwick",
+                "official_identifier": "gss:E58001600",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bersted",
+                "official_identifier": "gss:E58001601",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bewbush & Ifield West",
+                "official_identifier": "gss:E58001602",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Billingshurst",
+                "official_identifier": "gss:E58001603",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bognor Regis East",
+                "official_identifier": "gss:E58001604",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bognor Regis West & Aldwick",
+                "official_identifier": "gss:E58001605",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bourne",
+                "official_identifier": "gss:E58001606",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bramber Castle",
+                "official_identifier": "gss:E58001607",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broadbridge",
+                "official_identifier": "gss:E58001608",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broadfield",
+                "official_identifier": "gss:E58001609",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broadwater",
+                "official_identifier": "gss:E58001610",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burgess Hill East",
+                "official_identifier": "gss:E58001611",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burgess Hill North",
+                "official_identifier": "gss:E58001612",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chichester East",
+                "official_identifier": "gss:E58001613",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chichester North",
+                "official_identifier": "gss:E58001614",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chichester South",
+                "official_identifier": "gss:E58001615",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chichester West",
+                "official_identifier": "gss:E58001616",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cissbury",
+                "official_identifier": "gss:E58001617",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cuckfield & Lucastes",
+                "official_identifier": "gss:E58001618",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Durrington & Salvington",
+                "official_identifier": "gss:E58001619",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "East Grinstead Meridian",
+                "official_identifier": "gss:E58001620",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "East Grinstead South & Ashurst Wood",
+                "official_identifier": "gss:E58001621",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "East Preston & Ferring",
+                "official_identifier": "gss:E58001622",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Felpham",
+                "official_identifier": "gss:E58001623",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fontwell",
+                "official_identifier": "gss:E58001624",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Goring",
+                "official_identifier": "gss:E58001625",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hassocks & Burgess Hill South",
+                "official_identifier": "gss:E58001626",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haywards Heath East",
+                "official_identifier": "gss:E58001627",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haywards Heath Town",
+                "official_identifier": "gss:E58001628",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Henfield",
+                "official_identifier": "gss:E58001629",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Holbrook",
+                "official_identifier": "gss:E58001630",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horsham East",
+                "official_identifier": "gss:E58001631",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horsham Hurst",
+                "official_identifier": "gss:E58001632",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horsham Riverside",
+                "official_identifier": "gss:E58001633",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hurstpierpoint & Bolney",
+                "official_identifier": "gss:E58001634",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Imberdown",
+                "official_identifier": "gss:E58001635",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lancing",
+                "official_identifier": "gss:E58001636",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Langley Green & Ifield East",
+                "official_identifier": "gss:E58001637",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lindfield & High Weald",
+                "official_identifier": "gss:E58001638",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Littlehampton East",
+                "official_identifier": "gss:E58001639",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Littlehampton Town",
+                "official_identifier": "gss:E58001640",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidenbower & Worth",
+                "official_identifier": "gss:E58001641",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Middleton",
+                "official_identifier": "gss:E58001642",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Midhurst",
+                "official_identifier": "gss:E58001643",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Northbrook",
+                "official_identifier": "gss:E58001644",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Northgate & West Green",
+                "official_identifier": "gss:E58001645",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nyetimber",
+                "official_identifier": "gss:E58001646",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Petworth",
+                "official_identifier": "gss:E58001647",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pound Hill",
+                "official_identifier": "gss:E58001648",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pulborough",
+                "official_identifier": "gss:E58001649",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rother Valley",
+                "official_identifier": "gss:E58001650",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rustington",
+                "official_identifier": "gss:E58001651",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Selsey",
+                "official_identifier": "gss:E58001652",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shoreham North",
+                "official_identifier": "gss:E58001653",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shoreham South",
+                "official_identifier": "gss:E58001654",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sompting & North Lancing",
+                "official_identifier": "gss:E58001655",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Southgate & Gossops Green",
+                "official_identifier": "gss:E58001656",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Southwater & Nuthurst",
+                "official_identifier": "gss:E58001657",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Southwick",
+                "official_identifier": "gss:E58001658",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Leonard's Forest",
+                "official_identifier": "gss:E58001659",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Storrington",
+                "official_identifier": "gss:E58001660",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tarring",
+                "official_identifier": "gss:E58001661",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Witterings",
+                "official_identifier": "gss:E58001662",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Three Bridges",
+                "official_identifier": "gss:E58001663",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tilgate & Furnace Green",
+                "official_identifier": "gss:E58001664",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worth Forest",
+                "official_identifier": "gss:E58001665",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worthing East",
+                "official_identifier": "gss:E58001666",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worthing Pier",
+                "official_identifier": "gss:E58001667",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worthing West",
+                "official_identifier": "gss:E58001668",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The West Sussex (Electoral Changes) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "West Sussex",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +443,11 @@
             "base_url": "https://westsussex.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://westsussex.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://westsussex.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

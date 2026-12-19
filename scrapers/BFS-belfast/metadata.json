@@ -1,4 +1,70 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Balmoral",
+                "official_identifier": "gss:N10000301",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Black Mountain",
+                "official_identifier": "gss:N10000302",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Botanic",
+                "official_identifier": "gss:N10000303",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Castle",
+                "official_identifier": "gss:N10000304",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Collin",
+                "official_identifier": "gss:N10000305",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Court",
+                "official_identifier": "gss:N10000306",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Lisnasharragh",
+                "official_identifier": "gss:N10000307",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Oldpark",
+                "official_identifier": "gss:N10000308",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Ormiston",
+                "official_identifier": "gss:N10000309",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Titanic",
+                "official_identifier": "gss:N10000310",
+                "seats_total": 6
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Belfast",
         "created": "2015-04-01T00:00:00Z",
@@ -17,11 +83,11 @@
             "base_url": "https://minutes.belfastcity.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://minutes.belfastcity.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://minutes.belfastcity.gov.uk",
             "cms_type": "ModernGov"
         }

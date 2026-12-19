@@ -1,4 +1,137 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Acomb",
+                "official_identifier": "gss:E05010311",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishopthorpe",
+                "official_identifier": "gss:E05010312",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton",
+                "official_identifier": "gss:E05010313",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Copmanthorpe",
+                "official_identifier": "gss:E05010314",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dringhouses & Woodthorpe",
+                "official_identifier": "gss:E05010315",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fishergate",
+                "official_identifier": "gss:E05010316",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fulford & Heslington",
+                "official_identifier": "gss:E05010317",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guildhall",
+                "official_identifier": "gss:E05010318",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haxby & Wigginton",
+                "official_identifier": "gss:E05010319",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Heworth",
+                "official_identifier": "gss:E05010320",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Heworth Without",
+                "official_identifier": "gss:E05010321",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Holgate",
+                "official_identifier": "gss:E05010322",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hull Road",
+                "official_identifier": "gss:E05010323",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Huntington & New Earswick",
+                "official_identifier": "gss:E05010324",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Micklegate",
+                "official_identifier": "gss:E05010325",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Osbaldwick & Derwent",
+                "official_identifier": "gss:E05010326",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rawcliffe & Clifton Without",
+                "official_identifier": "gss:E05010327",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rural West York",
+                "official_identifier": "gss:E05010328",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strensall",
+                "official_identifier": "gss:E05010329",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westfield",
+                "official_identifier": "gss:E05010330",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wheldrake",
+                "official_identifier": "gss:E05010331",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "York",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +150,11 @@
             "base_url": "http://democracy.york.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.york.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.york.gov.uk",
             "cms_type": "ModernGov"
         }

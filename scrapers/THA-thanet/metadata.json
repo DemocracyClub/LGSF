@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Beacon Road",
+                "official_identifier": "gss:E05005081",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Birchington North",
+                "official_identifier": "gss:E05005082",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Birchington South",
+                "official_identifier": "gss:E05005083",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bradstowe",
+                "official_identifier": "gss:E05005084",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central Harbour",
+                "official_identifier": "gss:E05005085",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cliffsend and Pegwell",
+                "official_identifier": "gss:E05005086",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cliftonville East",
+                "official_identifier": "gss:E05005087",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cliftonville West",
+                "official_identifier": "gss:E05005088",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dane Valley",
+                "official_identifier": "gss:E05005089",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastcliff",
+                "official_identifier": "gss:E05005090",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Garlinge",
+                "official_identifier": "gss:E05005091",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsgate",
+                "official_identifier": "gss:E05005092",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Margate Central",
+                "official_identifier": "gss:E05005093",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nethercourt",
+                "official_identifier": "gss:E05005094",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newington",
+                "official_identifier": "gss:E05005095",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northwood",
+                "official_identifier": "gss:E05005096",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Salmestone",
+                "official_identifier": "gss:E05005098",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sir Moses Montefiore",
+                "official_identifier": "gss:E05005099",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Peters",
+                "official_identifier": "gss:E05005097",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thanet Villages",
+                "official_identifier": "gss:E05005100",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Viking",
+                "official_identifier": "gss:E05005101",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westbrook",
+                "official_identifier": "gss:E05005102",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westgate-on-Sea",
+                "official_identifier": "gss:E05005103",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Thanet",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +161,11 @@
             "base_url": "http://democracy.thanet.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.thanet.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.thanet.gov.uk",
             "cms_type": "ModernGov"
         }

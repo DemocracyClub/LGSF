@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05013810",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cannon Hill",
+                "official_identifier": "gss:E05013811",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Colliers Wood",
+                "official_identifier": "gss:E05013812",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cricket Green",
+                "official_identifier": "gss:E05013813",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Figge's Marsh",
+                "official_identifier": "gss:E05013814",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Graveney",
+                "official_identifier": "gss:E05013815",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hillside",
+                "official_identifier": "gss:E05013816",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lavender Fields",
+                "official_identifier": "gss:E05013817",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Longthornton",
+                "official_identifier": "gss:E05013818",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lower Morden",
+                "official_identifier": "gss:E05013819",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Merton Park",
+                "official_identifier": "gss:E05013820",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Pollards Hill",
+                "official_identifier": "gss:E05013821",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Ravensbury",
+                "official_identifier": "gss:E05013822",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Raynes Park",
+                "official_identifier": "gss:E05013823",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Helier",
+                "official_identifier": "gss:E05013824",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Village",
+                "official_identifier": "gss:E05013825",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wandle",
+                "official_identifier": "gss:E05013826",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Barnes",
+                "official_identifier": "gss:E05013827",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wimbledon Park",
+                "official_identifier": "gss:E05013828",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wimbledon Town & Dundonald",
+                "official_identifier": "gss:E05013829",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Merton (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Merton",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://democracy.merton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.merton.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.merton.gov.uk",
             "cms_type": "ModernGov"
         }

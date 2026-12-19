@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Almond and Earn",
+                "official_identifier": "gss:S13003071",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blairgowrie and Glens",
+                "official_identifier": "gss:S13003065",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Carse of Gowrie",
+                "official_identifier": "gss:S13003063",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Highland",
+                "official_identifier": "gss:S13003066",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kinross-shire",
+                "official_identifier": "gss:S13003132",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Perth City Centre",
+                "official_identifier": "gss:S13003074",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Perth City North",
+                "official_identifier": "gss:S13003073",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Perth City South",
+                "official_identifier": "gss:S13003072",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strathallan",
+                "official_identifier": "gss:S13003069",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strathearn",
+                "official_identifier": "gss:S13003068",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strathmore",
+                "official_identifier": "gss:S13003064",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strathtay",
+                "official_identifier": "gss:S13003067",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Fife and Perth and Kinross Boundaries Amendment Order 2017",
+        "start_date": "2018-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "Perth and Kinross",
         "created": "1996-04-01T00:00:00Z",

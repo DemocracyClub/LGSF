@@ -1,6 +1,7 @@
 {
     "everyelectiion_data": {
         "common_name": "Greater London Authority",
+        "created": "2000-07-03T00:00:00Z",
         "election_name": "Greater London Authority",
         "official_identifier": "london",
         "official_name": "Greater London Authority",
@@ -9,9 +10,8 @@
         "slug": "london",
         "start_date": "2000-07-03",
         "territory_code": "ENG",
-        "url": "https://elections.democracyclub.org.uk/api/organisations/local-authority/london/2000-07-03/"
+        "url": "http://elections.democracyclub.org.uk/api/organisations/local-authority/london/2000-07-03/"
     },
-    "services": {
-        "councillors": {}
-    }
+    "everyelectiion_data_last_updated": "2026-12-19T21:54:34.301508",
+    "services": {}
 }
