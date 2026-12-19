@@ -7,6 +7,12 @@ from lgsf.councillors import SkipCouncillorException
 from lgsf.councillors.scrapers import HTMLCouncillorScraper
 
 
+def decode_cfemail(hexstr: str) -> str:
+    data = bytes.fromhex(hexstr)
+    key = data[0]
+    return bytes(b ^ key for b in data[1:]).decode("utf-8")
+
+
 class Scraper(HTMLCouncillorScraper):
     list_page = {
         "container_css_selector": ".list_images_text",
@@ -49,6 +55,12 @@ class Scraper(HTMLCouncillorScraper):
             division=division,
         )
 
-        councillor.email = councillor_html.select_one("a[href^=mailto]")["href"][6:]
+        # Emails are obfuscated by Cloudflare's email protection
+        cf_email = councillor_html.select_one("a[href*=email-protection]")
+        email = councillor_html.select_one("a[href^=mailto]")
+        if cf_email and "#" in cf_email["href"]:
+            councillor.email = decode_cfemail(cf_email["href"].split("#", 1)[1])
+        elif email:
+            councillor.email = email["href"][6:].strip()
         councillor.photo_url = urljoin(self.base_url, councillor_html.img["src"])
         return councillor
