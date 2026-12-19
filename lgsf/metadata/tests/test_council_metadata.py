@@ -197,3 +197,83 @@ def test_get_summary_omits_unconfigured_services(tmp_path):
     metadata.update_service_data("minutes", base_url="https://example.gov.uk")
 
     assert list(metadata.get_summary()["services"]) == ["minutes"]
+
+
+class TestDivisionSet:
+    """The council's wards and seats, as `metadata update` records them."""
+
+    API_RESPONSE = {
+        "start_date": "2023-05-04",
+        "end_date": None,
+        "short_title": "2023 Boundaries",
+        "pmtiles_url": "https://example.com/tiles",
+        "divisions": [
+            {
+                "name": "Castle",
+                "official_identifier": "gss:E05000002",
+                "slug": "castle",
+                "division_type": "DIW",
+                "seats_total": 3,
+                "territory_code": "ENG",
+            },
+            {
+                "name": "Abbey",
+                "official_identifier": "gss:E05000001",
+                "slug": "abbey",
+                "division_type": "DIW",
+                "seats_total": 2,
+                "territory_code": "ENG",
+            },
+        ],
+    }
+
+    def test_keeps_only_what_the_seat_check_needs(self):
+        from lgsf.metadata.models import DivisionSetData
+
+        division_set = DivisionSetData.from_api(self.API_RESPONSE)
+
+        assert division_set.to_dict() == {
+            "start_date": "2023-05-04",
+            "short_title": "2023 Boundaries",
+            "divisions": [
+                {
+                    "name": "Abbey",
+                    "official_identifier": "gss:E05000001",
+                    "division_type": "DIW",
+                    "seats_total": 2,
+                },
+                {
+                    "name": "Castle",
+                    "official_identifier": "gss:E05000002",
+                    "division_type": "DIW",
+                    "seats_total": 3,
+                },
+            ],
+        }
+        assert division_set.seats_total == 5
+
+    def test_survives_a_save_and_load(self, metadata_file):
+        from lgsf.metadata.models import DivisionSetData
+
+        metadata = CouncilMetadata.from_file(metadata_file)
+        metadata.division_set = DivisionSetData.from_api(self.API_RESPONSE)
+        metadata.save_to_file(metadata_file)
+
+        reloaded = CouncilMetadata.from_file(metadata_file)
+
+        assert reloaded.seats_total == 5
+        assert reloaded.division_set.to_dict() == metadata.division_set.to_dict()
+
+    def test_a_council_without_one_has_no_seats_total(self, metadata_file):
+        metadata = CouncilMetadata.from_file(metadata_file)
+
+        assert metadata.seats_total is None
+        assert "division_set" not in metadata.to_dict()
+
+    def test_an_unknown_seat_count_means_no_total(self):
+        from lgsf.metadata.models import DivisionSetData
+
+        response = json.loads(json.dumps(self.API_RESPONSE))
+        response["divisions"][0]["seats_total"] = None
+
+        assert DivisionSetData.from_api(response).seats_total is None

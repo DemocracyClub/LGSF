@@ -54,6 +54,50 @@ class EveryElectionData(SerializableDataclass):
 
 
 @dataclass
+class DivisionSetData(SerializableDataclass):
+    """
+    The wards or divisions a council is elected by, from EveryElection.
+
+    This is the division set in force when the metadata was last updated.
+    Each division is a dict of `name`, `official_identifier`,
+    `division_type` and `seats_total`, which is what lets a councillors
+    run be checked against the number of seats the council actually has.
+    """
+
+    start_date: Optional[str] = None
+    end_date: Optional[str] = None
+    short_title: Optional[str] = None
+    divisions: Optional[list] = None
+
+    #: The fields kept for each division, out of all those the API returns.
+    DIVISION_FIELDS = ("name", "official_identifier", "division_type", "seats_total")
+
+    @classmethod
+    def from_api(cls, data: Dict[str, Any]) -> "DivisionSetData":
+        """Build from an EveryElection division set detail response."""
+        return cls(
+            start_date=data.get("start_date"),
+            end_date=data.get("end_date"),
+            short_title=data.get("short_title"),
+            divisions=sorted(
+                (
+                    {key: division.get(key) for key in cls.DIVISION_FIELDS}
+                    for division in data.get("divisions") or []
+                ),
+                key=lambda division: division["name"] or "",
+            ),
+        )
+
+    @property
+    def seats_total(self) -> Optional[int]:
+        """Seats across every division, or None if any division's is unknown."""
+        seats = [division.get("seats_total") for division in self.divisions or []]
+        if not seats or any(seat is None for seat in seats):
+            return None
+        return sum(seats)
+
+
+@dataclass
 class ServiceData(SerializableDataclass):
     """Service metadata (CMS info, URLs, etc.)."""
 
@@ -77,6 +121,9 @@ class CouncilMetadata:
     services: Dict[str, ServiceData] = field(default_factory=dict)
 
     everyelection_data_last_updated: Optional[str] = None
+
+    #: The council's current wards or divisions, if EveryElection has them.
+    division_set: Optional[DivisionSetData] = None
 
     @classmethod
     def from_file(cls, file_path: Path) -> "CouncilMetadata":
@@ -105,6 +152,9 @@ class CouncilMetadata:
                 "everyelectiion_data_last_updated"
             )
 
+            if data.get("division_set"):
+                metadata.division_set = DivisionSetData.from_dict(data["division_set"])
+
         return metadata
 
     def to_dict(self) -> Dict[str, Any]:
@@ -124,7 +174,15 @@ class CouncilMetadata:
                 self.everyelection_data_last_updated
             )
 
+        if self.division_set and self.division_set.to_dict():
+            result["division_set"] = self.division_set.to_dict()
+
         return result
+
+    @property
+    def seats_total(self) -> Optional[int]:
+        """How many councillors this council elects, if known."""
+        return self.division_set.seats_total if self.division_set else None
 
     def save_to_file(self, file_path: Path) -> None:
         """Save to JSON file."""

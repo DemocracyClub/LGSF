@@ -2,6 +2,7 @@ import abc
 import contextlib
 import datetime
 import json
+import math
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup, Tag
@@ -10,6 +11,11 @@ from dateutil.parser import parse
 from lgsf.aws_lambda.run_log import RunLog
 from lgsf.councillors import CouncillorBase
 from lgsf.councillors.exceptions import SkipCouncillorException
+from lgsf.councillors.seats import (
+    MAXIMUM_SHARE_OF_SEATS,
+    MINIMUM_SHARE_OF_SEATS,
+    check_seats,
+)
 from lgsf.scrapers import ScraperBase
 
 
@@ -93,16 +99,67 @@ class BaseCouncillorScraper(ScraperBase):
         self.save_json(councillor_obj)
 
     #: A council with fewer members than this hasn't been scraped, it has
-    #: been misread: the smallest UK councils have a dozen or so. Below it
-    #: the run commits nothing, since a commit missing most of the council
-    #: would read downstream as most of the council having left.
+    #: been misread. Below it the run commits nothing, since a commit
+    #: missing most of the council would read downstream as most of the
+    #: council having left.
+    #:
+    #: The number comes from the seats the council has, where metadata.json
+    #: records them: a run must find this share of them. That leaves room
+    #: for vacancies but not for half a council.
+    minimum_share_of_seats = MINIMUM_SHARE_OF_SEATS
+
+    #: Nor can a council have many more members than seats. A run over
+    #: this share of them has picked up people who aren't its councillors
+    #: (former ones, another body's members) or the same people twice. An
+    #: elected mayor or two listed beside the councillors fits under it.
+    maximum_share_of_seats = MAXIMUM_SHARE_OF_SEATS
+
+    #: The minimum for a council whose seats aren't recorded. The smallest
+    #: UK councils have 16.
     minimum_councillors = 10
 
+    @property
+    def seats_total(self):
+        """How many councillors the council elects, or None if not recorded."""
+        metadata = getattr(self, "council_metadata", None)
+        return metadata.seats_total if metadata else None
+
+    def get_minimum_councillors(self):
+        if not self.seats_total:
+            return self.minimum_councillors
+        return math.ceil(self.seats_total * self.minimum_share_of_seats)
+
+    def get_maximum_councillors(self):
+        """The most councillors a run may find, or None for no limit."""
+        if not self.seats_total:
+            return None
+        return math.floor(self.seats_total * self.maximum_share_of_seats)
+
     def check_before_commit(self):
-        if len(self.councillors) < self.minimum_councillors:
+        found = len(self.councillors)
+        seats = f" of {self.seats_total} seats" if self.seats_total else ""
+        if found < self.get_minimum_councillors():
+            raise ValueError(f"Not many councillors found ({found}{seats})")
+        maximum = self.get_maximum_councillors()
+        if maximum is not None and found > maximum:
             raise ValueError(
-                "Not many councillors found ({})".format(len(self.councillors))
+                f"Too many councillors found ({found} for {self.seats_total} seats)"
             )
+
+    def seat_check(self):
+        """
+        Compare what was scraped with the council's wards and seats.
+
+        Returns None for a council whose divisions aren't recorded.
+        """
+        if not self.seats_total:
+            return None
+        return check_seats(
+            [councillor.division for councillor in self.councillors],
+            self.council_metadata.division_set.divisions,
+            minimum_share=self.minimum_share_of_seats,
+            maximum_share=self.maximum_share_of_seats,
+        )
 
     def report(self):
         if self.new_data:
@@ -113,6 +170,16 @@ class BaseCouncillorScraper(ScraperBase):
             self.console.log(
                 f"Found {len(self.councillors)} councillors but no new data"
             )
+
+        # For someone watching a single council, say how the scrape
+        # compares with the seats it should have filled.
+        if self.options.get("verbose") or self.options.get("report"):
+            seat_check = self.seat_check()
+            if seat_check is None:
+                self.console.log("Seats: no divisions recorded for this council")
+            else:
+                for line in seat_check.lines():
+                    self.console.log(line)
 
 
 class HTMLCouncillorScraper(BaseCouncillorScraper):

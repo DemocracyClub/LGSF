@@ -35,6 +35,9 @@ uv run python manage.py <type> --all-councils
 uv run python manage.py <type> --list-missing
 uv run python manage.py <type> --list-failing
 
+# Refresh council details, wards and seats from EveryElection
+uv run python manage.py metadata update [--council KIR]
+
 # Metadata and scraper files agree?
 uv run python manage.py metadata validate --service <type>
 uv run python manage.py metadata list-cms --service <type> --csv
@@ -43,6 +46,10 @@ uv run python manage.py metadata list-cms --service <type> --csv
 Useful options: `--workers N` (how many scrapers at once, default 4; use 1 to
 watch one), `--report` (table of what was scraped), `--tags`,
 `--skip-documents` (minutes only).
+
+A councillors run with `-v` or `--report` also compares what it scraped with
+the council's seats and wards. A scraper isn't fixed until that comparison is
+clean or explained — see the `lgsf-councillors` skill.
 
 ## Where things land
 
