@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Brixton Acre Lane",
+                "official_identifier": "gss:E05014095",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brixton North",
+                "official_identifier": "gss:E05014096",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brixton Rush Common",
+                "official_identifier": "gss:E05014097",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brixton Windrush",
+                "official_identifier": "gss:E05014098",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clapham Common & Abbeville",
+                "official_identifier": "gss:E05014099",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clapham East",
+                "official_identifier": "gss:E05014100",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clapham Park",
+                "official_identifier": "gss:E05014101",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clapham Town",
+                "official_identifier": "gss:E05014102",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Gipsy Hill",
+                "official_identifier": "gss:E05014103",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Herne Hill & Loughborough Junction",
+                "official_identifier": "gss:E05014104",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kennington",
+                "official_identifier": "gss:E05014105",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Knight's Hill",
+                "official_identifier": "gss:E05014106",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Myatt's Fields",
+                "official_identifier": "gss:E05014107",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Oval",
+                "official_identifier": "gss:E05014108",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Martin's",
+                "official_identifier": "gss:E05014109",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stockwell East",
+                "official_identifier": "gss:E05014110",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stockwell West & Larkhall",
+                "official_identifier": "gss:E05014111",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Streatham Common & Vale",
+                "official_identifier": "gss:E05014112",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Streatham Hill East",
+                "official_identifier": "gss:E05014113",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Streatham Hill West & Thornton",
+                "official_identifier": "gss:E05014114",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Streatham St Leonard's",
+                "official_identifier": "gss:E05014115",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Streatham Wells",
+                "official_identifier": "gss:E05014116",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Vauxhall",
+                "official_identifier": "gss:E05014117",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Waterloo & South Bank",
+                "official_identifier": "gss:E05014118",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Dulwich",
+                "official_identifier": "gss:E05014119",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The London Borough of Lambeth (Electoral Changes) Order 2022",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Lambeth",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "https://moderngov.lambeth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.lambeth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.lambeth.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,178 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bitton & Oldland Common",
+                "official_identifier": "gss:E05012104",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Boyd Valley",
+                "official_identifier": "gss:E05012105",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bradley Stoke North",
+                "official_identifier": "gss:E05012106",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bradley Stoke South",
+                "official_identifier": "gss:E05012107",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Charfield",
+                "official_identifier": "gss:E05012108",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Charlton & Cribbs",
+                "official_identifier": "gss:E05012109",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chipping Sodbury & Cotswold Edge",
+                "official_identifier": "gss:E05012110",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dodington",
+                "official_identifier": "gss:E05012111",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Emersons Green",
+                "official_identifier": "gss:E05012112",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Filton",
+                "official_identifier": "gss:E05012113",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Frampton Cotterell",
+                "official_identifier": "gss:E05012114",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Frenchay & Downend",
+                "official_identifier": "gss:E05012115",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hanham",
+                "official_identifier": "gss:E05012116",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingswood",
+                "official_identifier": "gss:E05012117",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Longwell Green",
+                "official_identifier": "gss:E05012118",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "New Cheltenham",
+                "official_identifier": "gss:E05012119",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Parkwall & Warmley",
+                "official_identifier": "gss:E05012120",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Patchway Coniston",
+                "official_identifier": "gss:E05012121",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pilning & Severn Beach",
+                "official_identifier": "gss:E05012122",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Severn Vale",
+                "official_identifier": "gss:E05012123",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Staple Hill & Mangotsfield",
+                "official_identifier": "gss:E05012124",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stoke Gifford",
+                "official_identifier": "gss:E05012125",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stoke Park & Cheswick",
+                "official_identifier": "gss:E05012126",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thornbury",
+                "official_identifier": "gss:E05012127",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winterbourne",
+                "official_identifier": "gss:E05012128",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woodstock",
+                "official_identifier": "gss:E05012129",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yate Central",
+                "official_identifier": "gss:E05012130",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yate North",
+                "official_identifier": "gss:E05012131",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The South Gloucestershire (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "South Gloucestershire",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +191,11 @@
             "base_url": "https://council.southglos.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://council.southglos.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://council.southglos.gov.uk",
             "cms_type": "ModernGov"
         }

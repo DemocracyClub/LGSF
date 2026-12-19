@@ -1,4 +1,70 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Broxbourne and Hoddesdon South",
+                "official_identifier": "gss:E05009002",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheshunt North",
+                "official_identifier": "gss:E05009003",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheshunt South and Theobalds",
+                "official_identifier": "gss:E05009004",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Flamstead End",
+                "official_identifier": "gss:E05009005",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Goffs Oak",
+                "official_identifier": "gss:E05009006",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hoddesdon North",
+                "official_identifier": "gss:E05009007",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hoddesdon Town and Rye Park",
+                "official_identifier": "gss:E05009008",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rosedale and Bury Green",
+                "official_identifier": "gss:E05009009",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waltham Cross",
+                "official_identifier": "gss:E05009010",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wormley and Turnford",
+                "official_identifier": "gss:E05009011",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2012 Boundaries",
+        "start_date": "2012-05-31"
+    },
     "everyelectiion_data": {
         "common_name": "Broxbourne",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +83,11 @@
             "base_url": "https://broxbourne.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://broxbourne.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://broxbourne.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

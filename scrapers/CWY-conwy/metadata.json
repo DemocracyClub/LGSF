@@ -1,4 +1,191 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Betws-y-Coed and Trefriw",
+                "official_identifier": "gss:W05001404",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Betws-yn-Rhos",
+                "official_identifier": "gss:W05001403",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bryn",
+                "official_identifier": "gss:W05001405",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caerhun",
+                "official_identifier": "gss:W05001406",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Colwyn",
+                "official_identifier": "gss:W05001407",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Conwy",
+                "official_identifier": "gss:W05001408",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Craig-y-don",
+                "official_identifier": "gss:W05001409",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Deganwy",
+                "official_identifier": "gss:W05001410",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Eglwys-bach a Llangernyw",
+                "official_identifier": "gss:W05001411",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Eirias",
+                "official_identifier": "gss:W05001412",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gele and Llanddulas",
+                "official_identifier": "gss:W05001413",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glyn",
+                "official_identifier": "gss:W05001414",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glyn y Marl",
+                "official_identifier": "gss:W05001415",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gogarth Mostyn",
+                "official_identifier": "gss:W05001416",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Kinmel Bay",
+                "official_identifier": "gss:W05001417",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandrillo-yn-Rhos",
+                "official_identifier": "gss:W05001418",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanrwst a Llanddoged",
+                "official_identifier": "gss:W05001419",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llansanffraid",
+                "official_identifier": "gss:W05001420",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llansannan",
+                "official_identifier": "gss:W05001421",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llysfaen",
+                "official_identifier": "gss:W05001422",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mochdre",
+                "official_identifier": "gss:W05001423",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pandy",
+                "official_identifier": "gss:W05001424",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen-sarn Pentre Mawr",
+                "official_identifier": "gss:W05001427",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penmaenmawr",
+                "official_identifier": "gss:W05001425",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penrhyn",
+                "official_identifier": "gss:W05001426",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhiw",
+                "official_identifier": "gss:W05001428",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Towyn",
+                "official_identifier": "gss:W05001429",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tudno",
+                "official_identifier": "gss:W05001430",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Uwch Aled",
+                "official_identifier": "gss:W05001431",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Uwch Conwy",
+                "official_identifier": "gss:W05001432",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County Borough of Conwy (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Conwy",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +204,11 @@
             "base_url": "https://modgovpub-eng.secure.conwy.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://modgovpub-eng.secure.conwy.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://modgovpub-eng.secure.conwy.gov.uk",
             "cms_type": "ModernGov"
         }

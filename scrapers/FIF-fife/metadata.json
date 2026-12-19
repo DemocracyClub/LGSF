@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Buckhaven, Methil and Wemyss Villages",
+                "official_identifier": "gss:S13002966",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burntisland, Kinghorn and Western Kirkcaldy",
+                "official_identifier": "gss:S13002953",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cowdenbeath",
+                "official_identifier": "gss:S13003128",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cupar",
+                "official_identifier": "gss:S13002964",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunfermline Central",
+                "official_identifier": "gss:S13002947",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunfermline North",
+                "official_identifier": "gss:S13002946",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunfermline South",
+                "official_identifier": "gss:S13002948",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Neuk and Landward",
+                "official_identifier": "gss:S13002963",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Glenrothes Central and Thornton",
+                "official_identifier": "gss:S13002959",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Glenrothes North, Leslie and Markinch",
+                "official_identifier": "gss:S13002958",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Glenrothes West and Kinglassie",
+                "official_identifier": "gss:S13003129",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Howe of Fife and Tay Coast",
+                "official_identifier": "gss:S13002960",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverkeithing and Dalgety Bay",
+                "official_identifier": "gss:S13002950",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkcaldy Central",
+                "official_identifier": "gss:S13002955",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkcaldy East",
+                "official_identifier": "gss:S13002956",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkcaldy North",
+                "official_identifier": "gss:S13002954",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leven, Kennoway and Largo",
+                "official_identifier": "gss:S13002965",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lochgelly, Cardenden and Benarty",
+                "official_identifier": "gss:S13003130",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rosyth",
+                "official_identifier": "gss:S13002949",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Andrews",
+                "official_identifier": "gss:S13002962",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tay Bridgehead",
+                "official_identifier": "gss:S13002961",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Fife and Coastal Villages",
+                "official_identifier": "gss:S13003131",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Fife and Perth and Kinross Boundaries Amendment Order 2017",
+        "start_date": "2018-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "Fife",
         "created": "1996-04-01T00:00:00Z",

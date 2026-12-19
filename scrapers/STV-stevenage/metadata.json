@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Almond Hill",
+                "official_identifier": "gss:E05015624",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bandley Hill & Poplars",
+                "official_identifier": "gss:E05015625",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bedwell",
+                "official_identifier": "gss:E05015626",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chells",
+                "official_identifier": "gss:E05015627",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longmeadow",
+                "official_identifier": "gss:E05015628",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manor",
+                "official_identifier": "gss:E05015629",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Martins Wood",
+                "official_identifier": "gss:E05015630",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Town",
+                "official_identifier": "gss:E05015631",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Roebuck",
+                "official_identifier": "gss:E05015632",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shephall",
+                "official_identifier": "gss:E05015633",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Nicholas",
+                "official_identifier": "gss:E05015634",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Symonds Green",
+                "official_identifier": "gss:E05015635",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodfield",
+                "official_identifier": "gss:E05015636",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Stevenage (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Stevenage",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +101,11 @@
             "base_url": "https://democracy.stevenage.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.stevenage.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.stevenage.gov.uk",
             "cms_type": "ModernGov"
         }

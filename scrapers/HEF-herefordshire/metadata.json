@@ -1,4 +1,329 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Arrow",
+                "official_identifier": "gss:E05009438",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylestone Hill",
+                "official_identifier": "gss:E05009439",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Backbury",
+                "official_identifier": "gss:E05009440",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Belmont Rural",
+                "official_identifier": "gss:E05009441",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Birch",
+                "official_identifier": "gss:E05009442",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bircher",
+                "official_identifier": "gss:E05009443",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishops Frome & Cradley",
+                "official_identifier": "gss:E05009444",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bobblestock",
+                "official_identifier": "gss:E05009445",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bromyard Bringsty",
+                "official_identifier": "gss:E05009446",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bromyard West",
+                "official_identifier": "gss:E05009447",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle",
+                "official_identifier": "gss:E05009448",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central",
+                "official_identifier": "gss:E05009449",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "College",
+                "official_identifier": "gss:E05009450",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Credenhill",
+                "official_identifier": "gss:E05012957",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dinedor Hill",
+                "official_identifier": "gss:E05009452",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eign Hill",
+                "official_identifier": "gss:E05009453",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Golden Valley North",
+                "official_identifier": "gss:E05009454",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Golden Valley South",
+                "official_identifier": "gss:E05009455",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Greyfriars",
+                "official_identifier": "gss:E05009456",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hagley",
+                "official_identifier": "gss:E05009457",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hampton",
+                "official_identifier": "gss:E05009458",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hinton & Hunderton",
+                "official_identifier": "gss:E05009459",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Holmer",
+                "official_identifier": "gss:E05009460",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hope End",
+                "official_identifier": "gss:E05009461",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kerne Bridge",
+                "official_identifier": "gss:E05009462",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kings Acre",
+                "official_identifier": "gss:E05009463",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kington",
+                "official_identifier": "gss:E05009464",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ledbury North",
+                "official_identifier": "gss:E05009465",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ledbury South",
+                "official_identifier": "gss:E05009466",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ledbury West",
+                "official_identifier": "gss:E05009467",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leominster East",
+                "official_identifier": "gss:E05009468",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leominster North & Rural",
+                "official_identifier": "gss:E05009469",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leominster South",
+                "official_identifier": "gss:E05009470",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leominster West",
+                "official_identifier": "gss:E05009471",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Llangarron",
+                "official_identifier": "gss:E05009472",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mortimer",
+                "official_identifier": "gss:E05009473",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newton Farm",
+                "official_identifier": "gss:E05009474",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Old Gore",
+                "official_identifier": "gss:E05009475",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penyard",
+                "official_identifier": "gss:E05009476",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Queenswood",
+                "official_identifier": "gss:E05012958",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Red Hill",
+                "official_identifier": "gss:E05009478",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ross East",
+                "official_identifier": "gss:E05009479",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ross North",
+                "official_identifier": "gss:E05009480",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ross West",
+                "official_identifier": "gss:E05009481",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saxon Gate",
+                "official_identifier": "gss:E05009482",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stoney Street",
+                "official_identifier": "gss:E05012959",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sutton Walls",
+                "official_identifier": "gss:E05012960",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Three Crosses",
+                "official_identifier": "gss:E05009485",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tupsley",
+                "official_identifier": "gss:E05009486",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weobley",
+                "official_identifier": "gss:E05009487",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitecross",
+                "official_identifier": "gss:E05009488",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Widemarsh",
+                "official_identifier": "gss:E05009489",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wormside",
+                "official_identifier": "gss:E05009490",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The Herefordshire (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Herefordshire",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +342,11 @@
             "base_url": "https://councillors.herefordshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://councillors.herefordshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://councillors.herefordshire.gov.uk",
             "cms_type": "ModernGov"
         }

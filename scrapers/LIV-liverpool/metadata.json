@@ -1,4 +1,394 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Aigburth",
+                "official_identifier": "gss:E05015277",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Allerton",
+                "official_identifier": "gss:E05015278",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Anfield",
+                "official_identifier": "gss:E05015279",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Arundel",
+                "official_identifier": "gss:E05015280",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Belle Vale",
+                "official_identifier": "gss:E05015281",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Broadgreen",
+                "official_identifier": "gss:E05015282",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brownlow Hill",
+                "official_identifier": "gss:E05015283",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Calderstones",
+                "official_identifier": "gss:E05015284",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Canning",
+                "official_identifier": "gss:E05015285",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Childwall",
+                "official_identifier": "gss:E05015286",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Church",
+                "official_identifier": "gss:E05015287",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "City Centre North",
+                "official_identifier": "gss:E05015288",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "City Centre South",
+                "official_identifier": "gss:E05015289",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Clubmoor East",
+                "official_identifier": "gss:E05015290",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Clubmoor West",
+                "official_identifier": "gss:E05015291",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "County",
+                "official_identifier": "gss:E05015292",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Croxteth",
+                "official_identifier": "gss:E05015293",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Croxteth Country Park",
+                "official_identifier": "gss:E05015294",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dingle",
+                "official_identifier": "gss:E05015295",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Edge Hill",
+                "official_identifier": "gss:E05015296",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Everton East",
+                "official_identifier": "gss:E05015297",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Everton North",
+                "official_identifier": "gss:E05015298",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Everton West",
+                "official_identifier": "gss:E05015299",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fazakerley East",
+                "official_identifier": "gss:E05015300",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fazakerley North",
+                "official_identifier": "gss:E05015301",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fazakerley West",
+                "official_identifier": "gss:E05015302",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Festival Gardens",
+                "official_identifier": "gss:E05015303",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Garston",
+                "official_identifier": "gss:E05015304",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Gateacre",
+                "official_identifier": "gss:E05015305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Grassendale & Cressington",
+                "official_identifier": "gss:E05015306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Greenbank Park",
+                "official_identifier": "gss:E05015307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kensington & Fairfield",
+                "official_identifier": "gss:E05015308",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kirkdale East",
+                "official_identifier": "gss:E05015309",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kirkdale West",
+                "official_identifier": "gss:E05015310",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Knotty Ash & Dovecot Park",
+                "official_identifier": "gss:E05015311",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Mossley Hill",
+                "official_identifier": "gss:E05015312",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Much Woolton & Hunts Cross",
+                "official_identifier": "gss:E05015313",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Norris Green",
+                "official_identifier": "gss:E05015314",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Old Swan East",
+                "official_identifier": "gss:E05015315",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Old Swan West",
+                "official_identifier": "gss:E05015316",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Orrell Park",
+                "official_identifier": "gss:E05015317",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Penny Lane",
+                "official_identifier": "gss:E05015318",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Princes Park",
+                "official_identifier": "gss:E05015319",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sandfield Park",
+                "official_identifier": "gss:E05015320",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sefton Park",
+                "official_identifier": "gss:E05015321",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Smithdown",
+                "official_identifier": "gss:E05015322",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Speke",
+                "official_identifier": "gss:E05015323",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Springwood",
+                "official_identifier": "gss:E05015324",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Michaels",
+                "official_identifier": "gss:E05015325",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stoneycroft",
+                "official_identifier": "gss:E05015326",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Toxteth",
+                "official_identifier": "gss:E05015327",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tuebrook Breckside Park",
+                "official_identifier": "gss:E05015328",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tuebrook Larkhill",
+                "official_identifier": "gss:E05015329",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Vauxhall",
+                "official_identifier": "gss:E05015330",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Walton",
+                "official_identifier": "gss:E05015331",
+                "seats_total": 2
+            },
+            {
+                "division_type": "MTW",
+                "name": "Waterfront North",
+                "official_identifier": "gss:E05015332",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Waterfront South",
+                "official_identifier": "gss:E05015333",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wavertree Garden Suburb",
+                "official_identifier": "gss:E05015334",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wavertree Village",
+                "official_identifier": "gss:E05015335",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Derby Deysbrook",
+                "official_identifier": "gss:E05015336",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Derby Leyfield",
+                "official_identifier": "gss:E05015337",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Derby Muirhead",
+                "official_identifier": "gss:E05015338",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Woolton Village",
+                "official_identifier": "gss:E05015339",
+                "seats_total": 1
+            },
+            {
+                "division_type": "MTW",
+                "name": "Yew Tree",
+                "official_identifier": "gss:E05015340",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Liverpool (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Liverpool City Council",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +407,11 @@
             "base_url": "https://councillors.liverpool.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://councillors.liverpool.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://councillors.liverpool.gov.uk",
             "cms_type": "ModernGov"
         }

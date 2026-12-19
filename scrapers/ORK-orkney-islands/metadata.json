@@ -1,4 +1,46 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "East Mainland, South Ronaldsay and Burray",
+                "official_identifier": "gss:S13003150",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkwall East",
+                "official_identifier": "gss:S13003151",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkwall West and Orphir",
+                "official_identifier": "gss:S13003152",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Isles",
+                "official_identifier": "gss:S13002737",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stromness and South Isles",
+                "official_identifier": "gss:S13002734",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Mainland",
+                "official_identifier": "gss:S13002735",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Orkney Islands (Electoral Arrangements) Regulations 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Orkney Islands",
         "created": "1996-04-01T00:00:00Z",

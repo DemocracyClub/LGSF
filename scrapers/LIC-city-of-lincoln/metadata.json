@@ -1,4 +1,76 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05010784",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Birchwood",
+                "official_identifier": "gss:E05010785",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boultham",
+                "official_identifier": "gss:E05010786",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carholme",
+                "official_identifier": "gss:E05010787",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05010788",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Glebe",
+                "official_identifier": "gss:E05010789",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartsholme",
+                "official_identifier": "gss:E05010790",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Minster",
+                "official_identifier": "gss:E05010791",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moorland",
+                "official_identifier": "gss:E05010792",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park",
+                "official_identifier": "gss:E05010793",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witham",
+                "official_identifier": "gss:E05010794",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "City of Lincoln",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +89,11 @@
             "base_url": "https://democratic.lincoln.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democratic.lincoln.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democratic.lincoln.gov.uk",
             "cms_type": "ModernGov"
         }

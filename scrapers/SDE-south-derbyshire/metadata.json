@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aston",
+                "official_identifier": "gss:E05008809",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Church Gresley",
+                "official_identifier": "gss:E05008810",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Etwall",
+                "official_identifier": "gss:E05008811",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatton",
+                "official_identifier": "gss:E05008812",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hilton",
+                "official_identifier": "gss:E05008813",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Linton",
+                "official_identifier": "gss:E05008814",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melbourne",
+                "official_identifier": "gss:E05008815",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Midway",
+                "official_identifier": "gss:E05008816",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newhall and Stanton",
+                "official_identifier": "gss:E05008817",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Repton",
+                "official_identifier": "gss:E05008818",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seales",
+                "official_identifier": "gss:E05008819",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stenson",
+                "official_identifier": "gss:E05008820",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swadlincote",
+                "official_identifier": "gss:E05008821",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Willington and Findern",
+                "official_identifier": "gss:E05008822",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodville",
+                "official_identifier": "gss:E05008823",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2011 Boundaries",
+        "start_date": "2011-01-28"
+    },
     "everyelectiion_data": {
         "common_name": "South Derbyshire",
         "created": "1974-04-01T00:00:00Z",

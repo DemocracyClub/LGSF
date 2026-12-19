@@ -1,4 +1,190 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Axminster",
+                "official_identifier": "gss:E05011782",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beer & Branscombe",
+                "official_identifier": "gss:E05011783",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadclyst",
+                "official_identifier": "gss:E05011784",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Budleigh & Raleigh",
+                "official_identifier": "gss:E05011785",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clyst Valley",
+                "official_identifier": "gss:E05011786",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coly Valley",
+                "official_identifier": "gss:E05011787",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cranbrook",
+                "official_identifier": "gss:E05011788",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dunkeswell & Otterhead",
+                "official_identifier": "gss:E05011789",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exe Valley",
+                "official_identifier": "gss:E05011790",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exmouth Brixington",
+                "official_identifier": "gss:E05011791",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exmouth Halsdon",
+                "official_identifier": "gss:E05011792",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exmouth Littleham",
+                "official_identifier": "gss:E05011793",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exmouth Town",
+                "official_identifier": "gss:E05011794",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exmouth Withycombe Raleigh",
+                "official_identifier": "gss:E05011795",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Feniton",
+                "official_identifier": "gss:E05011796",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Honiton St Michael's",
+                "official_identifier": "gss:E05011797",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Honiton St Paul's",
+                "official_identifier": "gss:E05011798",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newbridges",
+                "official_identifier": "gss:E05011799",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newton Poppleford & Harpford",
+                "official_identifier": "gss:E05011800",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ottery St Mary",
+                "official_identifier": "gss:E05011801",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seaton",
+                "official_identifier": "gss:E05011802",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sidmouth Rural",
+                "official_identifier": "gss:E05011803",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sidmouth Sidford",
+                "official_identifier": "gss:E05011804",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sidmouth Town",
+                "official_identifier": "gss:E05011805",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tale Vale",
+                "official_identifier": "gss:E05011806",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trinity",
+                "official_identifier": "gss:E05011807",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Hill & Aylesbeare",
+                "official_identifier": "gss:E05011808",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whimple & Rockbeare",
+                "official_identifier": "gss:E05011809",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodbury & Lympstone",
+                "official_identifier": "gss:E05011810",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yarty",
+                "official_identifier": "gss:E05011811",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The East Devon (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "East Devon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +203,11 @@
             "base_url": "https://democracy.eastdevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.eastdevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.eastdevon.gov.uk",
             "cms_type": "ModernGov"
         }

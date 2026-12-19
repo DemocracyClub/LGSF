@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bewbush & North Broadfield",
+                "official_identifier": "gss:E05012914",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadfield",
+                "official_identifier": "gss:E05012915",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Furnace Green",
+                "official_identifier": "gss:E05012916",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gossops Green & North East Broadfield",
+                "official_identifier": "gss:E05012917",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ifield",
+                "official_identifier": "gss:E05012918",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Langley Green & Tushmore",
+                "official_identifier": "gss:E05012919",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maidenbower",
+                "official_identifier": "gss:E05012920",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northgate & West Green",
+                "official_identifier": "gss:E05012921",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pound Hill North & Forge Wood",
+                "official_identifier": "gss:E05012922",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pound Hill South & Worth",
+                "official_identifier": "gss:E05012923",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southgate",
+                "official_identifier": "gss:E05012924",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Three Bridges",
+                "official_identifier": "gss:E05012925",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tilgate",
+                "official_identifier": "gss:E05012926",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Crawley (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Crawley",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +101,11 @@
             "base_url": "http://democracy.crawley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.crawley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.crawley.gov.uk",
             "cms_type": "ModernGov"
         }

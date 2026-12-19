@@ -1,4 +1,364 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Abbey",
+                "official_identifier": "gss:E58000050",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Alconbury & Kimbolton",
+                "official_identifier": "gss:E58000051",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Arbury",
+                "official_identifier": "gss:E58000052",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bar Hill",
+                "official_identifier": "gss:E58000053",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brampton & Buckden",
+                "official_identifier": "gss:E58000054",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burwell",
+                "official_identifier": "gss:E58000055",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cambourne",
+                "official_identifier": "gss:E58001771",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Castle",
+                "official_identifier": "gss:E58000057",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chatteris",
+                "official_identifier": "gss:E58000058",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cherry Hinton",
+                "official_identifier": "gss:E58000059",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chesterton",
+                "official_identifier": "gss:E58000060",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cottenham & Willingham",
+                "official_identifier": "gss:E58001761",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Duxford",
+                "official_identifier": "gss:E58000062",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ely North",
+                "official_identifier": "gss:E58000063",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ely South",
+                "official_identifier": "gss:E58000064",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fulbourn",
+                "official_identifier": "gss:E58000065",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gamlingay",
+                "official_identifier": "gss:E58000066",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Godmanchester & Huntingdon South",
+                "official_identifier": "gss:E58000067",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hardwick",
+                "official_identifier": "gss:E58001772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Histon & Impington",
+                "official_identifier": "gss:E58000069",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Huntingdon North & Hartford",
+                "official_identifier": "gss:E58000070",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Huntingdon West",
+                "official_identifier": "gss:E58000071",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "King's Hedges",
+                "official_identifier": "gss:E58000072",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Linton",
+                "official_identifier": "gss:E58000073",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Littleport",
+                "official_identifier": "gss:E58000074",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Longstanton, Northstowe & Over",
+                "official_identifier": "gss:E58001762",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "March North & Waldersey",
+                "official_identifier": "gss:E58000076",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "March South & Rural",
+                "official_identifier": "gss:E58000077",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Market",
+                "official_identifier": "gss:E58000078",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Melbourn & Bassingbourn",
+                "official_identifier": "gss:E58000079",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newnham",
+                "official_identifier": "gss:E58000080",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Papworth & Swavesey",
+                "official_identifier": "gss:E58001773",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Petersfield",
+                "official_identifier": "gss:E58000082",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Queen Edith's",
+                "official_identifier": "gss:E58000083",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ramsey & Bury",
+                "official_identifier": "gss:E58000084",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Roman Bank & Peckover",
+                "official_identifier": "gss:E58000085",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Romsey",
+                "official_identifier": "gss:E58000086",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sawston & Shelford",
+                "official_identifier": "gss:E58001774",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Sawtry & Stilton",
+                "official_identifier": "gss:E58000088",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Soham North & Isleham",
+                "official_identifier": "gss:E58000089",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Soham South & Haddenham",
+                "official_identifier": "gss:E58000090",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Somersham & Earith",
+                "official_identifier": "gss:E58000091",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Ives North & Wyton",
+                "official_identifier": "gss:E58000092",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Ives South & Needingworth",
+                "official_identifier": "gss:E58000093",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Neots East & Gransden",
+                "official_identifier": "gss:E58000094",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Neots Eynesbury",
+                "official_identifier": "gss:E58000095",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Neots Priory Park & Little Paxton",
+                "official_identifier": "gss:E58000096",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Neots The Eatons",
+                "official_identifier": "gss:E58000097",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sutton",
+                "official_identifier": "gss:E58000098",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Hemingfords & Fenstanton",
+                "official_identifier": "gss:E58000099",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Trumpington",
+                "official_identifier": "gss:E58000100",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warboys & The Stukeleys",
+                "official_identifier": "gss:E58000101",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Waterbeach",
+                "official_identifier": "gss:E58000102",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whittlesey North",
+                "official_identifier": "gss:E58000103",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whittlesey South",
+                "official_identifier": "gss:E58000104",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wisbech East",
+                "official_identifier": "gss:E58000105",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wisbech West",
+                "official_identifier": "gss:E58000106",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woodditton",
+                "official_identifier": "gss:E58000107",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Yaxley & Farcet",
+                "official_identifier": "gss:E58000108",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The South Cambridgeshire (Electoral Changes) Order 2018",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Cambridgeshire",
         "created": "1998-04-01T00:00:00Z",

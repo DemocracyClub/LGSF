@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Balderton North & Coddington",
+                "official_identifier": "gss:E05011552",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Balderton South",
+                "official_identifier": "gss:E05010064",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beacon",
+                "official_identifier": "gss:E05011553",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bilsthorpe",
+                "official_identifier": "gss:E05010066",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Boughton",
+                "official_identifier": "gss:E05010067",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bridge",
+                "official_identifier": "gss:E05010068",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05011554",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Collingham",
+                "official_identifier": "gss:E05010070",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Devon",
+                "official_identifier": "gss:E05010071",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dover Beck",
+                "official_identifier": "gss:E05010072",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Edwinstowe & Clipstone",
+                "official_identifier": "gss:E05010073",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farndon & Fernwood",
+                "official_identifier": "gss:E05011555",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farnsfield",
+                "official_identifier": "gss:E05010075",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lowdham",
+                "official_identifier": "gss:E05010076",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Muskham",
+                "official_identifier": "gss:E05010077",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ollerton",
+                "official_identifier": "gss:E05010078",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rainworth North & Rufford",
+                "official_identifier": "gss:E05010079",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rainworth South & Blidworth",
+                "official_identifier": "gss:E05010080",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southwell",
+                "official_identifier": "gss:E05010081",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton-on-Trent",
+                "official_identifier": "gss:E05010082",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trent",
+                "official_identifier": "gss:E05010083",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Newark and Sherwood (Electoral Changes) Order 2016",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Newark and Sherwood",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://democracy.newark-sherwooddc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.newark-sherwooddc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.newark-sherwooddc.gov.uk",
             "cms_type": "ModernGov"
         }

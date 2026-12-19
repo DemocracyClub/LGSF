@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Coastal",
+                "official_identifier": "gss:E05009621",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fenside",
+                "official_identifier": "gss:E05009622",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fishtoft",
+                "official_identifier": "gss:E05009623",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Five Village",
+                "official_identifier": "gss:E05009624",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirton and Frampton",
+                "official_identifier": "gss:E05009625",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Leake and Wrangle",
+                "official_identifier": "gss:E05009626",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Skirbeck",
+                "official_identifier": "gss:E05009628",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Thomas'",
+                "official_identifier": "gss:E05009627",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Staniland",
+                "official_identifier": "gss:E05009629",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Station",
+                "official_identifier": "gss:E05009630",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swineshead and Holland Fen",
+                "official_identifier": "gss:E05009631",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trinity",
+                "official_identifier": "gss:E05009632",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West",
+                "official_identifier": "gss:E05009633",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witham",
+                "official_identifier": "gss:E05009634",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wyberton",
+                "official_identifier": "gss:E05009635",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Boston",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +113,11 @@
             "base_url": "https://democracy.boston.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.boston.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.boston.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Bearwood",
+                "official_identifier": "gss:E05016609",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Blackheath",
+                "official_identifier": "gss:E05016610",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bristnall",
+                "official_identifier": "gss:E05016611",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Charlemont & Grove Vale",
+                "official_identifier": "gss:E05016612",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cradley Heath & Old Hill",
+                "official_identifier": "gss:E05016613",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Friar Park & Stone Cross",
+                "official_identifier": "gss:E05016614",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Great Barr, Tamebridge & Yew Tree",
+                "official_identifier": "gss:E05016615",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Great Bridge",
+                "official_identifier": "gss:E05016616",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Greets Green & Lyng",
+                "official_identifier": "gss:E05016617",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hateley Heath",
+                "official_identifier": "gss:E05016618",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hill Top",
+                "official_identifier": "gss:E05016619",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Langley",
+                "official_identifier": "gss:E05016620",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Newton & Valley",
+                "official_identifier": "gss:E05016621",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Old Warley",
+                "official_identifier": "gss:E05016622",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Oldbury",
+                "official_identifier": "gss:E05016623",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Princes End",
+                "official_identifier": "gss:E05016624",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rowley",
+                "official_identifier": "gss:E05016625",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Smethwick",
+                "official_identifier": "gss:E05016626",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Soho & Victoria",
+                "official_identifier": "gss:E05016627",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Pauls",
+                "official_identifier": "gss:E05016628",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tipton Green",
+                "official_identifier": "gss:E05016629",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tividale",
+                "official_identifier": "gss:E05016630",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wednesbury",
+                "official_identifier": "gss:E05016631",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Bromwich Central",
+                "official_identifier": "gss:E05016632",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Sandwell (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Sandwell",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://sandwell.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://sandwell.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://sandwell.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Alexandra",
+                "official_identifier": "gss:E05014646",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chadderton Central",
+                "official_identifier": "gss:E05014647",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chadderton North",
+                "official_identifier": "gss:E05014648",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chadderton South",
+                "official_identifier": "gss:E05014649",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Coldhurst",
+                "official_identifier": "gss:E05014650",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Crompton",
+                "official_identifier": "gss:E05014651",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Failsworth East",
+                "official_identifier": "gss:E05014652",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Failsworth West",
+                "official_identifier": "gss:E05014653",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hollinwood",
+                "official_identifier": "gss:E05014654",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Medlock Vale",
+                "official_identifier": "gss:E05014655",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Royton North",
+                "official_identifier": "gss:E05014656",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Royton South",
+                "official_identifier": "gss:E05014657",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Saddleworth North",
+                "official_identifier": "gss:E05014658",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Saddleworth South",
+                "official_identifier": "gss:E05014659",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Saddleworth West & Lees",
+                "official_identifier": "gss:E05014660",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shaw",
+                "official_identifier": "gss:E05014661",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St James'",
+                "official_identifier": "gss:E05014662",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05014663",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Waterhead",
+                "official_identifier": "gss:E05014664",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Werneth",
+                "official_identifier": "gss:E05014665",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Oldham (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Oldham",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://committees.oldham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committees.oldham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committees.oldham.gov.uk",
             "cms_type": "ModernGov"
         }

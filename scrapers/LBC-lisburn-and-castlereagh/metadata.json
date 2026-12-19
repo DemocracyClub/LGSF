@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Castlereagh East",
+                "official_identifier": "gss:N10000701",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Castlereagh South",
+                "official_identifier": "gss:N10000702",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Downshire East",
+                "official_identifier": "gss:N10000703",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Downshire West",
+                "official_identifier": "gss:N10000704",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Killultagh",
+                "official_identifier": "gss:N10000705",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Lisburn North",
+                "official_identifier": "gss:N10000706",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Lisburn South",
+                "official_identifier": "gss:N10000707",
+                "seats_total": 6
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Lisburn and Castlereagh",
         "created": "2015-04-01T00:00:00Z",

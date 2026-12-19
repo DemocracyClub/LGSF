@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alphington",
+                "official_identifier": "gss:E05011011",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Duryard & St James",
+                "official_identifier": "gss:E05011012",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Exwick",
+                "official_identifier": "gss:E05011013",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heavitree",
+                "official_identifier": "gss:E05011014",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mincinglake & Whipton",
+                "official_identifier": "gss:E05011015",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newtown & St Leonard's",
+                "official_identifier": "gss:E05011016",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pennsylvania",
+                "official_identifier": "gss:E05011017",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pinhoe",
+                "official_identifier": "gss:E05011018",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Priory",
+                "official_identifier": "gss:E05011019",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St David's",
+                "official_identifier": "gss:E05011020",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Loyes",
+                "official_identifier": "gss:E05011021",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Thomas",
+                "official_identifier": "gss:E05011022",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Topsham",
+                "official_identifier": "gss:E05011023",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "Exeter",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +101,11 @@
             "base_url": "https://committees.exeter.gov.uk/mgMemberIndex.aspx?FN=ALPHA&VW=LIST&PIC=0",
             "cms_type": "Custom HTML"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committees.exeter.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committees.exeter.gov.uk",
             "cms_type": "ModernGov"
         }

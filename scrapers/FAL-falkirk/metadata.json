@@ -1,4 +1,64 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bo'ness and Blackness",
+                "official_identifier": "gss:S13002936",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bonnybridge and Larbert",
+                "official_identifier": "gss:S13002940",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Carse, Kinnaird and Tryst",
+                "official_identifier": "gss:S13002939",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Denny and Banknock",
+                "official_identifier": "gss:S13002938",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Falkirk North",
+                "official_identifier": "gss:S13002941",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Falkirk South",
+                "official_identifier": "gss:S13002942",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grangemouth",
+                "official_identifier": "gss:S13002937",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lower Braes",
+                "official_identifier": "gss:S13002943",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upper Braes",
+                "official_identifier": "gss:S13002944",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Falkirk (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Falkirk",
         "created": "1996-04-01T00:00:00Z",

@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Binfield North & Warfield West",
+                "official_identifier": "gss:E05014755",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Binfield South & Jennett's Park",
+                "official_identifier": "gss:E05014756",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bullbrook",
+                "official_identifier": "gss:E05014757",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Crowthorne",
+                "official_identifier": "gss:E05015571",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Easthampstead & Wildridings",
+                "official_identifier": "gss:E05014759",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Hollands",
+                "official_identifier": "gss:E05014760",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hanworth",
+                "official_identifier": "gss:E05014761",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harmans Water & Crown Wood",
+                "official_identifier": "gss:E05015572",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Owlsmoor & College Town",
+                "official_identifier": "gss:E05014763",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Priestwood & Garth",
+                "official_identifier": "gss:E05014764",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sandhurst",
+                "official_identifier": "gss:E05015573",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Swinley Forest",
+                "official_identifier": "gss:E05015574",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Town Centre & The Parks",
+                "official_identifier": "gss:E05014767",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitegrove",
+                "official_identifier": "gss:E05015575",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winkfield & Warfield East",
+                "official_identifier": "gss:E05015576",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Bracknell Forest (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Bracknell Forest",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +113,11 @@
             "base_url": "http://democratic.bracknell-forest.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democratic.bracknell-forest.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democratic.bracknell-forest.gov.uk",
             "cms_type": "ModernGov"
         }

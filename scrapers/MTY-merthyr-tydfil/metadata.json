@@ -1,4 +1,76 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Bedlinog and Trelewis",
+                "official_identifier": "gss:W05001616",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cyfarthfa",
+                "official_identifier": "gss:W05001617",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dowlais and Pant",
+                "official_identifier": "gss:W05001618",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gurnos",
+                "official_identifier": "gss:W05001619",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Merthyr Vale",
+                "official_identifier": "gss:W05001620",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Park",
+                "official_identifier": "gss:W05001621",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penydarren",
+                "official_identifier": "gss:W05001622",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Plymouth",
+                "official_identifier": "gss:W05001623",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Town",
+                "official_identifier": "gss:W05001624",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Treharris",
+                "official_identifier": "gss:W05001625",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Vaynor",
+                "official_identifier": "gss:W05001626",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The County Borough of Merthyr Tydfil (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Merthyr Tydfil",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +89,11 @@
             "base_url": "http://democracy.merthyr.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.merthyr.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.merthyr.gov.uk",
             "cms_type": "ModernGov"
         }

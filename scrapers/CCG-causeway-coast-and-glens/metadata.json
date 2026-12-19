@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Ballymoney",
+                "official_identifier": "gss:N10000401",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Bann",
+                "official_identifier": "gss:N10000402",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Benbradagh",
+                "official_identifier": "gss:N10000403",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Causeway",
+                "official_identifier": "gss:N10000404",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Coleraine",
+                "official_identifier": "gss:N10000405",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Limavady",
+                "official_identifier": "gss:N10000406",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "The Glens",
+                "official_identifier": "gss:N10000407",
+                "seats_total": 5
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Causeway Coast and Glens",
         "created": "2015-04-01T00:00:00Z",

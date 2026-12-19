@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Adlington & Anderton",
+                "official_identifier": "gss:E05013064",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckshaw & Whittle",
+                "official_identifier": "gss:E05013065",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chorley East",
+                "official_identifier": "gss:E05013066",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chorley North & Astley",
+                "official_identifier": "gss:E05013069",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chorley North East",
+                "official_identifier": "gss:E05013067",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chorley North West",
+                "official_identifier": "gss:E05013068",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chorley South East & Heath Charnock",
+                "official_identifier": "gss:E05013070",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chorley South West",
+                "official_identifier": "gss:E05013071",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clayton East, Brindle & Hoghton",
+                "official_identifier": "gss:E05013072",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clayton West & Cuerden",
+                "official_identifier": "gss:E05013073",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coppull",
+                "official_identifier": "gss:E05013074",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Croston, Mawdesley & Euxton South",
+                "official_identifier": "gss:E05013075",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eccleston, Heskin & Charnock Richard",
+                "official_identifier": "gss:E05013076",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Euxton",
+                "official_identifier": "gss:E05013077",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Chorley (Electoral Changes) Order 2019",
+        "start_date": "2021-05-06"
+    },
     "everyelectiion_data": {
         "common_name": "Chorley",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://democracy.chorley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.chorley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.chorley.gov.uk",
             "cms_type": "ModernGov"
         }

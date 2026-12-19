@@ -1,4 +1,304 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05015927",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Amersham & Chesham Bois",
+                "official_identifier": "gss:E05015928",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aston Clinton & Weston Turville",
+                "official_identifier": "gss:E05015929",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylesbury East",
+                "official_identifier": "gss:E05015930",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylesbury North",
+                "official_identifier": "gss:E05015931",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylesbury North West",
+                "official_identifier": "gss:E05015932",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylesbury South East",
+                "official_identifier": "gss:E05015933",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylesbury South West",
+                "official_identifier": "gss:E05015934",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylesbury West",
+                "official_identifier": "gss:E05015935",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Beaconsfield",
+                "official_identifier": "gss:E05015936",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Berryfields, Buckingham Park & Watermead",
+                "official_identifier": "gss:E05015937",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bierton, Kingsbrook & Wing",
+                "official_identifier": "gss:E05015938",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Booker & Cressex",
+                "official_identifier": "gss:E05015939",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Buckingham",
+                "official_identifier": "gss:E05015940",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burnham",
+                "official_identifier": "gss:E05015941",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castlefield & Oakridge",
+                "official_identifier": "gss:E05015942",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chalfont St Giles & Little Chalfont",
+                "official_identifier": "gss:E05015943",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chalfont St Peter",
+                "official_identifier": "gss:E05015944",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chesham North",
+                "official_identifier": "gss:E05015945",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chesham South",
+                "official_identifier": "gss:E05015946",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chiltern Villages",
+                "official_identifier": "gss:E05015947",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Disraeli",
+                "official_identifier": "gss:E05015948",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Downley",
+                "official_identifier": "gss:E05015949",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farnhams & Stoke Poges",
+                "official_identifier": "gss:E05015950",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Flackwell Heath & The Wooburns",
+                "official_identifier": "gss:E05015951",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gerrards Cross & Denham",
+                "official_identifier": "gss:E05015952",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grendon Underwood & The Claydons",
+                "official_identifier": "gss:E05015953",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haddenham & Stone",
+                "official_identifier": "gss:E05015954",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hazlemere",
+                "official_identifier": "gss:E05015955",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Horwood",
+                "official_identifier": "gss:E05015956",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Iver",
+                "official_identifier": "gss:E05015957",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ivinghoe",
+                "official_identifier": "gss:E05015958",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Long Crendon",
+                "official_identifier": "gss:E05015959",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marlow",
+                "official_identifier": "gss:E05015960",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marsh & Micklefield",
+                "official_identifier": "gss:E05015961",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newton Longville",
+                "official_identifier": "gss:E05015962",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penn, Tylers Green & Loudwater",
+                "official_identifier": "gss:E05015963",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Princes Risborough",
+                "official_identifier": "gss:E05015964",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Quainton",
+                "official_identifier": "gss:E05015965",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ridgeway East",
+                "official_identifier": "gss:E05015966",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ridgeway West",
+                "official_identifier": "gss:E05015967",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sands",
+                "official_identifier": "gss:E05015968",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Terriers & Amersham Hill",
+                "official_identifier": "gss:E05015969",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "The Missendens",
+                "official_identifier": "gss:E05015970",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Totteridge & Bowerdean",
+                "official_identifier": "gss:E05015971",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Waddesdon",
+                "official_identifier": "gss:E05015972",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wendover, Halton & Stoke Mandeville",
+                "official_identifier": "gss:E05015973",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Wycombe & Lane End",
+                "official_identifier": "gss:E05015974",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winslow",
+                "official_identifier": "gss:E05015975",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Buckinghamshire (Electoral Changes) Order 2023",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Buckinghamshire",
         "created": "2020-04-01T00:00:00Z",
@@ -17,11 +317,11 @@
             "base_url": "https://buckinghamshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://buckinghamshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://buckinghamshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

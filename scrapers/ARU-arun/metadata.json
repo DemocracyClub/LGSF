@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aldwick East",
+                "official_identifier": "gss:E05009800",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Aldwick West",
+                "official_identifier": "gss:E05009801",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Angmering & Findon",
+                "official_identifier": "gss:E05009802",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Arundel & Walberton",
+                "official_identifier": "gss:E05009803",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barnham",
+                "official_identifier": "gss:E05009804",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beach",
+                "official_identifier": "gss:E05009805",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bersted",
+                "official_identifier": "gss:E05009806",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brookfield",
+                "official_identifier": "gss:E05009807",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Courtwick with Toddington",
+                "official_identifier": "gss:E05009808",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Preston",
+                "official_identifier": "gss:E05009809",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Felpham East",
+                "official_identifier": "gss:E05009810",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Felpham West",
+                "official_identifier": "gss:E05009811",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ferring",
+                "official_identifier": "gss:E05009812",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hotham",
+                "official_identifier": "gss:E05009813",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marine",
+                "official_identifier": "gss:E05009814",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Middleton-on-Sea",
+                "official_identifier": "gss:E05009815",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Orchard",
+                "official_identifier": "gss:E05009816",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pagham",
+                "official_identifier": "gss:E05009817",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pevensey",
+                "official_identifier": "gss:E05009818",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "River",
+                "official_identifier": "gss:E05009819",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rustington East",
+                "official_identifier": "gss:E05009820",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rustington West",
+                "official_identifier": "gss:E05009821",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yapton",
+                "official_identifier": "gss:E05009822",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Arun",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +161,11 @@
             "base_url": "http://democracy.arun.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.arun.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.arun.gov.uk",
             "cms_type": "ModernGov"
         }

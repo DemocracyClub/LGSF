@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Blaby",
+                "official_identifier": "gss:E05015260",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braunstone Millfield",
+                "official_identifier": "gss:E05015261",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braunstone Ravenhurst",
+                "official_identifier": "gss:E05015262",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cosby & South Whetstone",
+                "official_identifier": "gss:E05015263",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Countesthorpe",
+                "official_identifier": "gss:E05015264",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Enderby",
+                "official_identifier": "gss:E05015265",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fosse Highcross",
+                "official_identifier": "gss:E05015266",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fosse Normanton",
+                "official_identifier": "gss:E05015267",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fosse Stoney Cove",
+                "official_identifier": "gss:E05015268",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Glen Parva",
+                "official_identifier": "gss:E05015269",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Glenfield Ellis",
+                "official_identifier": "gss:E05015270",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Glenfield Faire",
+                "official_identifier": "gss:E05015271",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirby Muxloe",
+                "official_identifier": "gss:E05015272",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leicester Forest & Lubbesthorpe",
+                "official_identifier": "gss:E05015273",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Narborough & Littlethorpe",
+                "official_identifier": "gss:E05015274",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Whetstone",
+                "official_identifier": "gss:E05015275",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thorpe Astley & St Mary's",
+                "official_identifier": "gss:E05015276",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Blaby (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Blaby",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://democracy.blaby.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.blaby.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.blaby.gov.uk",
             "cms_type": "ModernGov"
         }

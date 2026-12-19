@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bearsden North",
+                "official_identifier": "gss:S13002902",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bearsden South",
+                "official_identifier": "gss:S13002903",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishopbriggs North and Campsie",
+                "official_identifier": "gss:S13002904",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishopbriggs South",
+                "official_identifier": "gss:S13002905",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kirkintilloch East and North and Twechar",
+                "official_identifier": "gss:S13002907",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lenzie and Kirkintilloch South",
+                "official_identifier": "gss:S13002906",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Milngavie",
+                "official_identifier": "gss:S13002901",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The East Dunbartonshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Dunbartonshire",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +65,11 @@
             "base_url": "https://eastdunbarton.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://eastdunbarton.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://eastdunbarton.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

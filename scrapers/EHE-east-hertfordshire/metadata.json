@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aston, Datchworth & Walkern",
+                "official_identifier": "gss:E05015354",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Stortford All Saints",
+                "official_identifier": "gss:E05015355",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Stortford Central",
+                "official_identifier": "gss:E05015356",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Stortford North",
+                "official_identifier": "gss:E05015357",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Stortford Parsonage",
+                "official_identifier": "gss:E05015358",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Stortford South",
+                "official_identifier": "gss:E05015359",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Stortford Thorley Manor",
+                "official_identifier": "gss:E05015360",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braughing & Standon",
+                "official_identifier": "gss:E05015361",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buntingford",
+                "official_identifier": "gss:E05015362",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Amwell & Stansteads",
+                "official_identifier": "gss:E05015363",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hertford Bengeo",
+                "official_identifier": "gss:E05015364",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hertford Castle",
+                "official_identifier": "gss:E05015365",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hertford Heath & Brickendon",
+                "official_identifier": "gss:E05015366",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hertford Kingsmead",
+                "official_identifier": "gss:E05015367",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hertford Rural",
+                "official_identifier": "gss:E05015368",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hertford Sele",
+                "official_identifier": "gss:E05015369",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hunsdon",
+                "official_identifier": "gss:E05015370",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Hadham & The Pelhams",
+                "official_identifier": "gss:E05015371",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Much Hadham",
+                "official_identifier": "gss:E05015372",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sawbridgeworth",
+                "official_identifier": "gss:E05015373",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Mundens",
+                "official_identifier": "gss:E05015374",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ware Priory",
+                "official_identifier": "gss:E05015375",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ware Rural",
+                "official_identifier": "gss:E05015376",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ware St Mary's",
+                "official_identifier": "gss:E05015377",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ware Trinity",
+                "official_identifier": "gss:E05015378",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watton-at-Stone",
+                "official_identifier": "gss:E05015379",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The East Hertfordshire (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Hertfordshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "http://democracy.eastherts.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.eastherts.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.eastherts.gov.uk",
             "cms_type": "ModernGov"
         }

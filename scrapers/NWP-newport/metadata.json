@@ -1,4 +1,137 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Allt-yr-yn",
+                "official_identifier": "gss:W05001627",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Alway",
+                "official_identifier": "gss:W05001628",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Beechwood",
+                "official_identifier": "gss:W05001629",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bettws",
+                "official_identifier": "gss:W05001630",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bishton and Langstone",
+                "official_identifier": "gss:W05001631",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caerleon",
+                "official_identifier": "gss:W05001632",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gaer",
+                "official_identifier": "gss:W05001633",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Graig",
+                "official_identifier": "gss:W05001634",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanwern",
+                "official_identifier": "gss:W05001636",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lliswerry",
+                "official_identifier": "gss:W05001635",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Malpas",
+                "official_identifier": "gss:W05001637",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pillgwenlly",
+                "official_identifier": "gss:W05001638",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ringland",
+                "official_identifier": "gss:W05001639",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rogerstone East",
+                "official_identifier": "gss:W05001640",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rogerstone North",
+                "official_identifier": "gss:W05001641",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rogerstone West",
+                "official_identifier": "gss:W05001642",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shaftesbury",
+                "official_identifier": "gss:W05001643",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Julians",
+                "official_identifier": "gss:W05001644",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stow Hill",
+                "official_identifier": "gss:W05001645",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tredegar Park and Marshfield",
+                "official_identifier": "gss:W05001646",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Victoria",
+                "official_identifier": "gss:W05001647",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The City and County Borough of Newport (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Newport",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +150,11 @@
             "base_url": "https://democracy.newport.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.newport.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.newport.gov.uk",
             "cms_type": "ModernGov"
         }

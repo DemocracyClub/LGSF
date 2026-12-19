@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "All Saints",
+                "official_identifier": "gss:E05015704",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Battledown",
+                "official_identifier": "gss:E05015705",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Benhall, the Reddings & Fiddler's Green",
+                "official_identifier": "gss:E05015706",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Charlton Kings",
+                "official_identifier": "gss:E05015707",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Charlton Park",
+                "official_identifier": "gss:E05015708",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "College",
+                "official_identifier": "gss:E05015709",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hesters Way",
+                "official_identifier": "gss:E05015710",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lansdown",
+                "official_identifier": "gss:E05015711",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leckhampton",
+                "official_identifier": "gss:E05015712",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oakley",
+                "official_identifier": "gss:E05015713",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park",
+                "official_identifier": "gss:E05015714",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pittville",
+                "official_identifier": "gss:E05015715",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Prestbury",
+                "official_identifier": "gss:E05015716",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Springbank",
+                "official_identifier": "gss:E05015717",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Mark's",
+                "official_identifier": "gss:E05015718",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Paul's",
+                "official_identifier": "gss:E05015719",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Peter's",
+                "official_identifier": "gss:E05015720",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swindon Village",
+                "official_identifier": "gss:E05015721",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Up Hatherley",
+                "official_identifier": "gss:E05015722",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warden Hill",
+                "official_identifier": "gss:E05015723",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Cheltenham (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Cheltenham",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://democracy.cheltenham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.cheltenham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.cheltenham.gov.uk",
             "cms_type": "ModernGov"
         }

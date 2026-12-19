@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbeydale",
+                "official_identifier": "gss:E05010950",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Abbeymead",
+                "official_identifier": "gss:E05010951",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barnwood",
+                "official_identifier": "gss:E05010952",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barton & Tredworth",
+                "official_identifier": "gss:E05010953",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coney Hill",
+                "official_identifier": "gss:E05010954",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elmbridge",
+                "official_identifier": "gss:E05010955",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grange",
+                "official_identifier": "gss:E05010956",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hucclecote",
+                "official_identifier": "gss:E05010957",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsholm & Wotton",
+                "official_identifier": "gss:E05010958",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsway",
+                "official_identifier": "gss:E05010959",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longlevens",
+                "official_identifier": "gss:E05010960",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Matson, Robinswood & White City",
+                "official_identifier": "gss:E05010961",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moreland",
+                "official_identifier": "gss:E05010962",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Podsmead",
+                "official_identifier": "gss:E05010963",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Quedgeley Fieldcourt",
+                "official_identifier": "gss:E05010964",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Quedgeley Severn Vale",
+                "official_identifier": "gss:E05010965",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tuffley",
+                "official_identifier": "gss:E05010966",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westgate",
+                "official_identifier": "gss:E05010967",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2016 Boundaries - ward name changed",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Gloucester",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "http://democracy.gloucester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.gloucester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.gloucester.gov.uk",
             "cms_type": "ModernGov"
         }

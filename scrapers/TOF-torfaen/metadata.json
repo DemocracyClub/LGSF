@@ -1,4 +1,119 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Abersychan",
+                "official_identifier": "gss:W05001361",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blaenavon",
+                "official_identifier": "gss:W05001362",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coed Eva",
+                "official_identifier": "gss:W05001363",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Croesyceiliog",
+                "official_identifier": "gss:W05001364",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Fairwater",
+                "official_identifier": "gss:W05001365",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Greenmeadow",
+                "official_identifier": "gss:W05001366",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfrechfa and Ponthir",
+                "official_identifier": "gss:W05001367",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llantarnam",
+                "official_identifier": "gss:W05001368",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanyrafon",
+                "official_identifier": "gss:W05001369",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "New Inn",
+                "official_identifier": "gss:W05001370",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Panteg",
+                "official_identifier": "gss:W05001371",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontnewydd",
+                "official_identifier": "gss:W05001372",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontnewynydd and Snatchwood",
+                "official_identifier": "gss:W05001373",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontypool Fawr",
+                "official_identifier": "gss:W05001374",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "St. Dials",
+                "official_identifier": "gss:W05001375",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trevethin and Penygarn",
+                "official_identifier": "gss:W05001376",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Two Locks",
+                "official_identifier": "gss:W05001377",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Upper Cwmbran",
+                "official_identifier": "gss:W05001378",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County Borough of Torfaen (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Torfaen",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +132,11 @@
             "base_url": "https://torfaen.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://torfaen.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://torfaen.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

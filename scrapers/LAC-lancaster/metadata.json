@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bare",
+                "official_identifier": "gss:E05014885",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bolton & Slyne",
+                "official_identifier": "gss:E05014886",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bowerham",
+                "official_identifier": "gss:E05014887",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bulk",
+                "official_identifier": "gss:E05014888",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carnforth & Millhead",
+                "official_identifier": "gss:E05014889",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05014890",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ellel",
+                "official_identifier": "gss:E05014891",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halton-with-Aughton & Kellet",
+                "official_identifier": "gss:E05014892",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heysham Central",
+                "official_identifier": "gss:E05014893",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heysham North",
+                "official_identifier": "gss:E05014894",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heysham South",
+                "official_identifier": "gss:E05014895",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "John O'Gaunt",
+                "official_identifier": "gss:E05014896",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lower Lune Valley",
+                "official_identifier": "gss:E05014897",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marsh",
+                "official_identifier": "gss:E05014898",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Overton",
+                "official_identifier": "gss:E05014899",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Poulton",
+                "official_identifier": "gss:E05014900",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Scale Hall",
+                "official_identifier": "gss:E05014901",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Scotforth East",
+                "official_identifier": "gss:E05014902",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Scotforth West",
+                "official_identifier": "gss:E05014903",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Silverdale",
+                "official_identifier": "gss:E05014904",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Skerton",
+                "official_identifier": "gss:E05014905",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Torrisholme",
+                "official_identifier": "gss:E05014906",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "University",
+                "official_identifier": "gss:E05014907",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upper Lune Valley",
+                "official_identifier": "gss:E05014908",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warton",
+                "official_identifier": "gss:E05014909",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West End",
+                "official_identifier": "gss:E05014910",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westgate",
+                "official_identifier": "gss:E05014911",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Lancaster (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Lancaster",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://committeeadmin.lancaster.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committeeadmin.lancaster.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committeeadmin.lancaster.gov.uk",
             "cms_type": "ModernGov"
         }

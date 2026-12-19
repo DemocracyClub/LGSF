@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Belsize",
+                "official_identifier": "gss:E05013652",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bloomsbury",
+                "official_identifier": "gss:E05013653",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Camden Square",
+                "official_identifier": "gss:E05013654",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Camden Town",
+                "official_identifier": "gss:E05013655",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fortune Green",
+                "official_identifier": "gss:E05013656",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Frognal",
+                "official_identifier": "gss:E05013657",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Gospel Oak",
+                "official_identifier": "gss:E05013658",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hampstead Town",
+                "official_identifier": "gss:E05013659",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Haverstock",
+                "official_identifier": "gss:E05013660",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Highgate",
+                "official_identifier": "gss:E05013661",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Holborn & Covent Garden",
+                "official_identifier": "gss:E05013662",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kentish Town North",
+                "official_identifier": "gss:E05013663",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kentish Town South",
+                "official_identifier": "gss:E05013664",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kilburn",
+                "official_identifier": "gss:E05013665",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "King's Cross",
+                "official_identifier": "gss:E05013666",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Primrose Hill",
+                "official_identifier": "gss:E05013667",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Regent's Park",
+                "official_identifier": "gss:E05013668",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Hampstead",
+                "official_identifier": "gss:E05013670",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Pancras & Somers Town",
+                "official_identifier": "gss:E05013669",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Hampstead",
+                "official_identifier": "gss:E05013671",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Camden (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Camden",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://democracy.camden.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.camden.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.camden.gov.uk",
             "cms_type": "ModernGov"
         }

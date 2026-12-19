@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aggborough & Spennells",
+                "official_identifier": "gss:E05010502",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Areley Kings & Riverside",
+                "official_identifier": "gss:E05010503",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bewdley & Rock",
+                "official_identifier": "gss:E05010504",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blakebrook & Habberley South",
+                "official_identifier": "gss:E05010505",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadwaters",
+                "official_identifier": "gss:E05010506",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Foley Park & Hoobrook",
+                "official_identifier": "gss:E05010507",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Franche & Habberley North",
+                "official_identifier": "gss:E05010508",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lickhill",
+                "official_identifier": "gss:E05010509",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mitton",
+                "official_identifier": "gss:E05010510",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Offmore & Comberton",
+                "official_identifier": "gss:E05010511",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wribbenhall & Arley",
+                "official_identifier": "gss:E05010512",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wyre Forest Rural",
+                "official_identifier": "gss:E05010513",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Wyre Forest",
         "created": "1974-04-01T00:00:00Z",

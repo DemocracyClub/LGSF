@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Allington & Strete",
+                "official_identifier": "gss:E05010128",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bickleigh & Cornwood",
+                "official_identifier": "gss:E05010129",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blackawton & Stoke Fleming",
+                "official_identifier": "gss:E05010130",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Charterlands",
+                "official_identifier": "gss:E05010131",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dartington & Staverton",
+                "official_identifier": "gss:E05010132",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dartmouth & East Dart",
+                "official_identifier": "gss:E05010133",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ermington & Ugborough",
+                "official_identifier": "gss:E05010134",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ivybridge East",
+                "official_identifier": "gss:E05010135",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ivybridge West",
+                "official_identifier": "gss:E05010136",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsbridge",
+                "official_identifier": "gss:E05010137",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loddiswell & Aveton Gifford",
+                "official_identifier": "gss:E05010138",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marldon & Littlehempston",
+                "official_identifier": "gss:E05010139",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newton & Yealmpton",
+                "official_identifier": "gss:E05010140",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Salcombe & Thurlestone",
+                "official_identifier": "gss:E05010141",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Brent",
+                "official_identifier": "gss:E05010142",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stokenham",
+                "official_identifier": "gss:E05010143",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Totnes",
+                "official_identifier": "gss:E05010144",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wembury & Brixton",
+                "official_identifier": "gss:E05010145",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Dart",
+                "official_identifier": "gss:E05010146",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woolwell",
+                "official_identifier": "gss:E05010147",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "South Hams",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://democracy.swdevon.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.swdevon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.swdevon.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,341 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Bishop's Hull and Taunton West",
+                "official_identifier": "gss:E05014339",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blackdown and Neroche",
+                "official_identifier": "gss:E05014340",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blackmoor Vale",
+                "official_identifier": "gss:E05014341",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brent",
+                "official_identifier": "gss:E05014342",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgwater East and Bawdrip",
+                "official_identifier": "gss:E05014343",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgwater North and Central",
+                "official_identifier": "gss:E05014344",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgwater South",
+                "official_identifier": "gss:E05014345",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgwater West",
+                "official_identifier": "gss:E05014346",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brympton",
+                "official_identifier": "gss:E05014347",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Burnham North",
+                "official_identifier": "gss:E05014348",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cannington",
+                "official_identifier": "gss:E05014349",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Castle Cary",
+                "official_identifier": "gss:E05014350",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chard North",
+                "official_identifier": "gss:E05014351",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chard South",
+                "official_identifier": "gss:E05014352",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cheddar",
+                "official_identifier": "gss:E05014353",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coker",
+                "official_identifier": "gss:E05014354",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Comeytrowe and Trull",
+                "official_identifier": "gss:E05014355",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Crewkerne",
+                "official_identifier": "gss:E05014356",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Curry Rivel and Langport",
+                "official_identifier": "gss:E05014357",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dulverton and Exmoor",
+                "official_identifier": "gss:E05014358",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dunster",
+                "official_identifier": "gss:E05014359",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Frome East",
+                "official_identifier": "gss:E05014360",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Frome North",
+                "official_identifier": "gss:E05014361",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Frome West",
+                "official_identifier": "gss:E05014362",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glastonbury",
+                "official_identifier": "gss:E05014363",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Highbridge and Burnham South",
+                "official_identifier": "gss:E05014364",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Huntspill",
+                "official_identifier": "gss:E05014365",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ilminster",
+                "official_identifier": "gss:E05014366",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "King Alfred",
+                "official_identifier": "gss:E05014367",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lydeard",
+                "official_identifier": "gss:E05014368",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Martock",
+                "official_identifier": "gss:E05014369",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mendip Central and East",
+                "official_identifier": "gss:E05014370",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mendip Hills",
+                "official_identifier": "gss:E05014371",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mendip South",
+                "official_identifier": "gss:E05014372",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mendip West",
+                "official_identifier": "gss:E05014373",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Minehead",
+                "official_identifier": "gss:E05014374",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Monkton and North Curry",
+                "official_identifier": "gss:E05014375",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "North Petherton",
+                "official_identifier": "gss:E05014376",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rowbarton and Staplegrove",
+                "official_identifier": "gss:E05014377",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shepton Mallet",
+                "official_identifier": "gss:E05014378",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Somerton",
+                "official_identifier": "gss:E05014379",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "South Petherton and Islemoor",
+                "official_identifier": "gss:E05014380",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Street",
+                "official_identifier": "gss:E05014381",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Taunton East",
+                "official_identifier": "gss:E05014382",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Taunton North",
+                "official_identifier": "gss:E05014383",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Taunton South",
+                "official_identifier": "gss:E05014384",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Upper Tone",
+                "official_identifier": "gss:E05014385",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Watchet and Stogursey",
+                "official_identifier": "gss:E05014386",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wellington",
+                "official_identifier": "gss:E05014387",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wells",
+                "official_identifier": "gss:E05014388",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Wincanton and Bruton",
+                "official_identifier": "gss:E05014389",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Yeovil Central",
+                "official_identifier": "gss:E05014390",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Yeovil East",
+                "official_identifier": "gss:E05014391",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Yeovil South",
+                "official_identifier": "gss:E05014392",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Yeovil West",
+                "official_identifier": "gss:E05014393",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The Somerset (Structural Changes) Order 2022",
+        "start_date": "2023-04-01"
+    },
     "everyelectiion_data": {
         "common_name": "Somerset",
         "created": "2023-07-12T11:46:25.976464Z",
@@ -17,11 +354,11 @@
             "base_url": "https://democracy.somerset.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.somerset.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.somerset.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Balham",
+                "official_identifier": "gss:E05014009",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Battersea Park",
+                "official_identifier": "gss:E05014010",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "East Putney",
+                "official_identifier": "gss:E05014011",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Falconbrook",
+                "official_identifier": "gss:E05014012",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Furzedown",
+                "official_identifier": "gss:E05014013",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lavender",
+                "official_identifier": "gss:E05014014",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Nine Elms",
+                "official_identifier": "gss:E05014015",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Northcote",
+                "official_identifier": "gss:E05014016",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Roehampton",
+                "official_identifier": "gss:E05014017",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Shaftesbury & Queenstown",
+                "official_identifier": "gss:E05014019",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Balham",
+                "official_identifier": "gss:E05014020",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Southfields",
+                "official_identifier": "gss:E05014021",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05014018",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Thamesfield",
+                "official_identifier": "gss:E05014022",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tooting Bec",
+                "official_identifier": "gss:E05014023",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tooting Broadway",
+                "official_identifier": "gss:E05014024",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Trinity",
+                "official_identifier": "gss:E05014025",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wandle",
+                "official_identifier": "gss:E05014026",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wandsworth Common",
+                "official_identifier": "gss:E05014027",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wandsworth Town",
+                "official_identifier": "gss:E05014028",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Hill",
+                "official_identifier": "gss:E05014029",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Putney",
+                "official_identifier": "gss:E05014030",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Wandsworth (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Wandsworth",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://democracy.wandsworth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.wandsworth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.wandsworth.gov.uk",
             "cms_type": "ModernGov"
         }

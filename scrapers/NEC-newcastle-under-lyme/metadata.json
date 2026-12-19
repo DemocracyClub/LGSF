@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Audley",
+                "official_identifier": "gss:E05011415",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bradwell",
+                "official_identifier": "gss:E05011416",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clayton",
+                "official_identifier": "gss:E05011417",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crackley & Red Street",
+                "official_identifier": "gss:E05011418",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cross Heath",
+                "official_identifier": "gss:E05011419",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holditch & Chesterton",
+                "official_identifier": "gss:E05011420",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Keele",
+                "official_identifier": "gss:E05011421",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kidsgrove & Ravenscliffe",
+                "official_identifier": "gss:E05011422",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Knutton",
+                "official_identifier": "gss:E05011423",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loggerheads",
+                "official_identifier": "gss:E05011424",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Madeley & Betley",
+                "official_identifier": "gss:E05011425",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maer & Whitmore",
+                "official_identifier": "gss:E05011426",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "May Bank",
+                "official_identifier": "gss:E05011427",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newchapel & Mow Cop",
+                "official_identifier": "gss:E05011428",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Silverdale",
+                "official_identifier": "gss:E05011429",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Talke & Butt Lane",
+                "official_identifier": "gss:E05011430",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thistleberry",
+                "official_identifier": "gss:E05011431",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town",
+                "official_identifier": "gss:E05011432",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westbury Park & Northwood",
+                "official_identifier": "gss:E05011433",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westlands",
+                "official_identifier": "gss:E05011434",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wolstanton",
+                "official_identifier": "gss:E05011435",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "Newcastle-under-Lyme (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Newcastle-under-Lyme",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://moderngov.newcastle-staffs.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.newcastle-staffs.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.newcastle-staffs.gov.uk",
             "cms_type": "ModernGov"
         }

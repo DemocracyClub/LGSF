@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ash South",
+                "official_identifier": "gss:E05014944",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ash Vale",
+                "official_identifier": "gss:E05014945",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ash Wharf",
+                "official_identifier": "gss:E05014946",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bellfields & Slyfield",
+                "official_identifier": "gss:E05014947",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burpham",
+                "official_identifier": "gss:E05014948",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05014949",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clandon & Horsley",
+                "official_identifier": "gss:E05014950",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Effingham",
+                "official_identifier": "gss:E05014951",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Merrow",
+                "official_identifier": "gss:E05014952",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Normandy & Pirbright",
+                "official_identifier": "gss:E05014953",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Onslow",
+                "official_identifier": "gss:E05014954",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pilgrims",
+                "official_identifier": "gss:E05014955",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Send & Lovelace",
+                "official_identifier": "gss:E05014956",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shalford",
+                "official_identifier": "gss:E05014957",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Nicolas",
+                "official_identifier": "gss:E05014958",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stoke",
+                "official_identifier": "gss:E05014959",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stoughton North",
+                "official_identifier": "gss:E05014960",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stoughton South",
+                "official_identifier": "gss:E05014961",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tillingbourne",
+                "official_identifier": "gss:E05014962",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westborough",
+                "official_identifier": "gss:E05014963",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worplesdon",
+                "official_identifier": "gss:E05014964",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Guildford (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Guildford",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +151,11 @@
             "base_url": "https://democracy.guildford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.guildford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.guildford.gov.uk",
             "cms_type": "ModernGov"
         }

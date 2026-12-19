@@ -1,4 +1,328 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Alvechurch",
+                "official_identifier": "gss:E58001922",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Beacon",
+                "official_identifier": "gss:E58001923",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bedwardine",
+                "official_identifier": "gss:E58001924",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bewdley",
+                "official_identifier": "gss:E58001925",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bowbrook",
+                "official_identifier": "gss:E58001926",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bredon",
+                "official_identifier": "gss:E58001927",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broadway",
+                "official_identifier": "gss:E58001928",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bromsgrove Central",
+                "official_identifier": "gss:E58001929",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bromsgrove East",
+                "official_identifier": "gss:E58001930",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bromsgrove South",
+                "official_identifier": "gss:E58001931",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bromsgrove West",
+                "official_identifier": "gss:E58001932",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chaddesley",
+                "official_identifier": "gss:E58001933",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Claines",
+                "official_identifier": "gss:E58001934",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clent Hills",
+                "official_identifier": "gss:E58001935",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cookley, Wolverley & Wribbenhall",
+                "official_identifier": "gss:E58001936",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Croome",
+                "official_identifier": "gss:E58001937",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Droitwich East",
+                "official_identifier": "gss:E58001938",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Droitwich West",
+                "official_identifier": "gss:E58001939",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Evesham North West",
+                "official_identifier": "gss:E58001940",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Evesham South",
+                "official_identifier": "gss:E58001941",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hallow",
+                "official_identifier": "gss:E58001942",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Harvington",
+                "official_identifier": "gss:E58001943",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Littletons",
+                "official_identifier": "gss:E58001944",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malvern Chase",
+                "official_identifier": "gss:E58001945",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malvern Langland",
+                "official_identifier": "gss:E58001946",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malvern Link",
+                "official_identifier": "gss:E58001947",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malvern Trinity",
+                "official_identifier": "gss:E58001948",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nunnery",
+                "official_identifier": "gss:E58001949",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ombersley",
+                "official_identifier": "gss:E58001950",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pershore",
+                "official_identifier": "gss:E58001951",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Powick & Longdon",
+                "official_identifier": "gss:E58001952",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rainbow Hill & Fort Royal",
+                "official_identifier": "gss:E58001953",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Redditch Central",
+                "official_identifier": "gss:E58001954",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Redditch East",
+                "official_identifier": "gss:E58001955",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Redditch South",
+                "official_identifier": "gss:E58001956",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Redditch West",
+                "official_identifier": "gss:E58001957",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Riverside",
+                "official_identifier": "gss:E58001958",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Barnabas",
+                "official_identifier": "gss:E58001959",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Chads",
+                "official_identifier": "gss:E58001960",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Georges",
+                "official_identifier": "gss:E58001961",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St John",
+                "official_identifier": "gss:E58001962",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Johns",
+                "official_identifier": "gss:E58001963",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Peter",
+                "official_identifier": "gss:E58001964",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Peters",
+                "official_identifier": "gss:E58001965",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Stephen",
+                "official_identifier": "gss:E58001966",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stourport Areley Kings & Riverside",
+                "official_identifier": "gss:E58001967",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stourport Mitton",
+                "official_identifier": "gss:E58001968",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tenbury",
+                "official_identifier": "gss:E58001969",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Upton Snodsbury",
+                "official_identifier": "gss:E58001970",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warndon & Elbury Park",
+                "official_identifier": "gss:E58001971",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warndon Villages",
+                "official_identifier": "gss:E58001972",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woodvale",
+                "official_identifier": "gss:E58001973",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wythall",
+                "official_identifier": "gss:E58001974",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Worcestershire (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Worcestershire",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +341,11 @@
             "base_url": "http://worcestershire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://worcestershire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://worcestershire.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

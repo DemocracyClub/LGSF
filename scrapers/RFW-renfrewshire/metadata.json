@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bishopton, Bridge of Weir and Langbank",
+                "official_identifier": "gss:S13003085",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Erskine and Inchinnan",
+                "official_identifier": "gss:S13003086",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Houston, Crosslee and Linwood",
+                "official_identifier": "gss:S13003084",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Johnstone North, Kilbarchan, Howwood and Lochwinnoch",
+                "official_identifier": "gss:S13003083",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Johnstone South and Elderslie",
+                "official_identifier": "gss:S13003082",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paisley East and Central",
+                "official_identifier": "gss:S13003079",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paisley Northeast and Ralston",
+                "official_identifier": "gss:S13003077",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paisley Northwest",
+                "official_identifier": "gss:S13003078",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paisley Southeast",
+                "official_identifier": "gss:S13003080",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paisley Southwest",
+                "official_identifier": "gss:S13003081",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Renfrew North and Braehead",
+                "official_identifier": "gss:S13003075",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Renfrew South and Gallowhill",
+                "official_identifier": "gss:S13003076",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Renfrewshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Renfrewshire",
         "created": "1996-04-01T00:00:00Z",

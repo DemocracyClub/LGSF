@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Aveley",
+                "official_identifier": "gss:E05016305",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Belhus",
+                "official_identifier": "gss:E05016306",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chadwell St Mary",
+                "official_identifier": "gss:E05016307",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chafford Hundred East",
+                "official_identifier": "gss:E05016308",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chafford Hundred West",
+                "official_identifier": "gss:E05016309",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Corringham & Fobbing",
+                "official_identifier": "gss:E05016310",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Tilbury, Linford & West Tilbury",
+                "official_identifier": "gss:E05016311",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grays Riverside",
+                "official_identifier": "gss:E05016312",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Grays Town",
+                "official_identifier": "gss:E05016313",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Little Thurrock Blackshots",
+                "official_identifier": "gss:E05016314",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Little Thurrock Rectory",
+                "official_identifier": "gss:E05016315",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ockendon",
+                "official_identifier": "gss:E05016316",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Orsett, Horndon & Bulphan",
+                "official_identifier": "gss:E05016317",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Purfleet-on-Thames",
+                "official_identifier": "gss:E05016318",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stanford-le-Hope South",
+                "official_identifier": "gss:E05016319",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stifford",
+                "official_identifier": "gss:E05016320",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "The Homesteads & Stanford-le-Hope North",
+                "official_identifier": "gss:E05016321",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tilbury Riverside",
+                "official_identifier": "gss:E05016322",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tilbury St Chads",
+                "official_identifier": "gss:E05016323",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Thurrock & South Stifford",
+                "official_identifier": "gss:E05016324",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Thurrock (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Thurrock",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://democracy.thurrock.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.thurrock.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.thurrock.gov.uk",
             "cms_type": "ModernGov"
         }

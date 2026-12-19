@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Abingdon",
+                "official_identifier": "gss:E05009388",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Brompton & Hans Town",
+                "official_identifier": "gss:E05009389",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Campden",
+                "official_identifier": "gss:E05009390",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Chelsea Riverside",
+                "official_identifier": "gss:E05009391",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Colville",
+                "official_identifier": "gss:E05009392",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Courtfield",
+                "official_identifier": "gss:E05009393",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Dalgarno",
+                "official_identifier": "gss:E05009394",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Earl's Court",
+                "official_identifier": "gss:E05009395",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Golborne",
+                "official_identifier": "gss:E05009396",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Holland",
+                "official_identifier": "gss:E05009397",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Norland",
+                "official_identifier": "gss:E05009398",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Notting Dale",
+                "official_identifier": "gss:E05009399",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Pembridge",
+                "official_identifier": "gss:E05009400",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Queen's Gate",
+                "official_identifier": "gss:E05009401",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Redcliffe",
+                "official_identifier": "gss:E05009402",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Royal Hospital",
+                "official_identifier": "gss:E05009403",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Helen's",
+                "official_identifier": "gss:E05009404",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stanley",
+                "official_identifier": "gss:E05009405",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2014 Boundaries",
+        "start_date": "2014-05-30"
+    },
     "everyelectiion_data": {
         "common_name": "Kensington and Chelsea",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://www.rbkc.gov.uk/Committees",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://www.rbkc.gov.uk/Committees",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://www.rbkc.gov.uk/Committees",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,358 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Alphington & Cowick",
+                "official_identifier": "gss:E58000254",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashburton & Buckfastleigh",
+                "official_identifier": "gss:E58001983",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Axminster",
+                "official_identifier": "gss:E58000256",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Barnstaple North",
+                "official_identifier": "gss:E58000257",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Barnstaple South",
+                "official_identifier": "gss:E58000258",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bickleigh & Wembury",
+                "official_identifier": "gss:E58000259",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bideford East",
+                "official_identifier": "gss:E58000260",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bideford West & Hartland",
+                "official_identifier": "gss:E58000261",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bovey Rural",
+                "official_identifier": "gss:E58000262",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Braunton Rural",
+                "official_identifier": "gss:E58000263",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Broadclyst",
+                "official_identifier": "gss:E58000264",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Chudleigh & Teign Valley",
+                "official_identifier": "gss:E58000265",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chulmleigh & Landkey",
+                "official_identifier": "gss:E58000266",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Combe Martin Rural",
+                "official_identifier": "gss:E58000267",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Crediton",
+                "official_identifier": "gss:E58000268",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Creedy, Taw & Mid Exe",
+                "official_identifier": "gss:E58000269",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cullompton & Bradninch",
+                "official_identifier": "gss:E58000270",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dartmouth & Marldon",
+                "official_identifier": "gss:E58000271",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dawlish",
+                "official_identifier": "gss:E58000272",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Duryard & Pennsylvania",
+                "official_identifier": "gss:E58000273",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Exminster & Haldon",
+                "official_identifier": "gss:E58000274",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Exmouth",
+                "official_identifier": "gss:E58000276",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Exmouth & Budleigh Salterton Coastal",
+                "official_identifier": "gss:E58000275",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Exwick & St Thomas",
+                "official_identifier": "gss:E58000277",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Feniton & Honiton",
+                "official_identifier": "gss:E58000278",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fremington Rural",
+                "official_identifier": "gss:E58000279",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hatherleigh & Chagford",
+                "official_identifier": "gss:E58000280",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Heavitree & Whipton Barton",
+                "official_identifier": "gss:E58000281",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Holsworthy Rural",
+                "official_identifier": "gss:E58000282",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ilfracombe",
+                "official_identifier": "gss:E58000283",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ipplepen & The Kerswells",
+                "official_identifier": "gss:E58000284",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ivybridge",
+                "official_identifier": "gss:E58000285",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kingsbridge",
+                "official_identifier": "gss:E58000286",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kingsteignton & Teign Estuary",
+                "official_identifier": "gss:E58000287",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newton Abbot North",
+                "official_identifier": "gss:E58000288",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newton Abbot South",
+                "official_identifier": "gss:E58001984",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Northam",
+                "official_identifier": "gss:E58000290",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Okehampton Rural",
+                "official_identifier": "gss:E58000291",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Otter Valley",
+                "official_identifier": "gss:E58000292",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pinhoe & Mincinglake",
+                "official_identifier": "gss:E58000293",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Salcombe",
+                "official_identifier": "gss:E58000294",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Seaton & Colyton",
+                "official_identifier": "gss:E58000295",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sidmouth",
+                "official_identifier": "gss:E58000296",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Brent & Yealmpton",
+                "official_identifier": "gss:E58000297",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Molton",
+                "official_identifier": "gss:E58000298",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St David's & Haven Banks",
+                "official_identifier": "gss:E58000299",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Sidwells & St James",
+                "official_identifier": "gss:E58000300",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tavistock",
+                "official_identifier": "gss:E58000301",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Teignmouth",
+                "official_identifier": "gss:E58000302",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tiverton East",
+                "official_identifier": "gss:E58002116",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tiverton West",
+                "official_identifier": "gss:E58000304",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Torrington Rural",
+                "official_identifier": "gss:E58000305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Totnes & Dartington",
+                "official_identifier": "gss:E58000306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wearside & Topsham",
+                "official_identifier": "gss:E58000307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whimple & Blackdown",
+                "official_identifier": "gss:E58000308",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Willand & Uffculme",
+                "official_identifier": "gss:E58002117",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wonford & St Loyes",
+                "official_identifier": "gss:E58000310",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Yelverton Rural",
+                "official_identifier": "gss:E58000311",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Mid Devon (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Devon",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +371,11 @@
             "base_url": "https://democracy.devon.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.devon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.devon.gov.uk",
             "cms_type": "ModernGov"
         }

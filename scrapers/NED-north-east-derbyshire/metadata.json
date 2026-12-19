@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashover",
+                "official_identifier": "gss:E05012040",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barlow & Holmesfield",
+                "official_identifier": "gss:E05012041",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brampton & Walton",
+                "official_identifier": "gss:E05012042",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clay Cross North",
+                "official_identifier": "gss:E05012043",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clay Cross South",
+                "official_identifier": "gss:E05012044",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coal Aston",
+                "official_identifier": "gss:E05012045",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dronfield North",
+                "official_identifier": "gss:E05012046",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dronfield South",
+                "official_identifier": "gss:E05012047",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dronfield Woodhouse",
+                "official_identifier": "gss:E05012048",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eckington North",
+                "official_identifier": "gss:E05012049",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eckington South & Renishaw",
+                "official_identifier": "gss:E05012050",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gosforth Valley",
+                "official_identifier": "gss:E05012051",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grassmoor",
+                "official_identifier": "gss:E05012052",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holmewood & Heath",
+                "official_identifier": "gss:E05012053",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Killamarsh East",
+                "official_identifier": "gss:E05012054",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Killamarsh West",
+                "official_identifier": "gss:E05012055",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Wingfield Central",
+                "official_identifier": "gss:E05012056",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pilsley & Morton",
+                "official_identifier": "gss:E05012057",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ridgeway & Marsh Lane",
+                "official_identifier": "gss:E05012058",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shirland",
+                "official_identifier": "gss:E05012059",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton",
+                "official_identifier": "gss:E05012060",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tupton",
+                "official_identifier": "gss:E05012061",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Unstone",
+                "official_identifier": "gss:E05012062",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wingerworth",
+                "official_identifier": "gss:E05012063",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The North East Derbyshire (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "North East Derbyshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://ne-derbyshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://ne-derbyshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://ne-derbyshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

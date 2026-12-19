@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Appleton",
+                "official_identifier": "gss:E05015691",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Canvey Island Central",
+                "official_identifier": "gss:E05015692",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Canvey Island East",
+                "official_identifier": "gss:E05015693",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Canvey Island North",
+                "official_identifier": "gss:E05015694",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Canvey Island South",
+                "official_identifier": "gss:E05015695",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Canvey Island Winter Gardens",
+                "official_identifier": "gss:E05015696",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hadleigh St James",
+                "official_identifier": "gss:E05015697",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St George's",
+                "official_identifier": "gss:E05015698",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05015699",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Michael's",
+                "official_identifier": "gss:E05015700",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tarpots",
+                "official_identifier": "gss:E05015701",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thundersley North",
+                "official_identifier": "gss:E05015702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thundersley South",
+                "official_identifier": "gss:E05015703",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Castle Point (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Castle Point",
         "created": "1974-04-01T00:00:00Z",

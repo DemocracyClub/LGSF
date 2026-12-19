@@ -1,4 +1,316 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Annfield Plain & Tanfield",
+                "official_identifier": "gss:E05016152",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aycliffe North & Middridge",
+                "official_identifier": "gss:E05016153",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aycliffe South",
+                "official_identifier": "gss:E05016154",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Barnard Castle",
+                "official_identifier": "gss:E05016155",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Belmont",
+                "official_identifier": "gss:E05016156",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Benfieldside",
+                "official_identifier": "gss:E05016157",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bishop Auckland",
+                "official_identifier": "gss:E05016158",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blackhalls & Hesledens",
+                "official_identifier": "gss:E05016159",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bowburn & Coxhoe",
+                "official_identifier": "gss:E05016160",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brandon",
+                "official_identifier": "gss:E05016161",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Castle Eden & Passfield",
+                "official_identifier": "gss:E05016162",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chester-le-Street North",
+                "official_identifier": "gss:E05016163",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chester-le-Street South",
+                "official_identifier": "gss:E05016164",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Chilton",
+                "official_identifier": "gss:E05016165",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Consett North",
+                "official_identifier": "gss:E05016166",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Consett South",
+                "official_identifier": "gss:E05016167",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Craghead & South Moor",
+                "official_identifier": "gss:E05016168",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Crook",
+                "official_identifier": "gss:E05016169",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dalton & Dawdon",
+                "official_identifier": "gss:E05016170",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Deerness",
+                "official_identifier": "gss:E05016171",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Delves Lane",
+                "official_identifier": "gss:E05016172",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Derwent & Pont Valley",
+                "official_identifier": "gss:E05016173",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Easington & Shotton",
+                "official_identifier": "gss:E05016174",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Elvet, Gilesgate & Shincliffe",
+                "official_identifier": "gss:E05016175",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Evenwood",
+                "official_identifier": "gss:E05016176",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ferryhill",
+                "official_identifier": "gss:E05016177",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Framwellgate & Newton Hall",
+                "official_identifier": "gss:E05016178",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Horden & Dene House",
+                "official_identifier": "gss:E05016179",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lanchester & Burnhope",
+                "official_identifier": "gss:E05016180",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Langley & Esh",
+                "official_identifier": "gss:E05016181",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lower Teesdale",
+                "official_identifier": "gss:E05016182",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lumley & West Rainton",
+                "official_identifier": "gss:E05016183",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Murton",
+                "official_identifier": "gss:E05016184",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Neville's Cross",
+                "official_identifier": "gss:E05016185",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "North Lodge",
+                "official_identifier": "gss:E05016186",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pelton",
+                "official_identifier": "gss:E05016187",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Peterlee",
+                "official_identifier": "gss:E05016188",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pittington & Sherburn",
+                "official_identifier": "gss:E05016189",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sacriston & Witton Gilbert",
+                "official_identifier": "gss:E05016190",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Seaham",
+                "official_identifier": "gss:E05016191",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sedgefield",
+                "official_identifier": "gss:E05016192",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Shildon & Dene Valley",
+                "official_identifier": "gss:E05016193",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Spennymoor",
+                "official_identifier": "gss:E05016194",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Stanley",
+                "official_identifier": "gss:E05016195",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Thornley & Wheatley Hill",
+                "official_identifier": "gss:E05016196",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trimdon & Wingate",
+                "official_identifier": "gss:E05016197",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tudhoe",
+                "official_identifier": "gss:E05016198",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Upper Teesdale",
+                "official_identifier": "gss:E05016199",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Weardale",
+                "official_identifier": "gss:E05016200",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "West Auckland",
+                "official_identifier": "gss:E05016201",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Willington & Hunwick",
+                "official_identifier": "gss:E05016202",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The County Durham (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "County Durham",
         "created": "2009-04-01T00:00:00Z",
@@ -17,11 +329,11 @@
             "base_url": "https://democracy.durham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.durham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.durham.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Balsham",
+                "official_identifier": "gss:E05011282",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bar Hill",
+                "official_identifier": "gss:E05011283",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barrington",
+                "official_identifier": "gss:E05011284",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bassingbourn",
+                "official_identifier": "gss:E05011285",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Caldecote",
+                "official_identifier": "gss:E05011286",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cambourne",
+                "official_identifier": "gss:E05014031",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Caxton & Papworth",
+                "official_identifier": "gss:E05014032",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cottenham",
+                "official_identifier": "gss:E05011289",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Duxford",
+                "official_identifier": "gss:E05014169",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fen Ditton & Fulbourn",
+                "official_identifier": "gss:E05011291",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Foxton",
+                "official_identifier": "gss:E05011292",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gamlingay",
+                "official_identifier": "gss:E05011293",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Girton",
+                "official_identifier": "gss:E05011294",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hardwick",
+                "official_identifier": "gss:E05011295",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harston & Comberton",
+                "official_identifier": "gss:E05011296",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Histon & Impington",
+                "official_identifier": "gss:E05011297",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Linton",
+                "official_identifier": "gss:E05011298",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longstanton",
+                "official_identifier": "gss:E05013880",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melbourn",
+                "official_identifier": "gss:E05011300",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milton & Waterbeach",
+                "official_identifier": "gss:E05011301",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Over & Willingham",
+                "official_identifier": "gss:E05013881",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sawston",
+                "official_identifier": "gss:E05014170",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shelford",
+                "official_identifier": "gss:E05011304",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swavesey",
+                "official_identifier": "gss:E05011305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Mordens",
+                "official_identifier": "gss:E05011306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whittlesford",
+                "official_identifier": "gss:E05011307",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The South Cambridgeshire (Electoral Changes) Order 2022",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "South Cambridgeshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "http://scambs.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://scambs.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://scambs.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,280 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Addlestone",
+                "official_identifier": "WSY:addlestone",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ash",
+                "official_identifier": "WSY:ash",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ashford",
+                "official_identifier": "WSY:ashford",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bagshot, Windlesham & Chobham",
+                "official_identifier": "WSY:bagshot-windlesham-chobham",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Camberley East",
+                "official_identifier": "WSY:camberley-east",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Camberley West & Frimley",
+                "official_identifier": "WSY:camberley-west-frimley",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chertsey",
+                "official_identifier": "WSY:chertsey",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cranleigh & Ewhurst",
+                "official_identifier": "WSY:cranleigh-ewhurst",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Egham",
+                "official_identifier": "WSY:egham",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Englefield Green & Virginia Water",
+                "official_identifier": "WSY:englefield-green-virginia-water",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farnham Central",
+                "official_identifier": "WSY:farnham-central",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farnham North",
+                "official_identifier": "WSY:farnham-north",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farnham South",
+                "official_identifier": "WSY:farnham-south",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Frimley Green & Mytchett",
+                "official_identifier": "WSY:frimley-green-mytchett",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Godalming North",
+                "official_identifier": "WSY:godalming-north",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Godalming South, Milford & Witley",
+                "official_identifier": "WSY:godalming-south-milford-witley",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goldsworth East & Horsell Village",
+                "official_identifier": "WSY:goldsworth-east-horsell-village",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guildford East",
+                "official_identifier": "WSY:guildford-east",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guildford North",
+                "official_identifier": "WSY:guildford-north",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guildford South East",
+                "official_identifier": "WSY:guildford-south-east",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guildford South West",
+                "official_identifier": "WSY:guildford-south-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Guildford West",
+                "official_identifier": "WSY:guildford-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haslemere",
+                "official_identifier": "WSY:haslemere",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Heatherside & Parkside",
+                "official_identifier": "WSY:heatherside-parkside",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Horsleys",
+                "official_identifier": "WSY:horsleys",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Knaphill & Goldsworth West",
+                "official_identifier": "WSY:knaphill-goldsworth-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Laleham & Shepperton",
+                "official_identifier": "WSY:laleham-shepperton",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lightwater, West End & Bisley",
+                "official_identifier": "WSY:lightwater-west-end-bisley",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lower Sunbury & Halliford",
+                "official_identifier": "WSY:lower-sunbury-halliford",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shalford",
+                "official_identifier": "WSY:shalford",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shere",
+                "official_identifier": "WSY:shere",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Staines",
+                "official_identifier": "WSY:staines",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Staines South & Ashford West",
+                "official_identifier": "WSY:staines-south-ashford-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stanwell, Stanwell Moor & Ashford North",
+                "official_identifier": "WSY:stanwell-stanwell-moor-ashford-north",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sunbury Common & Ashford Common",
+                "official_identifier": "WSY:sunbury-common-ashford-common",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "The Byfleets",
+                "official_identifier": "WSY:the-byfleets",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thorpe, Longcross & Ottershaw",
+                "official_identifier": "WSY:thorpe-longcross-ottershaw",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Waverley Eastern Villages",
+                "official_identifier": "WSY:waverley-eastern-villages",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Waverley Western Villages",
+                "official_identifier": "WSY:waverley-western-villages",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woking North",
+                "official_identifier": "WSY:woking-north",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woking South",
+                "official_identifier": "WSY:woking-south",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woking South East",
+                "official_identifier": "WSY:woking-south-east",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woking South West",
+                "official_identifier": "WSY:woking-south-west",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woodham & New Haw",
+                "official_identifier": "WSY:woodham-new-haw",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Worplesdon",
+                "official_identifier": "WSY:worplesdon",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Surrey (Structural Changes) Order 2026",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "West Surrey",
         "created": "2026-01-28T13:24:24.717741Z",

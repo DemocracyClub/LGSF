@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Brighouse",
+                "official_identifier": "gss:E05016483",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Elland",
+                "official_identifier": "gss:E05016484",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Greetland",
+                "official_identifier": "gss:E05016485",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Halifax Town",
+                "official_identifier": "gss:E05016486",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hebden Bridge & Todmorden East",
+                "official_identifier": "gss:E05016487",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hipperholme & Lightcliffe",
+                "official_identifier": "gss:E05016488",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Illingworth & Mixenden",
+                "official_identifier": "gss:E05016489",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Luddendenfoot",
+                "official_identifier": "gss:E05016490",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Northowram & Shelf",
+                "official_identifier": "gss:E05016491",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ovenden",
+                "official_identifier": "gss:E05016492",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Park",
+                "official_identifier": "gss:E05016493",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rastrick",
+                "official_identifier": "gss:E05016494",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ryburn",
+                "official_identifier": "gss:E05016495",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Salterhebble, Southowram & Skircoat Green",
+                "official_identifier": "gss:E05016496",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sowerby Bridge",
+                "official_identifier": "gss:E05016497",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Todmorden West",
+                "official_identifier": "gss:E05016498",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wainhouse",
+                "official_identifier": "gss:E05016499",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Warley",
+                "official_identifier": "gss:E05016500",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Calderdale (Electoral Changes) Order 2024",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Calderdale",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "https://calderdale.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://calderdale.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://calderdale.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

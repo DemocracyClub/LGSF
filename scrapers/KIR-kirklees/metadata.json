@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Almondbury",
+                "official_identifier": "gss:E05016501",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ashbrow",
+                "official_identifier": "gss:E05016502",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Batley East",
+                "official_identifier": "gss:E05016503",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Batley West",
+                "official_identifier": "gss:E05016504",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Birstall & Birkenshaw",
+                "official_identifier": "gss:E05016505",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cleckheaton",
+                "official_identifier": "gss:E05016506",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Colne Valley East",
+                "official_identifier": "gss:E05016507",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Colne Valley West",
+                "official_identifier": "gss:E05016508",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Crosland Moor",
+                "official_identifier": "gss:E05016509",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dalton",
+                "official_identifier": "gss:E05016510",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Denby Dale",
+                "official_identifier": "gss:E05016511",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dewsbury East",
+                "official_identifier": "gss:E05016512",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dewsbury South",
+                "official_identifier": "gss:E05016513",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dewsbury West",
+                "official_identifier": "gss:E05016514",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Greenhead",
+                "official_identifier": "gss:E05016515",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heckmondwike",
+                "official_identifier": "gss:E05016516",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Holme Valley North",
+                "official_identifier": "gss:E05016517",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Holme Valley South",
+                "official_identifier": "gss:E05016518",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kirkburton",
+                "official_identifier": "gss:E05016519",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lindley",
+                "official_identifier": "gss:E05016520",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Liversedge & Gomersal",
+                "official_identifier": "gss:E05016521",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Mirfield",
+                "official_identifier": "gss:E05016522",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Netherton & Newsome",
+                "official_identifier": "gss:E05016523",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Kirklees (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Kirklees",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +161,11 @@
             "base_url": "https://democracy.kirklees.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.kirklees.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.kirklees.gov.uk",
             "cms_type": "ModernGov"
         }

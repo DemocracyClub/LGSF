@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Airport",
+                "official_identifier": "gss:N10000101",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Antrim",
+                "official_identifier": "gss:N10000102",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Ballyclare",
+                "official_identifier": "gss:N10000103",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Dunsilly",
+                "official_identifier": "gss:N10000104",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Glengormley Urban",
+                "official_identifier": "gss:N10000105",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Macedon",
+                "official_identifier": "gss:N10000106",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Three Mile Water",
+                "official_identifier": "gss:N10000107",
+                "seats_total": 6
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Antrim and Newtownabbey",
         "created": "2015-04-01T00:00:00Z",

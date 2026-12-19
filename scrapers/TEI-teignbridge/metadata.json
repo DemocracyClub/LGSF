@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ambrook",
+                "official_identifier": "gss:E05011892",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashburton & Buckfastleigh",
+                "official_identifier": "gss:E05011893",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishopsteignton",
+                "official_identifier": "gss:E05011894",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bovey",
+                "official_identifier": "gss:E05011895",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bradley",
+                "official_identifier": "gss:E05011896",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckland & Milber",
+                "official_identifier": "gss:E05011897",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bushell",
+                "official_identifier": "gss:E05011898",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chudleigh",
+                "official_identifier": "gss:E05011899",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "College",
+                "official_identifier": "gss:E05011900",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dawlish North East",
+                "official_identifier": "gss:E05011901",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dawlish South West",
+                "official_identifier": "gss:E05011902",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haytor",
+                "official_identifier": "gss:E05011903",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ipplepen",
+                "official_identifier": "gss:E05011904",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kenn Valley",
+                "official_identifier": "gss:E05011905",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kenton & Starcross",
+                "official_identifier": "gss:E05011906",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kerswell-with-Combe",
+                "official_identifier": "gss:E05011907",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsteignton East",
+                "official_identifier": "gss:E05011908",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsteignton West",
+                "official_identifier": "gss:E05011909",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moretonhampstead",
+                "official_identifier": "gss:E05011910",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shaldon & Stokeinteignhead",
+                "official_identifier": "gss:E05011911",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Teign Valley",
+                "official_identifier": "gss:E05011912",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Teignmouth Central",
+                "official_identifier": "gss:E05011913",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Teignmouth East",
+                "official_identifier": "gss:E05011914",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Teignmouth West",
+                "official_identifier": "gss:E05011915",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Teignbridge (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Teignbridge",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://democracy.teignbridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.teignbridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.teignbridge.gov.uk",
             "cms_type": "ModernGov"
         }

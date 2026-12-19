@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashdown",
+                "official_identifier": "gss:E05011201",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Baird",
+                "official_identifier": "gss:E05011202",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braybrooke",
+                "official_identifier": "gss:E05011203",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle",
+                "official_identifier": "gss:E05011204",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Central St Leonards",
+                "official_identifier": "gss:E05011205",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Conquest",
+                "official_identifier": "gss:E05011206",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gensing",
+                "official_identifier": "gss:E05011207",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hollington",
+                "official_identifier": "gss:E05011208",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Maze Hill",
+                "official_identifier": "gss:E05011209",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Old Hastings",
+                "official_identifier": "gss:E05011210",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ore",
+                "official_identifier": "gss:E05011211",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Silverhill",
+                "official_identifier": "gss:E05011213",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Helens",
+                "official_identifier": "gss:E05011212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tressell",
+                "official_identifier": "gss:E05011214",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West St Leonards",
+                "official_identifier": "gss:E05011215",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wishing Tree",
+                "official_identifier": "gss:E05011216",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Hastings (Electoral Changes) Order 2016",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Hastings",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "http://hastings.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://hastings.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://hastings.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,196 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Ampthill",
+                "official_identifier": "gss:E05014394",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Arlesey & Fairfield",
+                "official_identifier": "gss:E05014395",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aspley & Woburn",
+                "official_identifier": "gss:E05014396",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Barton-le-Clay & Silsoe",
+                "official_identifier": "gss:E05014397",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Biggleswade East",
+                "official_identifier": "gss:E05014398",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Biggleswade West",
+                "official_identifier": "gss:E05014399",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Caddington",
+                "official_identifier": "gss:E05014400",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton, Henlow & Langford",
+                "official_identifier": "gss:E05014401",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cranfield & Marston Moretaine",
+                "official_identifier": "gss:E05014402",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunstable Central",
+                "official_identifier": "gss:E05014403",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunstable East",
+                "official_identifier": "gss:E05014404",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunstable North",
+                "official_identifier": "gss:E05014405",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunstable South",
+                "official_identifier": "gss:E05014406",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dunstable West",
+                "official_identifier": "gss:E05014407",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eaton Bray",
+                "official_identifier": "gss:E05014408",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Flitwick",
+                "official_identifier": "gss:E05014409",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Heath & Reach",
+                "official_identifier": "gss:E05014410",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Houghton Conquest & Haynes",
+                "official_identifier": "gss:E05014411",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Houghton Regis East",
+                "official_identifier": "gss:E05014412",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Houghton Regis West",
+                "official_identifier": "gss:E05014413",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leighton-Linslade North",
+                "official_identifier": "gss:E05014414",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leighton-Linslade South",
+                "official_identifier": "gss:E05014415",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leighton-Linslade West",
+                "official_identifier": "gss:E05014416",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Meppershall & Shillington",
+                "official_identifier": "gss:E05014417",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northill",
+                "official_identifier": "gss:E05014418",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Potton",
+                "official_identifier": "gss:E05014419",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sandy",
+                "official_identifier": "gss:E05014420",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shefford",
+                "official_identifier": "gss:E05014421",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stotfold",
+                "official_identifier": "gss:E05014422",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Toddington",
+                "official_identifier": "gss:E05014423",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westoning, Flitton & Greenfield",
+                "official_identifier": "gss:E05014424",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Central Bedfordshire (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Central Bedfordshire",
         "created": "2009-04-01T00:00:00Z",
@@ -17,11 +209,11 @@
             "base_url": "https://centralbeds.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://centralbeds.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://centralbeds.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

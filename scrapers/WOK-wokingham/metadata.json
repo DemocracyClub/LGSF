@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Barkham & Arborfield",
+                "official_identifier": "gss:E05015783",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bulmershe & Coronation",
+                "official_identifier": "gss:E05015784",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Emmbrook",
+                "official_identifier": "gss:E05015785",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Evendons",
+                "official_identifier": "gss:E05015786",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Finchampstead",
+                "official_identifier": "gss:E05015787",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hawkedon",
+                "official_identifier": "gss:E05015788",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hillside",
+                "official_identifier": "gss:E05015789",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Loddon",
+                "official_identifier": "gss:E05015790",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Maiden Erlegh & Whitegates",
+                "official_identifier": "gss:E05015791",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Norreys",
+                "official_identifier": "gss:E05015792",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shinfield",
+                "official_identifier": "gss:E05015793",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "South Lake",
+                "official_identifier": "gss:E05015794",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Spencers Wood & Swallowfield",
+                "official_identifier": "gss:E05015795",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thames",
+                "official_identifier": "gss:E05015796",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Twyford, Ruscombe & Hurst",
+                "official_identifier": "gss:E05015797",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wescott",
+                "official_identifier": "gss:E05015798",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winnersh",
+                "official_identifier": "gss:E05015799",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wokingham Without",
+                "official_identifier": "gss:E05015800",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Wokingham (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Wokingham",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "http://wokingham.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://wokingham.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://wokingham.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

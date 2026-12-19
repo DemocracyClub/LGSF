@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashton",
+                "official_identifier": "gss:E05012193",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brookfield",
+                "official_identifier": "gss:E05012194",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cadley",
+                "official_identifier": "gss:E05012195",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "City Centre",
+                "official_identifier": "gss:E05012196",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Deepdale",
+                "official_identifier": "gss:E05012197",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fishwick & Frenchwood",
+                "official_identifier": "gss:E05012198",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Garrison",
+                "official_identifier": "gss:E05012199",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greyfriars",
+                "official_identifier": "gss:E05012200",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ingol & Cottam",
+                "official_identifier": "gss:E05012201",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lea & Larches",
+                "official_identifier": "gss:E05012202",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Plungington",
+                "official_identifier": "gss:E05012203",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Preston Rural East",
+                "official_identifier": "gss:E05012204",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Preston Rural North",
+                "official_identifier": "gss:E05012205",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ribbleton",
+                "official_identifier": "gss:E05012206",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sharoe Green",
+                "official_identifier": "gss:E05012208",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Matthew's",
+                "official_identifier": "gss:E05012207",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Preston (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Preston",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "http://preston.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://preston.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://preston.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

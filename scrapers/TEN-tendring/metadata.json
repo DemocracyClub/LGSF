@@ -1,4 +1,202 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alresford & Elmstead",
+                "official_identifier": "gss:E05011932",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ardleigh & Little Bromley",
+                "official_identifier": "gss:E05011933",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bluehouse",
+                "official_identifier": "gss:E05011934",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brightlingsea",
+                "official_identifier": "gss:E05011935",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Burrsville",
+                "official_identifier": "gss:E05011936",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cann Hall",
+                "official_identifier": "gss:E05011937",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coppins",
+                "official_identifier": "gss:E05011938",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dovercourt All Saints",
+                "official_identifier": "gss:E05011939",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dovercourt Bay",
+                "official_identifier": "gss:E05011940",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dovercourt Tollgate",
+                "official_identifier": "gss:E05011941",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dovercourt Vines & Parkeston",
+                "official_identifier": "gss:E05011942",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastcliff",
+                "official_identifier": "gss:E05011943",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Frinton",
+                "official_identifier": "gss:E05011944",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harwich & Kingsway",
+                "official_identifier": "gss:E05011945",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Homelands",
+                "official_identifier": "gss:E05011946",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirby Cross",
+                "official_identifier": "gss:E05011947",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirby-le-Soken & Hamford",
+                "official_identifier": "gss:E05011948",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lawford, Manningtree & Mistley",
+                "official_identifier": "gss:E05011949",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Little Clacton",
+                "official_identifier": "gss:E05011950",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pier",
+                "official_identifier": "gss:E05011951",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Bartholomew's",
+                "official_identifier": "gss:E05011952",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St James",
+                "official_identifier": "gss:E05011953",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St John's",
+                "official_identifier": "gss:E05011954",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Osyth",
+                "official_identifier": "gss:E05011955",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Paul's",
+                "official_identifier": "gss:E05011956",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stour Valley",
+                "official_identifier": "gss:E05011957",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Bentleys & Frating",
+                "official_identifier": "gss:E05011958",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Oakleys & Wix",
+                "official_identifier": "gss:E05011959",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thorpe, Beaumont & Great Holland",
+                "official_identifier": "gss:E05011960",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walton",
+                "official_identifier": "gss:E05011961",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Weeley & Tendring",
+                "official_identifier": "gss:E05011962",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Clacton & Jaywick Sands",
+                "official_identifier": "gss:E05011963",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Tendring (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Tendring",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +215,11 @@
             "base_url": "https://tdcdemocracy.tendringdc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://tdcdemocracy.tendringdc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://tdcdemocracy.tendringdc.gov.uk",
             "cms_type": "ModernGov"
         }

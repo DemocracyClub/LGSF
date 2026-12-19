@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Arthur's Hill",
+                "official_identifier": "gss:E05016347",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Benwell, Scotswood & Denton Burn",
+                "official_identifier": "gss:E05016348",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Blakelaw & Cowgate",
+                "official_identifier": "gss:E05016349",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Byker",
+                "official_identifier": "gss:E05016350",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Castle",
+                "official_identifier": "gss:E05016351",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chapel",
+                "official_identifier": "gss:E05016352",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dene & South Gosforth",
+                "official_identifier": "gss:E05016353",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Denton & Westerhope",
+                "official_identifier": "gss:E05016354",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Elswick",
+                "official_identifier": "gss:E05016355",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fawdon & West Gosforth",
+                "official_identifier": "gss:E05016356",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Gosforth",
+                "official_identifier": "gss:E05016357",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Heaton",
+                "official_identifier": "gss:E05016358",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Jesmond",
+                "official_identifier": "gss:E05016359",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kenton",
+                "official_identifier": "gss:E05016360",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingston Park & Dinnington",
+                "official_identifier": "gss:E05016361",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lemington",
+                "official_identifier": "gss:E05016362",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Manor Park",
+                "official_identifier": "gss:E05016363",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Monument",
+                "official_identifier": "gss:E05016364",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Newbiggin Hall & Callerton",
+                "official_identifier": "gss:E05016365",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ouseburn",
+                "official_identifier": "gss:E05016366",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Parklands & North Gosforth",
+                "official_identifier": "gss:E05016367",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Throckley, Walbottle & Newburn",
+                "official_identifier": "gss:E05016368",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Walker",
+                "official_identifier": "gss:E05016369",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Walkergate",
+                "official_identifier": "gss:E05016370",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "West Fenham",
+                "official_identifier": "gss:E05016371",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wingrove",
+                "official_identifier": "gss:E05016372",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Newcastle upon Tyne (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Newcastle upon Tyne",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "https://democracy.newcastle.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.newcastle.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.newcastle.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Adderbury, Bloxham & Bodicote",
+                "official_identifier": "gss:E05011348",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Banbury Calthorpe & Easington",
+                "official_identifier": "gss:E05011349",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Banbury Cross & Neithrop",
+                "official_identifier": "gss:E05010921",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Banbury Grimsbury & Hightown",
+                "official_identifier": "gss:E05010922",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Banbury Hardwick",
+                "official_identifier": "gss:E05010923",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Banbury Ruscote",
+                "official_identifier": "gss:E05010924",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bicester East",
+                "official_identifier": "gss:E05010925",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bicester North & Caversfield",
+                "official_identifier": "gss:E05010926",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bicester South & Ambrosden",
+                "official_identifier": "gss:E05012968",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bicester West",
+                "official_identifier": "gss:E05010928",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cropredy, Sibfords & Wroxton",
+                "official_identifier": "gss:E05010929",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Deddington",
+                "official_identifier": "gss:E05010930",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fringford & Heyfords",
+                "official_identifier": "gss:E05012969",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kidlington East",
+                "official_identifier": "gss:E05010932",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kidlington West",
+                "official_identifier": "gss:E05010933",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Launton & Otmoor",
+                "official_identifier": "gss:E05010934",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Cherwell (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Cherwell",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://modgov.cherwell.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://modgov.cherwell.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://modgov.cherwell.gov.uk",
             "cms_type": "ModernGov"
         }

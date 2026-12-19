@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Aldermaston",
+                "official_identifier": "gss:E05012132",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Basildon",
+                "official_identifier": "gss:E05012133",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bradfield",
+                "official_identifier": "gss:E05012134",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bucklebury",
+                "official_identifier": "gss:E05012135",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burghfield & Mortimer",
+                "official_identifier": "gss:E05012136",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chieveley & Cold Ash",
+                "official_identifier": "gss:E05012137",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Downlands",
+                "official_identifier": "gss:E05012138",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hungerford & Kintbury",
+                "official_identifier": "gss:E05012139",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lambourn",
+                "official_identifier": "gss:E05012140",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newbury Central",
+                "official_identifier": "gss:E05012141",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newbury Clay Hill",
+                "official_identifier": "gss:E05012142",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newbury Greenham",
+                "official_identifier": "gss:E05012143",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newbury Speen",
+                "official_identifier": "gss:E05012144",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newbury Wash Common",
+                "official_identifier": "gss:E05012145",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pangbourne",
+                "official_identifier": "gss:E05012146",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ridgeway",
+                "official_identifier": "gss:E05012147",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thatcham Central",
+                "official_identifier": "gss:E05012148",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thatcham Colthrop & Crookham",
+                "official_identifier": "gss:E05012149",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thatcham North East",
+                "official_identifier": "gss:E05012150",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thatcham West",
+                "official_identifier": "gss:E05012151",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Theale",
+                "official_identifier": "gss:E05012152",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tilehurst & Purley",
+                "official_identifier": "gss:E05012153",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tilehurst Birch Copse",
+                "official_identifier": "gss:E05012154",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tilehurst South & Holybrook",
+                "official_identifier": "gss:E05012155",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The West Berkshire (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "West Berkshire",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://decisionmaking.westberks.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://decisionmaking.westberks.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://decisionmaking.westberks.gov.uk",
             "cms_type": "ModernGov"
         }

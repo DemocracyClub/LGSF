@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alston & Hothersall",
+                "official_identifier": "gss:E05012000",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Billington & Langho",
+                "official_identifier": "gss:E05012001",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bowland",
+                "official_identifier": "gss:E05012002",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockhall & Dinckley",
+                "official_identifier": "gss:E05012003",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chatburn",
+                "official_identifier": "gss:E05012004",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chipping",
+                "official_identifier": "gss:E05012005",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clayton-le-Dale & Salesbury",
+                "official_identifier": "gss:E05012006",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Derby & Thornley",
+                "official_identifier": "gss:E05012007",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dilworth",
+                "official_identifier": "gss:E05012008",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Whalley, Read & Simonstone",
+                "official_identifier": "gss:E05012009",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Edisford & Low Moor",
+                "official_identifier": "gss:E05012010",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gisburn & Rimington",
+                "official_identifier": "gss:E05012011",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hurst Green & Whitewell",
+                "official_identifier": "gss:E05012012",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Littlemoor",
+                "official_identifier": "gss:E05012013",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mellor",
+                "official_identifier": "gss:E05012014",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Primrose",
+                "official_identifier": "gss:E05012015",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ribchester",
+                "official_identifier": "gss:E05012016",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sabden",
+                "official_identifier": "gss:E05012017",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Salthill",
+                "official_identifier": "gss:E05012019",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05012018",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waddington, Bashall Eaves & Mitton",
+                "official_identifier": "gss:E05012020",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "West Bradford & Grindleton",
+                "official_identifier": "gss:E05012021",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whalley & Painter Wood",
+                "official_identifier": "gss:E05012022",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whalley Nethertown",
+                "official_identifier": "gss:E05012023",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wilpshire & Ramsgreave",
+                "official_identifier": "gss:E05012024",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wiswell & Barrow",
+                "official_identifier": "gss:E05012025",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Ribble Valley (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Ribble Valley",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "http://democracy.ribblevalley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.ribblevalley.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.ribblevalley.gov.uk",
             "cms_type": "ModernGov"
         }

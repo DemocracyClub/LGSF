@@ -1,4 +1,40 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Barrhead, Liboside and Uplawmoor",
+                "official_identifier": "gss:S13002914",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clarkston, Netherlee and Williamwood",
+                "official_identifier": "gss:S13002917",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Giffnock and Thornliebank",
+                "official_identifier": "gss:S13002916",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newton Mearns North and Neilston",
+                "official_identifier": "gss:S13002915",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newton Mearns South and Eaglesham",
+                "official_identifier": "gss:S13002918",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The East Renfrewshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Renfrewshire",
         "created": "1996-04-01T00:00:00Z",

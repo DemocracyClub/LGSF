@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Balsall & Berkswell",
+                "official_identifier": "gss:E05016416",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Blythe",
+                "official_identifier": "gss:E05016417",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Castle Bromwich",
+                "official_identifier": "gss:E05016418",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chelmsley Wood",
+                "official_identifier": "gss:E05016419",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dorridge & Hockley Heath",
+                "official_identifier": "gss:E05016420",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Elmdon",
+                "official_identifier": "gss:E05016421",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fordbridge",
+                "official_identifier": "gss:E05016422",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Kingshurst & Smith's Wood",
+                "official_identifier": "gss:E05016423",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Knowle",
+                "official_identifier": "gss:E05016424",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lyndon",
+                "official_identifier": "gss:E05016425",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Meriden & Arden",
+                "official_identifier": "gss:E05016426",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Olton",
+                "official_identifier": "gss:E05016427",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shirley East & Sharmans Cross",
+                "official_identifier": "gss:E05016428",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shirley South",
+                "official_identifier": "gss:E05016429",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shirley West",
+                "official_identifier": "gss:E05016430",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Silhill",
+                "official_identifier": "gss:E05016431",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Alphege with Monkspath & Hillfield",
+                "official_identifier": "gss:E05016432",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Solihull (Electoral Changes) Order 2025",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Solihull",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://democracy.solihull.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.solihull.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.solihull.gov.uk",
             "cms_type": "ModernGov"
         }

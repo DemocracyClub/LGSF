@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alconbury",
+                "official_identifier": "gss:E05011256",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brampton",
+                "official_identifier": "gss:E05011257",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckden",
+                "official_identifier": "gss:E05011258",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fenstanton",
+                "official_identifier": "gss:E05011259",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godmanchester & Hemingford Abbots",
+                "official_identifier": "gss:E05011260",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Paxton",
+                "official_identifier": "gss:E05011261",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Staughton",
+                "official_identifier": "gss:E05011262",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hemingford Grey & Houghton",
+                "official_identifier": "gss:E05011263",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holywell-cum-Needingworth",
+                "official_identifier": "gss:E05011264",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Huntingdon East",
+                "official_identifier": "gss:E05011265",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Huntingdon North",
+                "official_identifier": "gss:E05011266",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kimbolton",
+                "official_identifier": "gss:E05011267",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ramsey",
+                "official_identifier": "gss:E05011268",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sawtry",
+                "official_identifier": "gss:E05011276",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Somersham",
+                "official_identifier": "gss:E05011277",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Ives East",
+                "official_identifier": "gss:E05011269",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Ives South",
+                "official_identifier": "gss:E05011270",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Ives West",
+                "official_identifier": "gss:E05011271",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Neots East",
+                "official_identifier": "gss:E05011272",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Neots Eatons",
+                "official_identifier": "gss:E05011273",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Neots Eynesbury",
+                "official_identifier": "gss:E05011274",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Neots Priory Park & Little Paxton",
+                "official_identifier": "gss:E05011275",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stilton, Folksworth & Washingley",
+                "official_identifier": "gss:E05011278",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Stukeleys",
+                "official_identifier": "gss:E05011279",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warboys",
+                "official_identifier": "gss:E05011280",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yaxley",
+                "official_identifier": "gss:E05011281",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Huntingdonshire (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Huntingdonshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "https://democracy.huntingdonshire.gov.uk/moderngov/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.huntingdonshire.gov.uk/moderngov",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.huntingdonshire.gov.uk/moderngov",
             "cms_type": "ModernGov"
         }

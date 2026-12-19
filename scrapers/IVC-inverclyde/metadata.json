@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde Central",
+                "official_identifier": "gss:S13003013",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde East",
+                "official_identifier": "gss:S13003011",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde East Central",
+                "official_identifier": "gss:S13003012",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde North",
+                "official_identifier": "gss:S13003014",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde South",
+                "official_identifier": "gss:S13003017",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde South West",
+                "official_identifier": "gss:S13003016",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverclyde West",
+                "official_identifier": "gss:S13003015",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Inverclyde (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Inverclyde",
         "created": "1996-04-01T00:00:00Z",

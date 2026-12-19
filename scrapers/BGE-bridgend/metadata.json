@@ -1,4 +1,178 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aberkenfig",
+                "official_identifier": "gss:W05001228",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blackmill",
+                "official_identifier": "gss:W05001229",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brackla East Central",
+                "official_identifier": "gss:W05001231",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brackla East and Coychurch Lower",
+                "official_identifier": "gss:W05001230",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brackla West",
+                "official_identifier": "gss:W05001232",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Brackla West Central",
+                "official_identifier": "gss:W05001233",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bridgend Central",
+                "official_identifier": "gss:W05001234",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bryntirion, Laleston and Merthyr Mawr",
+                "official_identifier": "gss:W05001235",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caerau",
+                "official_identifier": "gss:W05001236",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cefn-glas",
+                "official_identifier": "gss:W05001237",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coity Higher",
+                "official_identifier": "gss:W05001238",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cornelly",
+                "official_identifier": "gss:W05001239",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Garw Valley",
+                "official_identifier": "gss:W05001240",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangynwyd",
+                "official_identifier": "gss:W05001241",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Maesteg East",
+                "official_identifier": "gss:W05001242",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Maesteg West",
+                "official_identifier": "gss:W05001243",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Nant-y-moel",
+                "official_identifier": "gss:W05001244",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Newton",
+                "official_identifier": "gss:W05001245",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Nottage",
+                "official_identifier": "gss:W05001246",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ogmore Vale",
+                "official_identifier": "gss:W05001247",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Oldcastle",
+                "official_identifier": "gss:W05001248",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pen-y-fai",
+                "official_identifier": "gss:W05001250",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pencoed and Penprysg",
+                "official_identifier": "gss:W05001249",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Porthcawl East Central",
+                "official_identifier": "gss:W05001251",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Porthcawl West Central",
+                "official_identifier": "gss:W05001252",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pyle, Kenfig Hill and Cefn Cribwr",
+                "official_identifier": "gss:W05001253",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rest Bay",
+                "official_identifier": "gss:W05001254",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "St Bride's Minor and Ynysawdre",
+                "official_identifier": "gss:W05001255",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The County Borough of Bridgend (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Bridgend",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +191,11 @@
             "base_url": "https://moderngov.bridgend.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.bridgend.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.bridgend.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Addlestone North",
+                "official_identifier": "gss:E05012887",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Addlestone South",
+                "official_identifier": "gss:E05012888",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chertsey Riverside",
+                "official_identifier": "gss:E05012889",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chertsey St Ann's",
+                "official_identifier": "gss:E05012890",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Egham Hythe",
+                "official_identifier": "gss:E05012891",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Egham Town",
+                "official_identifier": "gss:E05012892",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Englefield Green East",
+                "official_identifier": "gss:E05012893",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Englefield Green West",
+                "official_identifier": "gss:E05012894",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longcross, Lyne & Chertsey South",
+                "official_identifier": "gss:E05012895",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Haw",
+                "official_identifier": "gss:E05012896",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ottershaw",
+                "official_identifier": "gss:E05012897",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thorpe",
+                "official_identifier": "gss:E05012898",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Virginia Water",
+                "official_identifier": "gss:E05012899",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodham & Rowtown",
+                "official_identifier": "gss:E05012900",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Runnymede (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Runnymede",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +109,11 @@
             "base_url": "https://democracy.runnymede.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.runnymede.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.runnymede.gov.uk",
             "cms_type": "ModernGov"
         }

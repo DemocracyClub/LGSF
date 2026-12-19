@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ashtead Lanes & Common",
+                "official_identifier": "gss:E05015341",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ashtead Park",
+                "official_identifier": "gss:E05015342",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bookham East & Eastwick Park",
+                "official_identifier": "gss:E05015343",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bookham West",
+                "official_identifier": "gss:E05015344",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockham, Betchworth, Buckland, Box Hill & Headley",
+                "official_identifier": "gss:E05015345",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Capel, Leigh, Newdigate & Charlwood",
+                "official_identifier": "gss:E05015346",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dorking North",
+                "official_identifier": "gss:E05015347",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dorking South",
+                "official_identifier": "gss:E05015348",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fetcham",
+                "official_identifier": "gss:E05015349",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holmwoods & Beare Green",
+                "official_identifier": "gss:E05015350",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leatherhead North",
+                "official_identifier": "gss:E05015351",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leatherhead South",
+                "official_identifier": "gss:E05015352",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mickleham, Westcott & Okewood",
+                "official_identifier": "gss:E05015353",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Mole Valley (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Mole Valley",
         "created": "1974-04-01T00:00:00Z",

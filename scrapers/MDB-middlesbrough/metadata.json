@@ -1,4 +1,131 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Acklam",
+                "official_identifier": "gss:E05009853",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ayresome",
+                "official_identifier": "gss:E05009854",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Berwick Hills & Pallister",
+                "official_identifier": "gss:E05009855",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brambles & Thorntree",
+                "official_identifier": "gss:E05009856",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central",
+                "official_identifier": "gss:E05009857",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coulby Newham",
+                "official_identifier": "gss:E05009858",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hemlington",
+                "official_identifier": "gss:E05009859",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kader",
+                "official_identifier": "gss:E05009860",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ladgate",
+                "official_identifier": "gss:E05009861",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Linthorpe",
+                "official_identifier": "gss:E05009862",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Longlands & Beechwood",
+                "official_identifier": "gss:E05009863",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marton East",
+                "official_identifier": "gss:E05015468",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marton West",
+                "official_identifier": "gss:E05009865",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newport",
+                "official_identifier": "gss:E05009866",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Ormesby",
+                "official_identifier": "gss:E05009867",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nunthorpe",
+                "official_identifier": "gss:E05015469",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Park",
+                "official_identifier": "gss:E05009869",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Park End & Beckfield",
+                "official_identifier": "gss:E05009870",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stainton & Thornton",
+                "official_identifier": "gss:E05009871",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Trimdon",
+                "official_identifier": "gss:E05009872",
+                "seats_total": 2
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The Middlesbrough (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Middlesbrough Borough Council",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +144,11 @@
             "base_url": "https://moderngov.middlesbrough.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.middlesbrough.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.middlesbrough.gov.uk",
             "cms_type": "ModernGov"
         }

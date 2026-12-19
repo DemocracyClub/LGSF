@@ -1,4 +1,88 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Airyhall/Broomhill/Garthdee",
+                "official_identifier": "gss:S13002845",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bridge of Don",
+                "official_identifier": "gss:S13002836",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dyce/Bucksburn/Danestone",
+                "official_identifier": "gss:S13002835",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "George St/Harbour",
+                "official_identifier": "gss:S13002842",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hazlehead/Queens Cross/Countesswells",
+                "official_identifier": "gss:S13002844",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hilton/Woodside/Stockethill",
+                "official_identifier": "gss:S13002839",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kincorth/Nigg/Cove",
+                "official_identifier": "gss:S13002847",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingswells/Sheddocksley/Summerhill",
+                "official_identifier": "gss:S13002837",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lower Deeside",
+                "official_identifier": "gss:S13002843",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Midstocket/Rosemount",
+                "official_identifier": "gss:S13002841",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northfield/Mastrick North",
+                "official_identifier": "gss:S13002838",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tillydrone/Seaton/Old Aberdeen",
+                "official_identifier": "gss:S13002840",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Torry/Ferryhill",
+                "official_identifier": "gss:S13002846",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Aberdeen City (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Aberdeen City",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +101,11 @@
             "base_url": "https://aberdeen.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://aberdeen.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://aberdeen.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

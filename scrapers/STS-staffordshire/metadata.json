@@ -1,4 +1,382 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Audley & Chesterton",
+                "official_identifier": "gss:E58001796",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Biddulph North",
+                "official_identifier": "gss:E58001797",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Biddulph South & Endon",
+                "official_identifier": "gss:E58001798",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bradwell & Porthill",
+                "official_identifier": "gss:E58001799",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brereton & Ravenhill",
+                "official_identifier": "gss:E58001800",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brewood",
+                "official_identifier": "gss:E58001801",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burntwood North",
+                "official_identifier": "gss:E58001802",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burntwood South",
+                "official_identifier": "gss:E58001803",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burton South",
+                "official_identifier": "gss:E58001804",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burton Tower",
+                "official_identifier": "gss:E58001805",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burton Town",
+                "official_identifier": "gss:E58001806",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Burton Trent",
+                "official_identifier": "gss:E58001807",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cannock Town",
+                "official_identifier": "gss:E58001808",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Caverswall",
+                "official_identifier": "gss:E58001809",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chadsmoor",
+                "official_identifier": "gss:E58001810",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cheadle & Checkley",
+                "official_identifier": "gss:E58001811",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cheslyn Hay Village, Featherstone & Shareshill",
+                "official_identifier": "gss:E58001812",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Churnet Valley",
+                "official_identifier": "gss:E58001813",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Codsall",
+                "official_identifier": "gss:E58001814",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dove",
+                "official_identifier": "gss:E58001815",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Eccleshall & Gnosall",
+                "official_identifier": "gss:E58001816",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Etching Hill & The Heath",
+                "official_identifier": "gss:E58001817",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Great Wyrley & Essington",
+                "official_identifier": "gss:E58001818",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hawks Green, Rawnsley & Cannock Wood",
+                "official_identifier": "gss:E58001819",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hednesford North",
+                "official_identifier": "gss:E58001820",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kidsgrove",
+                "official_identifier": "gss:E58001821",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kinver",
+                "official_identifier": "gss:E58001822",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leek Rural",
+                "official_identifier": "gss:E58001823",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leek South",
+                "official_identifier": "gss:E58001824",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lichfield City North",
+                "official_identifier": "gss:E58001825",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lichfield City South",
+                "official_identifier": "gss:E58001826",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lichfield Rural East",
+                "official_identifier": "gss:E58001827",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lichfield Rural North",
+                "official_identifier": "gss:E58001828",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lichfield Rural South",
+                "official_identifier": "gss:E58001829",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lichfield Rural West",
+                "official_identifier": "gss:E58001830",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "May Bank & Wolstanton",
+                "official_identifier": "gss:E58001831",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Needwood Forest",
+                "official_identifier": "gss:E58001832",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newcastle Rural",
+                "official_identifier": "gss:E58001833",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newcastle South",
+                "official_identifier": "gss:E58001834",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Norton Canes, Heath Hayes & Wimblebury",
+                "official_identifier": "gss:E58001835",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Penkridge",
+                "official_identifier": "gss:E58001836",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Perrycrofts",
+                "official_identifier": "gss:E58001837",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Perton",
+                "official_identifier": "gss:E58001838",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Silverdale & Knutton",
+                "official_identifier": "gss:E58001839",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stafford Central",
+                "official_identifier": "gss:E58001840",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stafford North",
+                "official_identifier": "gss:E58001841",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stafford South East",
+                "official_identifier": "gss:E58001842",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stafford South West",
+                "official_identifier": "gss:E58001843",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stafford Trent Valley",
+                "official_identifier": "gss:E58001844",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stafford West & Rural",
+                "official_identifier": "gss:E58001845",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stone Rural North",
+                "official_identifier": "gss:E58001846",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stone Urban",
+                "official_identifier": "gss:E58001847",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stretton",
+                "official_identifier": "gss:E58001848",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Talke & Red Street",
+                "official_identifier": "gss:E58001849",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Cotes/Two Rivers",
+                "official_identifier": "gss:E58001850",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Heaths",
+                "official_identifier": "gss:E58001851",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Uttoxeter Rural",
+                "official_identifier": "gss:E58001852",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Uttoxeter Town",
+                "official_identifier": "gss:E58001853",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Watling",
+                "official_identifier": "gss:E58001854",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Westlands, Thistleberry & Keele",
+                "official_identifier": "gss:E58001855",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wilnecote",
+                "official_identifier": "gss:E58001856",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wombourne",
+                "official_identifier": "gss:E58001857",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Staffordshire (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Staffordshire",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +395,11 @@
             "base_url": "https://moderngov.staffordshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.staffordshire.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.staffordshire.gov.uk",
             "cms_type": "ModernGov"
         }

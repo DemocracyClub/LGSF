@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Attenborough & Chilwell East",
+                "official_identifier": "gss:E05010514",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Awsworth, Cossall & Trowell",
+                "official_identifier": "gss:E05015564",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beeston Central",
+                "official_identifier": "gss:E05010516",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beeston North",
+                "official_identifier": "gss:E05010517",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beeston Rylands",
+                "official_identifier": "gss:E05010518",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beeston West",
+                "official_identifier": "gss:E05010519",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bramcote",
+                "official_identifier": "gss:E05015565",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brinsley",
+                "official_identifier": "gss:E05010521",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chilwell West",
+                "official_identifier": "gss:E05010522",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastwood Hall",
+                "official_identifier": "gss:E05010523",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastwood Hilltop",
+                "official_identifier": "gss:E05010524",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastwood St Mary's",
+                "official_identifier": "gss:E05010525",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Greasley",
+                "official_identifier": "gss:E05015566",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kimberley",
+                "official_identifier": "gss:E05015567",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nuthall East & Strelley",
+                "official_identifier": "gss:E05015568",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stapleford North",
+                "official_identifier": "gss:E05015569",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stapleford South East",
+                "official_identifier": "gss:E05015570",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stapleford South West",
+                "official_identifier": "gss:E05010531",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Toton & Chilwell Meadows",
+                "official_identifier": "gss:E05010532",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watnall & Nuthall West",
+                "official_identifier": "gss:E05010533",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Broxtowe (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Broxtowe",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://democracy.broxtowe.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.broxtowe.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.broxtowe.gov.uk",
             "cms_type": "ModernGov"
         }

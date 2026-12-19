@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Avondale and Stonehouse",
+                "official_identifier": "gss:S13003099",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blantyre",
+                "official_identifier": "gss:S13003109",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bothwell and Uddingston",
+                "official_identifier": "gss:S13003110",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cambuslang East",
+                "official_identifier": "gss:S13003108",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cambuslang West",
+                "official_identifier": "gss:S13003107",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clydesdale East",
+                "official_identifier": "gss:S13003097",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clydesdale North",
+                "official_identifier": "gss:S13003096",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clydesdale South",
+                "official_identifier": "gss:S13003098",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clydesdale West",
+                "official_identifier": "gss:S13003095",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Kilbride Central North",
+                "official_identifier": "gss:S13003102",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Kilbride Central South",
+                "official_identifier": "gss:S13003101",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Kilbride East",
+                "official_identifier": "gss:S13003104",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Kilbride South",
+                "official_identifier": "gss:S13003100",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Kilbride West",
+                "official_identifier": "gss:S13003103",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hamilton North and East",
+                "official_identifier": "gss:S13003111",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hamilton South",
+                "official_identifier": "gss:S13003113",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hamilton West and Earnock",
+                "official_identifier": "gss:S13003112",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Larkhall",
+                "official_identifier": "gss:S13003114",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rutherglen Central and North",
+                "official_identifier": "gss:S13003106",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rutherglen South",
+                "official_identifier": "gss:S13003105",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The South Lanarkshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "South Lanarkshire",
         "created": "1996-04-01T00:00:00Z",

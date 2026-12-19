@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bamber Bridge East",
+                "official_identifier": "gss:E05010214",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bamber Bridge West",
+                "official_identifier": "gss:E05010215",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broad Oak",
+                "official_identifier": "gss:E05010216",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadfield",
+                "official_identifier": "gss:E05010217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Buckshaw & Worden",
+                "official_identifier": "gss:E05010218",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Charnock",
+                "official_identifier": "gss:E05010219",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coupe Green & Gregson Lane",
+                "official_identifier": "gss:E05010220",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Earnshaw Bridge",
+                "official_identifier": "gss:E05010221",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farington East",
+                "official_identifier": "gss:E05010222",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farington West",
+                "official_identifier": "gss:E05010223",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hoole",
+                "official_identifier": "gss:E05010224",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Howick & Priory",
+                "official_identifier": "gss:E05010225",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leyland Central",
+                "official_identifier": "gss:E05010226",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longton & Hutton West",
+                "official_identifier": "gss:E05010227",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lostock Hall",
+                "official_identifier": "gss:E05010228",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Middleforth",
+                "official_identifier": "gss:E05010229",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moss Side",
+                "official_identifier": "gss:E05010230",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Longton & Hutton East",
+                "official_identifier": "gss:E05010231",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Samlesbury & Walton",
+                "official_identifier": "gss:E05010233",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seven Stars",
+                "official_identifier": "gss:E05010234",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Ambrose",
+                "official_identifier": "gss:E05010232",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walton-le-Dale East",
+                "official_identifier": "gss:E05010235",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walton-le-Dale West",
+                "official_identifier": "gss:E05010236",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "South Ribble",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +161,11 @@
             "base_url": "http://southribble.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://southribble.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://southribble.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

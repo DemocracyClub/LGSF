@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "All Saints",
+                "official_identifier": "gss:E05014449",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chatham Central & Brompton",
+                "official_identifier": "gss:E05014450",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cuxton, Halling & Riverside",
+                "official_identifier": "gss:E05014451",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fort Horsted",
+                "official_identifier": "gss:E05014452",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fort Pitt",
+                "official_identifier": "gss:E05014453",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gillingham North",
+                "official_identifier": "gss:E05014454",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gillingham South",
+                "official_identifier": "gss:E05014455",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hempstead & Wigmore",
+                "official_identifier": "gss:E05014456",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hoo St Werburgh & High Halstow",
+                "official_identifier": "gss:E05014457",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lordswood & Walderslade",
+                "official_identifier": "gss:E05014458",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Luton",
+                "official_identifier": "gss:E05014459",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Princes Park",
+                "official_identifier": "gss:E05014460",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rainham North",
+                "official_identifier": "gss:E05014461",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rainham South East",
+                "official_identifier": "gss:E05014462",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rainham South West",
+                "official_identifier": "gss:E05014463",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rochester East & Warren Wood",
+                "official_identifier": "gss:E05014464",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rochester West & Borstal",
+                "official_identifier": "gss:E05014465",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Mary's Island",
+                "official_identifier": "gss:E05014466",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strood North & Frindsbury",
+                "official_identifier": "gss:E05014467",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strood Rural",
+                "official_identifier": "gss:E05014468",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strood West",
+                "official_identifier": "gss:E05014469",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Twydall",
+                "official_identifier": "gss:E05014470",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Watling",
+                "official_identifier": "gss:E05014471",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wayfield & Weeds Wood",
+                "official_identifier": "gss:E05014472",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Medway (Electoral Changes) Order 2021",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Medway",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://democracy.medway.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.medway.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.medway.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alverstoke",
+                "official_identifier": "gss:E05014138",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Anglesey",
+                "official_identifier": "gss:E05014139",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bridgemary",
+                "official_identifier": "gss:E05014140",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockhurst & Privett",
+                "official_identifier": "gss:E05014141",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Elson",
+                "official_identifier": "gss:E05014142",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forton",
+                "official_identifier": "gss:E05014143",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grange & Alver Valley",
+                "official_identifier": "gss:E05014144",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harbourside & Town",
+                "official_identifier": "gss:E05014145",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hardway",
+                "official_identifier": "gss:E05014146",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lee East",
+                "official_identifier": "gss:E05014147",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lee West",
+                "official_identifier": "gss:E05014148",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leesland & Newtown",
+                "official_identifier": "gss:E05014149",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peel Common",
+                "official_identifier": "gss:E05014150",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rowner & Holbrook",
+                "official_identifier": "gss:E05014151",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Gosport (Electoral Changes) Order 2022",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Gosport",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://democracy.gosport.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.gosport.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.gosport.gov.uk",
             "cms_type": "ModernGov"
         }

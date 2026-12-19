@@ -1,4 +1,208 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Alderney & Bourne Valley",
+                "official_identifier": "gss:E05012649",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bearwood & Merley",
+                "official_identifier": "gss:E05012650",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Boscombe East & Pokesdown",
+                "official_identifier": "gss:E05012651",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Boscombe West",
+                "official_identifier": "gss:E05012652",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bournemouth Central",
+                "official_identifier": "gss:E05012653",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Broadstone",
+                "official_identifier": "gss:E05012654",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Burton & Grange",
+                "official_identifier": "gss:E05012655",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Canford Cliffs",
+                "official_identifier": "gss:E05012656",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Canford Heath",
+                "official_identifier": "gss:E05012657",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Christchurch Town",
+                "official_identifier": "gss:E05012658",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Commons",
+                "official_identifier": "gss:E05012659",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Creekmoor",
+                "official_identifier": "gss:E05012660",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Cliff & Springbourne",
+                "official_identifier": "gss:E05012661",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Southbourne & Tuckton",
+                "official_identifier": "gss:E05012662",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hamworthy",
+                "official_identifier": "gss:E05012663",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Highcliffe & Walkford",
+                "official_identifier": "gss:E05012664",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kinson",
+                "official_identifier": "gss:E05012665",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Littledown & Iford",
+                "official_identifier": "gss:E05012666",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Moordown",
+                "official_identifier": "gss:E05012667",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mudeford, Stanpit & West Highcliffe",
+                "official_identifier": "gss:E05012668",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Muscliff & Strouden Park",
+                "official_identifier": "gss:E05012669",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newtown & Heatherlands",
+                "official_identifier": "gss:E05012670",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Oakdale",
+                "official_identifier": "gss:E05012671",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Parkstone",
+                "official_identifier": "gss:E05012672",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penn Hill",
+                "official_identifier": "gss:E05012673",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Poole Town",
+                "official_identifier": "gss:E05012674",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Queen's Park",
+                "official_identifier": "gss:E05012675",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Redhill & Northbourne",
+                "official_identifier": "gss:E05012676",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Talbot & Branksome Woods",
+                "official_identifier": "gss:E05012677",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wallisdown & Winton West",
+                "official_identifier": "gss:E05012678",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Southbourne",
+                "official_identifier": "gss:E05012679",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westbourne & West Cliff",
+                "official_identifier": "gss:E05012680",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winton East",
+                "official_identifier": "gss:E05012681",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Bournemouth, Christchurch and Poole (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Bournemouth, Christchurch and Poole",
         "created": "2019-04-01T00:00:00Z",
@@ -17,11 +221,11 @@
             "base_url": "https://democracy.bcpcouncil.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.bcpcouncil.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.bcpcouncil.gov.uk",
             "cms_type": "ModernGov"
         }

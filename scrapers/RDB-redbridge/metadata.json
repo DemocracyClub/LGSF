@@ -1,4 +1,142 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Aldborough",
+                "official_identifier": "gss:E05011234",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Barkingside",
+                "official_identifier": "gss:E05011235",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bridge",
+                "official_identifier": "gss:E05011236",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Chadwell",
+                "official_identifier": "gss:E05011237",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Churchfields",
+                "official_identifier": "gss:E05011238",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clayhall",
+                "official_identifier": "gss:E05011239",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Clementswood",
+                "official_identifier": "gss:E05011240",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cranbrook",
+                "official_identifier": "gss:E05011241",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fairlop",
+                "official_identifier": "gss:E05011242",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fullwell",
+                "official_identifier": "gss:E05011243",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Goodmayes",
+                "official_identifier": "gss:E05011244",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hainault",
+                "official_identifier": "gss:E05011245",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Ilford Town",
+                "official_identifier": "gss:E05011246",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Loxford",
+                "official_identifier": "gss:E05011247",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mayfield",
+                "official_identifier": "gss:E05011248",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Monkhams",
+                "official_identifier": "gss:E05011249",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Newbury",
+                "official_identifier": "gss:E05011250",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Seven Kings",
+                "official_identifier": "gss:E05011251",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Woodford",
+                "official_identifier": "gss:E05011252",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Valentines",
+                "official_identifier": "gss:E05011253",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wanstead Park",
+                "official_identifier": "gss:E05011254",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Wanstead Village",
+                "official_identifier": "gss:E05011255",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The London Borough of Redbridge (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Redbridge",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +155,11 @@
             "base_url": "https://moderngov.redbridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.redbridge.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.redbridge.gov.uk",
             "cms_type": "ModernGov"
         }

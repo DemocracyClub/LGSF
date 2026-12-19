@@ -1,4 +1,215 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aberaeron and Aberarth",
+                "official_identifier": "gss:W05001298",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberporth and Y Ferwig",
+                "official_identifier": "gss:W05001299",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberystwyth Morfa a Glais",
+                "official_identifier": "gss:W05001300",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberystwyth Penparcau",
+                "official_identifier": "gss:W05001301",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberystwyth Rheidol",
+                "official_identifier": "gss:W05001302",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Beulah and Llangoedmor",
+                "official_identifier": "gss:W05001303",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Borth",
+                "official_identifier": "gss:W05001304",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ceulan a Maesmawr",
+                "official_identifier": "gss:W05001305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ciliau Aeron",
+                "official_identifier": "gss:W05001306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Faenor",
+                "official_identifier": "gss:W05001307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lampeter",
+                "official_identifier": "gss:W05001308",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanbadarn Fawr",
+                "official_identifier": "gss:W05001310",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandyfriog",
+                "official_identifier": "gss:W05001311",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandysilio and Llangrannog",
+                "official_identifier": "gss:W05001312",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandysul North and Troedyraur",
+                "official_identifier": "gss:W05001313",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandysul South",
+                "official_identifier": "gss:W05001314",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfarian",
+                "official_identifier": "gss:W05001315",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanfihangel Ystrad",
+                "official_identifier": "gss:W05001316",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangeitho",
+                "official_identifier": "gss:W05001317",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llangybi",
+                "official_identifier": "gss:W05001318",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llannarth",
+                "official_identifier": "gss:W05001309",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanrhystyd",
+                "official_identifier": "gss:W05001319",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llansanffraid",
+                "official_identifier": "gss:W05001320",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanwenog",
+                "official_identifier": "gss:W05001321",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lledrod",
+                "official_identifier": "gss:W05001322",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Melindwr",
+                "official_identifier": "gss:W05001323",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Mwldan",
+                "official_identifier": "gss:W05001324",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "New Quay and Llanllwchaearn",
+                "official_identifier": "gss:W05001325",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penbryn",
+                "official_identifier": "gss:W05001326",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Teifi",
+                "official_identifier": "gss:W05001327",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tirymynach",
+                "official_identifier": "gss:W05001328",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trefeurig",
+                "official_identifier": "gss:W05001329",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Tregaron and Ystrad Fflur",
+                "official_identifier": "gss:W05001330",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ystwyth",
+                "official_identifier": "gss:W05001331",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The County of Ceredigion (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Ceredigion",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +228,11 @@
             "base_url": "https://council.ceredigion.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://council.ceredigion.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://council.ceredigion.gov.uk",
             "cms_type": "ModernGov"
         }

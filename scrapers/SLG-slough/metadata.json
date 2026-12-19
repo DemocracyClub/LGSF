@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Baylis & Salt Hill",
+                "official_identifier": "gss:E05015525",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Britwell",
+                "official_identifier": "gss:E05015526",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chalvey",
+                "official_identifier": "gss:E05015527",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cippenham Green",
+                "official_identifier": "gss:E05015528",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cippenham Manor",
+                "official_identifier": "gss:E05015529",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cippenham Village",
+                "official_identifier": "gss:E05015530",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Colnbrook & Poyle",
+                "official_identifier": "gss:E05015531",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Elliman",
+                "official_identifier": "gss:E05015532",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farnham",
+                "official_identifier": "gss:E05015533",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haymill",
+                "official_identifier": "gss:E05015534",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Herschel Park",
+                "official_identifier": "gss:E05015535",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Langley Foxborough",
+                "official_identifier": "gss:E05015536",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Langley Marish",
+                "official_identifier": "gss:E05015537",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Langley Meads",
+                "official_identifier": "gss:E05015538",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Langley St Mary's",
+                "official_identifier": "gss:E05015539",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Manor Park & Stoke",
+                "official_identifier": "gss:E05015540",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northborough & Lynch Hill Valley",
+                "official_identifier": "gss:E05015541",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Slough Central",
+                "official_identifier": "gss:E05015542",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upton",
+                "official_identifier": "gss:E05015543",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upton Lea",
+                "official_identifier": "gss:E05015544",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wexham Court",
+                "official_identifier": "gss:E05015545",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Slough (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Slough",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://democracy.slough.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.slough.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.slough.gov.uk",
             "cms_type": "ModernGov"
         }

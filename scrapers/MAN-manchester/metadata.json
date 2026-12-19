@@ -1,4 +1,202 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Ancoats & Beswick",
+                "official_identifier": "gss:E05011350",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ardwick",
+                "official_identifier": "gss:E05011351",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Baguley",
+                "official_identifier": "gss:E05011352",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brooklands",
+                "official_identifier": "gss:E05011353",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Burnage",
+                "official_identifier": "gss:E05011354",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Charlestown",
+                "official_identifier": "gss:E05011355",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cheetham",
+                "official_identifier": "gss:E05011356",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chorlton",
+                "official_identifier": "gss:E05011357",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chorlton Park",
+                "official_identifier": "gss:E05011358",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Clayton & Openshaw",
+                "official_identifier": "gss:E05011359",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Crumpsall",
+                "official_identifier": "gss:E05011360",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Deansgate",
+                "official_identifier": "gss:E05011361",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Didsbury East",
+                "official_identifier": "gss:E05011362",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Didsbury West",
+                "official_identifier": "gss:E05011363",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Fallowfield",
+                "official_identifier": "gss:E05011364",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Gorton & Abbey Hey",
+                "official_identifier": "gss:E05011365",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Harpurhey",
+                "official_identifier": "gss:E05011366",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Higher Blackley",
+                "official_identifier": "gss:E05011367",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hulme",
+                "official_identifier": "gss:E05011368",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Levenshulme",
+                "official_identifier": "gss:E05011369",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Longsight",
+                "official_identifier": "gss:E05011370",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Miles Platting & Newton Heath",
+                "official_identifier": "gss:E05011371",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Moss Side",
+                "official_identifier": "gss:E05011372",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Moston",
+                "official_identifier": "gss:E05011373",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Northenden",
+                "official_identifier": "gss:E05011374",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Old Moat",
+                "official_identifier": "gss:E05011375",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Piccadilly",
+                "official_identifier": "gss:E05011376",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Rusholme",
+                "official_identifier": "gss:E05011377",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sharston",
+                "official_identifier": "gss:E05011378",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whalley Range",
+                "official_identifier": "gss:E05011379",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Withington",
+                "official_identifier": "gss:E05011380",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Woodhouse Park",
+                "official_identifier": "gss:E05011381",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Manchester (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Manchester",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +215,11 @@
             "base_url": "https://democracy.manchester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.manchester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.manchester.gov.uk",
             "cms_type": "ModernGov"
         }

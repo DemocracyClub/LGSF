@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Alexandra",
+                "official_identifier": "gss:E05013928",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Berrylands",
+                "official_identifier": "gss:E05013929",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Canbury Gardens",
+                "official_identifier": "gss:E05013930",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Chessington South & Malden Rushett",
+                "official_identifier": "gss:E05013931",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Coombe Hill",
+                "official_identifier": "gss:E05013932",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Coombe Vale",
+                "official_identifier": "gss:E05013933",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Green Lane & St James",
+                "official_identifier": "gss:E05013934",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hook & Chessington North",
+                "official_identifier": "gss:E05013935",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "King George's & Sunray",
+                "official_identifier": "gss:E05013936",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kingston Gate",
+                "official_identifier": "gss:E05013937",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kingston Town",
+                "official_identifier": "gss:E05013938",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Motspur Park & Old Malden East",
+                "official_identifier": "gss:E05013939",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "New Malden Village",
+                "official_identifier": "gss:E05013940",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Norbiton",
+                "official_identifier": "gss:E05013941",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Old Malden",
+                "official_identifier": "gss:E05013942",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Mark's & Seething Wells",
+                "official_identifier": "gss:E05013943",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Surbiton Hill",
+                "official_identifier": "gss:E05013944",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tolworth",
+                "official_identifier": "gss:E05013945",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tudor",
+                "official_identifier": "gss:E05013946",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Royal Borough of Kingston upon Thames (Electoral Changes) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Kingston upon Thames",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "https://moderngov.kingston.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.kingston.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.kingston.gov.uk",
             "cms_type": "ModernGov"
         }

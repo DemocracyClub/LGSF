@@ -1,4 +1,202 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05010696",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blockley",
+                "official_identifier": "gss:E05010697",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bourton Vale",
+                "official_identifier": "gss:E05010698",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bourton Village",
+                "official_identifier": "gss:E05010699",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Campden & Vale",
+                "official_identifier": "gss:E05010700",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chedworth & Churn Valley",
+                "official_identifier": "gss:E05015554",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chesterton",
+                "official_identifier": "gss:E05010702",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coln Valley",
+                "official_identifier": "gss:E05010703",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ermin",
+                "official_identifier": "gss:E05015555",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fairford North",
+                "official_identifier": "gss:E05010705",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fosseridge",
+                "official_identifier": "gss:E05010706",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Four Acres",
+                "official_identifier": "gss:E05010707",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Grumbolds Ash with Avening",
+                "official_identifier": "gss:E05010708",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kemble",
+                "official_identifier": "gss:E05010709",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lechlade, Kempsford & Fairford South",
+                "official_identifier": "gss:E05010710",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moreton East",
+                "official_identifier": "gss:E05010711",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Moreton West",
+                "official_identifier": "gss:E05010712",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Mills",
+                "official_identifier": "gss:E05010713",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northleach",
+                "official_identifier": "gss:E05010714",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sandywell",
+                "official_identifier": "gss:E05015556",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Siddington & Cerney Rural",
+                "official_identifier": "gss:E05010717",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Cerney Village",
+                "official_identifier": "gss:E05010718",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Michael's",
+                "official_identifier": "gss:E05010715",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stow",
+                "official_identifier": "gss:E05010719",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratton",
+                "official_identifier": "gss:E05015557",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tetbury East & Rural",
+                "official_identifier": "gss:E05010721",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tetbury Town",
+                "official_identifier": "gss:E05010722",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tetbury with Upton",
+                "official_identifier": "gss:E05010723",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Ampneys & Hampton",
+                "official_identifier": "gss:E05010724",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Beeches",
+                "official_identifier": "gss:E05010725",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Rissingtons",
+                "official_identifier": "gss:E05010726",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Watermoor",
+                "official_identifier": "gss:E05010727",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Cotswold (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Cotswold",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +215,11 @@
             "base_url": "https://meetings.cotswold.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://meetings.cotswold.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://meetings.cotswold.gov.uk",
             "cms_type": "ModernGov"
         }

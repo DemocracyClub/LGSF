@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Besses",
+                "official_identifier": "gss:E05014152",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bury East",
+                "official_identifier": "gss:E05014153",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bury West",
+                "official_identifier": "gss:E05014154",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Elton",
+                "official_identifier": "gss:E05014155",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Holyrood",
+                "official_identifier": "gss:E05014156",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Moorside",
+                "official_identifier": "gss:E05014157",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "North Manor",
+                "official_identifier": "gss:E05014158",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pilkington Park",
+                "official_identifier": "gss:E05014159",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Radcliffe East",
+                "official_identifier": "gss:E05014160",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Radcliffe North & Ainsworth",
+                "official_identifier": "gss:E05014161",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Radcliffe West",
+                "official_identifier": "gss:E05014162",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ramsbottom",
+                "official_identifier": "gss:E05014163",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Redvales",
+                "official_identifier": "gss:E05014164",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sedgley",
+                "official_identifier": "gss:E05014165",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St. Mary's",
+                "official_identifier": "gss:E05014166",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tottington",
+                "official_identifier": "gss:E05014167",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Unsworth",
+                "official_identifier": "gss:E05014168",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Bury (Electoral Changes) Order 2022",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Bury",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://councildecisions.bury.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://councildecisions.bury.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://councildecisions.bury.gov.uk",
             "cms_type": "ModernGov"
         }

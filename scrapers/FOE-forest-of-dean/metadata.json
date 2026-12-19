@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Berry Hill",
+                "official_identifier": "gss:E05012156",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bream",
+                "official_identifier": "gss:E05012157",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cinderford East",
+                "official_identifier": "gss:E05012158",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cinderford West",
+                "official_identifier": "gss:E05012159",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coleford",
+                "official_identifier": "gss:E05012160",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dymock",
+                "official_identifier": "gss:E05012161",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartpury & Redmarley",
+                "official_identifier": "gss:E05012162",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longhope & Huntley",
+                "official_identifier": "gss:E05012163",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lydbrook",
+                "official_identifier": "gss:E05012164",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lydney East",
+                "official_identifier": "gss:E05012165",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lydney North",
+                "official_identifier": "gss:E05012166",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lydney West & Aylburton",
+                "official_identifier": "gss:E05012167",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mitcheldean, Ruardean & Drybrook",
+                "official_identifier": "gss:E05012168",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newent & Taynton",
+                "official_identifier": "gss:E05012169",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newland & Sling",
+                "official_identifier": "gss:E05012170",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newnham",
+                "official_identifier": "gss:E05012171",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pillowell",
+                "official_identifier": "gss:E05012172",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ruspidge",
+                "official_identifier": "gss:E05012173",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "St. Briavels",
+                "official_identifier": "gss:E05012174",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tidenham",
+                "official_identifier": "gss:E05012175",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westbury-on-Severn",
+                "official_identifier": "gss:E05012176",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Forest of Dean (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Forest of Dean",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://meetings.fdean.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://meetings.fdean.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://meetings.fdean.gov.uk",
             "cms_type": "ModernGov"
         }

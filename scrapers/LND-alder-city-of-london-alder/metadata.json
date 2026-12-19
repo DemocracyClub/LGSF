@@ -1,17 +1,173 @@
 {
-    "everyelectiion_data": {
-        "common_name": "Greater London Authority",
-        "created": "2000-07-03T00:00:00Z",
-        "election_name": "Greater London Authority",
-        "official_identifier": "london",
-        "official_name": "Greater London Authority",
-        "organisation_subtype": "",
-        "organisation_type": "local-authority",
-        "slug": "london",
-        "start_date": "2000-07-03",
-        "territory_code": "ENG",
-        "url": "http://elections.democracyclub.org.uk/api/organisations/local-authority/london/2000-07-03/"
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Aldersgate",
+                "official_identifier": "gss:E05009288",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Aldgate",
+                "official_identifier": "gss:E05009289",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bassishaw",
+                "official_identifier": "gss:E05009290",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Billingsgate",
+                "official_identifier": "gss:E05009291",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bishopsgate",
+                "official_identifier": "gss:E05009292",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bread Street",
+                "official_identifier": "gss:E05009293",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bridge",
+                "official_identifier": "gss:E05009294",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Broad Street",
+                "official_identifier": "gss:E05009295",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Candlewick",
+                "official_identifier": "gss:E05009296",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Castle Baynard",
+                "official_identifier": "gss:E05009297",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cheap",
+                "official_identifier": "gss:E05009298",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Coleman Street",
+                "official_identifier": "gss:E05009299",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cordwainer",
+                "official_identifier": "gss:E05009300",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cornhill",
+                "official_identifier": "gss:E05009301",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Cripplegate",
+                "official_identifier": "gss:E05009302",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Dowgate",
+                "official_identifier": "gss:E05009303",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Farringdon Within",
+                "official_identifier": "gss:E05009304",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Farringdon Without",
+                "official_identifier": "gss:E05009305",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Langbourn",
+                "official_identifier": "gss:E05009306",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lime Street",
+                "official_identifier": "gss:E05009307",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Portsoken",
+                "official_identifier": "gss:E05009308",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Queenhithe",
+                "official_identifier": "gss:E05009309",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Tower",
+                "official_identifier": "gss:E05009310",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Vintry",
+                "official_identifier": "gss:E05009311",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Walbrook",
+                "official_identifier": "gss:E05009312",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "2013 Boundaries",
+        "start_date": "2013-05-20"
     },
-    "everyelectiion_data_last_updated": "2026-08-19T09:45:37.412289",
+    "everyelectiion_data": {
+        "common_name": "City of London",
+        "created": "2021-12-14T16:38:58.624153Z",
+        "election_name": "City of London aldermanic election",
+        "official_identifier": "LND-alder",
+        "official_name": "City of London Corporation (Alderman)",
+        "organisation_subtype": "CC",
+        "organisation_type": "local-authority",
+        "slug": "city-of-london-alder",
+        "start_date": "1189-01-01",
+        "territory_code": "ENG",
+        "url": "http://elections.democracyclub.org.uk/api/organisations/local-authority/LND-alder/1189-01-01/"
+    },
+    "everyelectiion_data_last_updated": "2026-12-19T21:54:33.697011",
     "services": {}
 }

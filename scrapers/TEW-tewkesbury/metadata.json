@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Badgeworth",
+                "official_identifier": "gss:E05015480",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockworth East",
+                "official_identifier": "gss:E05012065",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brockworth West",
+                "official_identifier": "gss:E05012066",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Churchdown Brookfield with Hucclecote",
+                "official_identifier": "gss:E05015481",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Churchdown St John's",
+                "official_identifier": "gss:E05015482",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cleeve Grange",
+                "official_identifier": "gss:E05015483",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cleeve Hill",
+                "official_identifier": "gss:E05015484",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cleeve St Michael's",
+                "official_identifier": "gss:E05012071",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cleeve West",
+                "official_identifier": "gss:E05012072",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Highnam with Haw Bridge",
+                "official_identifier": "gss:E05012073",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Innsworth",
+                "official_identifier": "gss:E05015485",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Isbourne",
+                "official_identifier": "gss:E05015486",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northway",
+                "official_identifier": "gss:E05012076",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Severn Vale North",
+                "official_identifier": "gss:E05012077",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Severn Vale South",
+                "official_identifier": "gss:E05012078",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shurdington",
+                "official_identifier": "gss:E05012079",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tewkesbury East",
+                "official_identifier": "gss:E05015487",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tewkesbury North & Twyning",
+                "official_identifier": "gss:E05012081",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tewkesbury South",
+                "official_identifier": "gss:E05012082",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Winchcombe",
+                "official_identifier": "gss:E05012083",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Tewkesbury (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Tewkesbury",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://minutes.tewkesbury.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://minutes.tewkesbury.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://minutes.tewkesbury.gov.uk",
             "cms_type": "ModernGov"
         }

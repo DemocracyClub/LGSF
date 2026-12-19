@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bilbrook",
+                "official_identifier": "gss:E05015054",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brewood, Coven & Blymhill",
+                "official_identifier": "gss:E05015055",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheslyn Hay Village",
+                "official_identifier": "gss:E05015056",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Codsall",
+                "official_identifier": "gss:E05015057",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Essington",
+                "official_identifier": "gss:E05015058",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Featherstone, Sharehill & Saredon",
+                "official_identifier": "gss:E05015059",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Wyrley Landywood",
+                "official_identifier": "gss:E05015060",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Wyrley Town",
+                "official_identifier": "gss:E05015061",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Himley & Swindon",
+                "official_identifier": "gss:E05015062",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Huntington & Hatherton",
+                "official_identifier": "gss:E05015063",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kinver & Enville",
+                "official_identifier": "gss:E05015064",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lapley, Stretton & Wheaton Aston",
+                "official_identifier": "gss:E05015065",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pattingham, Trysull, Bobbington & Lower Penn",
+                "official_identifier": "gss:E05015066",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Penkridge North & Acton Trussell",
+                "official_identifier": "gss:E05015067",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Penkridge South & Gailey",
+                "official_identifier": "gss:E05015068",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Perton East",
+                "official_identifier": "gss:E05015069",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Perton Lakeside",
+                "official_identifier": "gss:E05015070",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Perton Wrottesley",
+                "official_identifier": "gss:E05015071",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wombourne North",
+                "official_identifier": "gss:E05015072",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wombourne South",
+                "official_identifier": "gss:E05015073",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The South Staffordshire (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "South Staffordshire",
         "created": "1974-04-01T00:00:00Z",

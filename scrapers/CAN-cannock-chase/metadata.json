@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Brereton & Ravenhill",
+                "official_identifier": "gss:E05015742",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cannock Longford & Bridgtown",
+                "official_identifier": "gss:E05015744",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cannock Park & Old Fallow",
+                "official_identifier": "gss:E05015745",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chadsmoor",
+                "official_identifier": "gss:E05015743",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Etching Hill & the Heath",
+                "official_identifier": "gss:E05015746",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hawks Green with Rumer Hill",
+                "official_identifier": "gss:E05015747",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Heath Hayes & Wimblebury",
+                "official_identifier": "gss:E05015748",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hednesford Green Heath",
+                "official_identifier": "gss:E05015749",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hednesford Hills & Rawnsley",
+                "official_identifier": "gss:E05015750",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hednesford Pye Green",
+                "official_identifier": "gss:E05015751",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Norton Canes",
+                "official_identifier": "gss:E05015752",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Western Springs",
+                "official_identifier": "gss:E05015753",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Cannock Chase (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Cannock Chase",
         "created": "1974-04-01T00:00:00Z",

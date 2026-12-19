@@ -1,4 +1,310 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Arlington, East Hoathly & Hellingly",
+                "official_identifier": "gss:E58000352",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashdown & Conquest",
+                "official_identifier": "gss:E58000353",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Baird & Ore",
+                "official_identifier": "gss:E58000354",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Battle & Crowhurst",
+                "official_identifier": "gss:E58000355",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bexhill East",
+                "official_identifier": "gss:E58000356",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bexhill North",
+                "official_identifier": "gss:E58000357",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bexhill South",
+                "official_identifier": "gss:E58000358",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bexhill West",
+                "official_identifier": "gss:E58000359",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Braybrooke & Castle",
+                "official_identifier": "gss:E58000360",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Brede Valley & Marsham",
+                "official_identifier": "gss:E58000361",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Central St Leonards & Gensing",
+                "official_identifier": "gss:E58000362",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chailey",
+                "official_identifier": "gss:E58000363",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Crowborough North & Jarvis Brook",
+                "official_identifier": "gss:E58000364",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Crowborough South & St Johns",
+                "official_identifier": "gss:E58000365",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Devonshire",
+                "official_identifier": "gss:E58000366",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Forest Row & Groombridge",
+                "official_identifier": "gss:E58000367",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hailsham Market",
+                "official_identifier": "gss:E58000368",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hailsham New Town",
+                "official_identifier": "gss:E58000369",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hampden Park",
+                "official_identifier": "gss:E58000370",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Heathfield & Mayfield",
+                "official_identifier": "gss:E58000371",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hollington & Wishing Tree",
+                "official_identifier": "gss:E58000372",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Langney",
+                "official_identifier": "gss:E58000373",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lewes",
+                "official_identifier": "gss:E58000374",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maresfield & Buxted",
+                "official_identifier": "gss:E58000375",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maze Hill & West St Leonards",
+                "official_identifier": "gss:E58000376",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Meads",
+                "official_identifier": "gss:E58000377",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newhaven & Bishopstone",
+                "official_identifier": "gss:E58000378",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Northern Rother",
+                "official_identifier": "gss:E58000379",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Old Hastings & Tressell",
+                "official_identifier": "gss:E58000380",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Old Town",
+                "official_identifier": "gss:E58000381",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ouse Valley West & Downs",
+                "official_identifier": "gss:E58000382",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Peacehaven",
+                "official_identifier": "gss:E58000383",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Pevensey & Stone Cross",
+                "official_identifier": "gss:E58000384",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Polegate & Watermill",
+                "official_identifier": "gss:E58000385",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ratton",
+                "official_identifier": "gss:E58000386",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ringmer & Lewes Bridge",
+                "official_identifier": "gss:E58000387",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rother North West",
+                "official_identifier": "gss:E58000388",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Rye & Eastern Rother",
+                "official_identifier": "gss:E58000389",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Seaford North",
+                "official_identifier": "gss:E58000390",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Seaford South",
+                "official_identifier": "gss:E58000391",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sovereign",
+                "official_identifier": "gss:E58000392",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St Helens & Silverhill",
+                "official_identifier": "gss:E58000394",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "St. Anthony's",
+                "official_identifier": "gss:E58000393",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Telscombe",
+                "official_identifier": "gss:E58000395",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Uckfield North",
+                "official_identifier": "gss:E58000396",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Uckfield South with Framfield",
+                "official_identifier": "gss:E58000397",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Upperton",
+                "official_identifier": "gss:E58000398",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wealden East",
+                "official_identifier": "gss:E58000399",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wealden North East",
+                "official_identifier": "gss:E58000400",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Willingdon & South Downs",
+                "official_identifier": "gss:E58000401",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The East Sussex (Electoral Changes) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Sussex",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +323,11 @@
             "base_url": "https://democracy.eastsussex.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.eastsussex.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.eastsussex.gov.uk",
             "cms_type": "ModernGov"
         }

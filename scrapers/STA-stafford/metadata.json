@@ -1,4 +1,148 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Barlaston",
+                "official_identifier": "gss:E05010479",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Baswich",
+                "official_identifier": "gss:E05010480",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Common",
+                "official_identifier": "gss:E05010481",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coton",
+                "official_identifier": "gss:E05010482",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Doxey & Castletown",
+                "official_identifier": "gss:E05010483",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eccleshall",
+                "official_identifier": "gss:E05010484",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forebridge",
+                "official_identifier": "gss:E05010485",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fulford",
+                "official_identifier": "gss:E05010486",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gnosall & Woodseaves",
+                "official_identifier": "gss:E05010487",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Haywood & Hixon",
+                "official_identifier": "gss:E05010488",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Highfields & Western Downs",
+                "official_identifier": "gss:E05010489",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holmcroft",
+                "official_identifier": "gss:E05010490",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Littleworth",
+                "official_identifier": "gss:E05010491",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manor",
+                "official_identifier": "gss:E05010492",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milford",
+                "official_identifier": "gss:E05010493",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Milwich",
+                "official_identifier": "gss:E05010494",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Penkside",
+                "official_identifier": "gss:E05010495",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rowley",
+                "official_identifier": "gss:E05010496",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seighford & Church Eaton",
+                "official_identifier": "gss:E05010498",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Michael's & Stonefield",
+                "official_identifier": "gss:E05010497",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swynnerton & Oulton",
+                "official_identifier": "gss:E05010499",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walton",
+                "official_identifier": "gss:E05010500",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Weeping Cross & Wildwood",
+                "official_identifier": "gss:E05010501",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Stafford",
         "created": "1974-04-01T00:00:00Z",

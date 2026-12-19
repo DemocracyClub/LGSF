@@ -1,4 +1,442 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Ashford Central",
+                "official_identifier": "gss:E58001975",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashford East",
+                "official_identifier": "gss:E58001976",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashford Rural East",
+                "official_identifier": "gss:E58001725",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashford Rural South",
+                "official_identifier": "gss:E58001977",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashford Rural West",
+                "official_identifier": "gss:E58001978",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashford South",
+                "official_identifier": "gss:E58000684",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Birchington & Rural",
+                "official_identifier": "gss:E58000685",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Broadstairs",
+                "official_identifier": "gss:E58000686",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Canterbury City North",
+                "official_identifier": "gss:E58000687",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Canterbury City South",
+                "official_identifier": "gss:E58001787",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Canterbury North",
+                "official_identifier": "gss:E58000689",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Canterbury South",
+                "official_identifier": "gss:E58001788",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cheriton, Sandgate & Hythe East",
+                "official_identifier": "gss:E58000691",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cliftonville",
+                "official_identifier": "gss:E58000692",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cranbrook",
+                "official_identifier": "gss:E58000693",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dartford East",
+                "official_identifier": "gss:E58000694",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dartford North East",
+                "official_identifier": "gss:E58000695",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dartford Rural",
+                "official_identifier": "gss:E58000696",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dartford West",
+                "official_identifier": "gss:E58000697",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Deal & Walmer",
+                "official_identifier": "gss:E58000698",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Dover North",
+                "official_identifier": "gss:E58000699",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dover Town",
+                "official_identifier": "gss:E58000700",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Dover West",
+                "official_identifier": "gss:E58000701",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Elham Valley",
+                "official_identifier": "gss:E58000702",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Faversham",
+                "official_identifier": "gss:E58000703",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Folkestone East",
+                "official_identifier": "gss:E58000704",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Folkestone West",
+                "official_identifier": "gss:E58000705",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gravesend East",
+                "official_identifier": "gss:E58000706",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Gravesham Rural",
+                "official_identifier": "gss:E58000707",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Herne Bay East",
+                "official_identifier": "gss:E58000708",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Herne Village & Sturry",
+                "official_identifier": "gss:E58000709",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hythe West",
+                "official_identifier": "gss:E58000710",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone Central",
+                "official_identifier": "gss:E58002109",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone North East",
+                "official_identifier": "gss:E58000712",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone Rural East",
+                "official_identifier": "gss:E58002110",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone Rural North",
+                "official_identifier": "gss:E58002111",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone Rural South",
+                "official_identifier": "gss:E58002112",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone Rural West",
+                "official_identifier": "gss:E58002113",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone South",
+                "official_identifier": "gss:E58002115",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Maidstone South East",
+                "official_identifier": "gss:E58002114",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malling Central",
+                "official_identifier": "gss:E58001789",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malling North",
+                "official_identifier": "gss:E58000721",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malling North East",
+                "official_identifier": "gss:E58000720",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malling Rural East",
+                "official_identifier": "gss:E58001790",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Malling West",
+                "official_identifier": "gss:E58000723",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Margate",
+                "official_identifier": "gss:E58000724",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Northfleet & Gravesend West",
+                "official_identifier": "gss:E58000725",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Ramsgate",
+                "official_identifier": "gss:E58000726",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Romney Marsh",
+                "official_identifier": "gss:E58000727",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sandwich",
+                "official_identifier": "gss:E58000728",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sevenoaks North & Darent Valley",
+                "official_identifier": "gss:E58000729",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sevenoaks Rural North East",
+                "official_identifier": "gss:E58000730",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sevenoaks Rural South",
+                "official_identifier": "gss:E58000731",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sevenoaks Town",
+                "official_identifier": "gss:E58000732",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sevenoaks West",
+                "official_identifier": "gss:E58000733",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sheppey",
+                "official_identifier": "gss:E58000734",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Sittingbourne North",
+                "official_identifier": "gss:E58000735",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sittingbourne South",
+                "official_identifier": "gss:E58000736",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swale East",
+                "official_identifier": "gss:E58000737",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swale West",
+                "official_identifier": "gss:E58000738",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swanley",
+                "official_identifier": "gss:E58000739",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swanscombe & Greenhithe",
+                "official_identifier": "gss:E58000740",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tenterden",
+                "official_identifier": "gss:E58000741",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tonbridge",
+                "official_identifier": "gss:E58000742",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Tunbridge Wells East",
+                "official_identifier": "gss:E58000743",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tunbridge Wells North",
+                "official_identifier": "gss:E58000744",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tunbridge Wells Rural",
+                "official_identifier": "gss:E58000745",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tunbridge Wells South",
+                "official_identifier": "gss:E58000746",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tunbridge Wells West",
+                "official_identifier": "gss:E58000747",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whitstable East & Herne Bay West",
+                "official_identifier": "gss:E58000748",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Whitstable West",
+                "official_identifier": "gss:E58000749",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wilmington",
+                "official_identifier": "gss:E58000750",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Ashford and Maidstone (Electoral Changes) Orders 2023, 2025",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Kent",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +455,11 @@
             "base_url": "https://democracy.kent.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.kent.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.kent.gov.uk",
             "cms_type": "ModernGov"
         }

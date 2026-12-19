@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Assington",
+                "official_identifier": "gss:E05012565",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Box Vale",
+                "official_identifier": "gss:E05012566",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brantham",
+                "official_identifier": "gss:E05012567",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brett Vale",
+                "official_identifier": "gss:E05012568",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bures St Mary & Nayland",
+                "official_identifier": "gss:E05012569",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Capel St Mary",
+                "official_identifier": "gss:E05012570",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chadacre",
+                "official_identifier": "gss:E05012571",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Copdock & Washbrook",
+                "official_identifier": "gss:E05012572",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Bergholt",
+                "official_identifier": "gss:E05012573",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ganges",
+                "official_identifier": "gss:E05012574",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Cornard",
+                "official_identifier": "gss:E05012575",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hadleigh North",
+                "official_identifier": "gss:E05012576",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hadleigh South",
+                "official_identifier": "gss:E05012577",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lavenham",
+                "official_identifier": "gss:E05012578",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Long Melford",
+                "official_identifier": "gss:E05012579",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North West Cosford",
+                "official_identifier": "gss:E05012580",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Orwell",
+                "official_identifier": "gss:E05012581",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "South East Cosford",
+                "official_identifier": "gss:E05012582",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sproughton & Pinewood",
+                "official_identifier": "gss:E05012583",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stour",
+                "official_identifier": "gss:E05012584",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sudbury North East",
+                "official_identifier": "gss:E05012585",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sudbury North West",
+                "official_identifier": "gss:E05012586",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sudbury South East",
+                "official_identifier": "gss:E05012587",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sudbury South West",
+                "official_identifier": "gss:E05012588",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Babergh (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Babergh",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "http://baberghmidsuffolk.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://baberghmidsuffolk.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://baberghmidsuffolk.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bocking Blackwater",
+                "official_identifier": "gss:E05010365",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bocking North",
+                "official_identifier": "gss:E05010366",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bocking South",
+                "official_identifier": "gss:E05010367",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braintree Central & Beckers Green",
+                "official_identifier": "gss:E05010368",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braintree South",
+                "official_identifier": "gss:E05010369",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Braintree West",
+                "official_identifier": "gss:E05010370",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bumpstead",
+                "official_identifier": "gss:E05010371",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coggeshall",
+                "official_identifier": "gss:E05010372",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gosfield & Greenstead Green",
+                "official_identifier": "gss:E05012961",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Notley & Black Notley",
+                "official_identifier": "gss:E05010374",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halstead St Andrew's",
+                "official_identifier": "gss:E05012962",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halstead Trinity",
+                "official_identifier": "gss:E05012963",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hatfield Peverel & Terling",
+                "official_identifier": "gss:E05012964",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hedingham",
+                "official_identifier": "gss:E05010378",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kelvedon & Feering",
+                "official_identifier": "gss:E05010379",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rayne",
+                "official_identifier": "gss:E05010380",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Silver End & Cressing",
+                "official_identifier": "gss:E05012965",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stour Valley North",
+                "official_identifier": "gss:E05010382",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stour Valley South",
+                "official_identifier": "gss:E05010383",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Colnes",
+                "official_identifier": "gss:E05010384",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Three Fields",
+                "official_identifier": "gss:E05010385",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witham Central",
+                "official_identifier": "gss:E05012966",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witham North",
+                "official_identifier": "gss:E05012967",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witham South",
+                "official_identifier": "gss:E05010388",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Witham West",
+                "official_identifier": "gss:E05010389",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Yeldham",
+                "official_identifier": "gss:E05010390",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Braintree (Electoral Changes) Order 2019",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Braintree",
         "created": "1974-04-01T00:00:00Z",

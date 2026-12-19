@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Ards Peninsula",
+                "official_identifier": "gss:N10001101",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Bangor Central",
+                "official_identifier": "gss:N10001102",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Bangor East and Donaghadee",
+                "official_identifier": "gss:N10001103",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Bangor West",
+                "official_identifier": "gss:N10001104",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Comber",
+                "official_identifier": "gss:N10001105",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Holywood and Clandeboye",
+                "official_identifier": "gss:N10001106",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Newtownards",
+                "official_identifier": "gss:N10001107",
+                "seats_total": 7
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Ards and North Down",
         "created": "2015-04-01T00:00:00Z",

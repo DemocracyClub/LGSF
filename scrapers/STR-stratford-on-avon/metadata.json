@@ -1,4 +1,244 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alcester East",
+                "official_identifier": "gss:E05015107",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Alcester West",
+                "official_identifier": "gss:E05015108",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bidford East",
+                "official_identifier": "gss:E05015109",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bidford West",
+                "official_identifier": "gss:E05015110",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Itchington, Fenny Compton & Napton",
+                "official_identifier": "gss:E05015111",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brailes & Compton",
+                "official_identifier": "gss:E05015112",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Claverdon & Snitterfield",
+                "official_identifier": "gss:E05015113",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gaydon, Kineton & Upper Lighthorne",
+                "official_identifier": "gss:E05015114",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harbury",
+                "official_identifier": "gss:E05015115",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Henley-in-Arden",
+                "official_identifier": "gss:E05015116",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kinwarton",
+                "official_identifier": "gss:E05015117",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Long Marston",
+                "official_identifier": "gss:E05015118",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Quinton",
+                "official_identifier": "gss:E05015119",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Salford Priors & Alcester Rural",
+                "official_identifier": "gss:E05015120",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shipston North",
+                "official_identifier": "gss:E05015121",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shipston South",
+                "official_identifier": "gss:E05015122",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southam East, Central & Stockton",
+                "official_identifier": "gss:E05015123",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southam North & Long Itchington",
+                "official_identifier": "gss:E05015124",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southam South",
+                "official_identifier": "gss:E05015125",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southam West",
+                "official_identifier": "gss:E05015126",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Avenue",
+                "official_identifier": "gss:E05015127",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Bishopton",
+                "official_identifier": "gss:E05015128",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Clopton",
+                "official_identifier": "gss:E05015129",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Guildhall & Bridgetown",
+                "official_identifier": "gss:E05015130",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Hathaway",
+                "official_identifier": "gss:E05015131",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Orchard Hill",
+                "official_identifier": "gss:E05015132",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Shottery",
+                "official_identifier": "gss:E05015133",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Tiddington",
+                "official_identifier": "gss:E05015134",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stratford Welcombe",
+                "official_identifier": "gss:E05015135",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Studley North",
+                "official_identifier": "gss:E05015136",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Studley South",
+                "official_identifier": "gss:E05015137",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tanworth-in-Arden",
+                "official_identifier": "gss:E05015138",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tredington",
+                "official_identifier": "gss:E05015139",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tysoe",
+                "official_identifier": "gss:E05015140",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Welford-on-Avon",
+                "official_identifier": "gss:E05015141",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wellesbourne East & Rural",
+                "official_identifier": "gss:E05015142",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wellesbourne North & Rural",
+                "official_identifier": "gss:E05015143",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wellesbourne South",
+                "official_identifier": "gss:E05015144",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wootton Wawen",
+                "official_identifier": "gss:E05015145",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Stratford-on-Avon (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Stratford-on-Avon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +257,11 @@
             "base_url": "https://democracy.stratford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.stratford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.stratford.gov.uk",
             "cms_type": "ModernGov"
         }

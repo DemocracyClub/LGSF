@@ -1,4 +1,214 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Ashley",
+                "official_identifier": "gss:E05010885",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Avonmouth & Lawrence Weston",
+                "official_identifier": "gss:E05010886",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bedminster",
+                "official_identifier": "gss:E05010887",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishopston & Ashley Down",
+                "official_identifier": "gss:E05010888",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bishopsworth",
+                "official_identifier": "gss:E05010889",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brislington East",
+                "official_identifier": "gss:E05010890",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brislington West",
+                "official_identifier": "gss:E05010891",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central",
+                "official_identifier": "gss:E05010892",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton",
+                "official_identifier": "gss:E05010893",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton Down",
+                "official_identifier": "gss:E05010894",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cotham",
+                "official_identifier": "gss:E05010895",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Easton",
+                "official_identifier": "gss:E05010896",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eastville",
+                "official_identifier": "gss:E05010897",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Filwood",
+                "official_identifier": "gss:E05010898",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Frome Vale",
+                "official_identifier": "gss:E05010899",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hartcliffe & Withywood",
+                "official_identifier": "gss:E05010900",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Henbury & Brentry",
+                "official_identifier": "gss:E05010901",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hengrove & Whitchurch Park",
+                "official_identifier": "gss:E05010902",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hillfields",
+                "official_identifier": "gss:E05010903",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Horfield",
+                "official_identifier": "gss:E05010904",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hotwells & Harbourside",
+                "official_identifier": "gss:E05010905",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Knowle",
+                "official_identifier": "gss:E05010906",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lawrence Hill",
+                "official_identifier": "gss:E05010907",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lockleaze",
+                "official_identifier": "gss:E05010908",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Redland",
+                "official_identifier": "gss:E05010909",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southmead",
+                "official_identifier": "gss:E05010913",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southville",
+                "official_identifier": "gss:E05010914",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St George Central",
+                "official_identifier": "gss:E05010910",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St George Troopers Hill",
+                "official_identifier": "gss:E05010911",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "St George West",
+                "official_identifier": "gss:E05010912",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stockwood",
+                "official_identifier": "gss:E05010915",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stoke Bishop",
+                "official_identifier": "gss:E05010916",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westbury-on-Trym & Henleaze",
+                "official_identifier": "gss:E05010917",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Windmill Hill",
+                "official_identifier": "gss:E05010918",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2016 Boundaries",
+        "start_date": "2016-04-13"
+    },
     "everyelectiion_data": {
         "common_name": "Bristol City Council",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +227,11 @@
             "base_url": "https://democracy.bristol.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.bristol.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.bristol.gov.uk",
             "cms_type": "ModernGov"
         }

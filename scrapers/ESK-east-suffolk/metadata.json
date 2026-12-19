@@ -1,4 +1,184 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aldeburgh & Leiston",
+                "official_identifier": "gss:E05015548",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beccles & Worlingham",
+                "official_identifier": "gss:E05012735",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bungay & Wainford",
+                "official_identifier": "gss:E05012736",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carlford & Fynn Valley",
+                "official_identifier": "gss:E05012737",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carlton & Whitton",
+                "official_identifier": "gss:E05012738",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carlton Colville",
+                "official_identifier": "gss:E05012739",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Deben",
+                "official_identifier": "gss:E05012740",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastern Felixstowe",
+                "official_identifier": "gss:E05012741",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Framlingham",
+                "official_identifier": "gss:E05012742",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gunton & St Margarets",
+                "official_identifier": "gss:E05012743",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halesworth & Blything",
+                "official_identifier": "gss:E05012744",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harbour & Normanston",
+                "official_identifier": "gss:E05012745",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kelsale & Yoxford",
+                "official_identifier": "gss:E05012746",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kesgrave",
+                "official_identifier": "gss:E05012747",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kessingland",
+                "official_identifier": "gss:E05012748",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kirkley & Pakefield",
+                "official_identifier": "gss:E05012749",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lothingland",
+                "official_identifier": "gss:E05012750",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Martlesham & Purdis Farm",
+                "official_identifier": "gss:E05015549",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Melton",
+                "official_identifier": "gss:E05015550",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Orwell & Villages",
+                "official_identifier": "gss:E05015551",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Oulton Broad",
+                "official_identifier": "gss:E05012754",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rendlesham & Orford",
+                "official_identifier": "gss:E05012755",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rushmere St Andrew",
+                "official_identifier": "gss:E05012756",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Saxmundham",
+                "official_identifier": "gss:E05015552",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southwold",
+                "official_identifier": "gss:E05012758",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Western Felixstowe",
+                "official_identifier": "gss:E05012759",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wickham Market",
+                "official_identifier": "gss:E05012760",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodbridge",
+                "official_identifier": "gss:E05015553",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wrentham, Wangford & Westleton",
+                "official_identifier": "gss:E05012762",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The East Suffolk (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Suffolk",
         "created": "2019-04-01T00:00:00Z",

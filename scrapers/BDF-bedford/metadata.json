@@ -1,4 +1,178 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Biddenham",
+                "official_identifier": "gss:E05014491",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brickhill",
+                "official_identifier": "gss:E05014492",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bromham",
+                "official_identifier": "gss:E05014493",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle & Newnham",
+                "official_identifier": "gss:E05014494",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cauldwell",
+                "official_identifier": "gss:E05014495",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clapham & Oakley",
+                "official_identifier": "gss:E05014496",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "De Parys",
+                "official_identifier": "gss:E05014497",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goldington",
+                "official_identifier": "gss:E05014498",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Barford",
+                "official_identifier": "gss:E05014499",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Denham",
+                "official_identifier": "gss:E05014500",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Greyfriars",
+                "official_identifier": "gss:E05014501",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harpur",
+                "official_identifier": "gss:E05014502",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harrold",
+                "official_identifier": "gss:E05014503",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kempston Central & East",
+                "official_identifier": "gss:E05014504",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kempston North",
+                "official_identifier": "gss:E05014505",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kempston South",
+                "official_identifier": "gss:E05014506",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kempston West",
+                "official_identifier": "gss:E05014507",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingsbrook",
+                "official_identifier": "gss:E05014508",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Putnoe",
+                "official_identifier": "gss:E05014509",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Queens Park",
+                "official_identifier": "gss:E05014510",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Renhold & Ravensden",
+                "official_identifier": "gss:E05014511",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Riseley",
+                "official_identifier": "gss:E05014512",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Riverfield",
+                "official_identifier": "gss:E05014513",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sharnbrook",
+                "official_identifier": "gss:E05014514",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shortstown",
+                "official_identifier": "gss:E05014515",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wixams & Wilstead",
+                "official_identifier": "gss:E05014516",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wootton & Kempston Rural",
+                "official_identifier": "gss:E05014517",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wyboston",
+                "official_identifier": "gss:E05014518",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Bedford (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Bedford Borough Council",
         "created": "2009-04-01T00:00:00Z",
@@ -17,11 +191,11 @@
             "base_url": "https://councillorsupport.bedford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://councillorsupport.bedford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://councillorsupport.bedford.gov.uk",
             "cms_type": "ModernGov"
         }

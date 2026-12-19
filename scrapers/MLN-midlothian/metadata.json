@@ -1,4 +1,46 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Bonnyrigg",
+                "official_identifier": "gss:S13003019",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dalkeith",
+                "official_identifier": "gss:S13003020",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Midlothian East",
+                "official_identifier": "gss:S13003022",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Midlothian South",
+                "official_identifier": "gss:S13003023",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Midlothian West",
+                "official_identifier": "gss:S13003021",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Penicuik",
+                "official_identifier": "gss:S13003018",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Midlothian (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Midlothian",
         "created": "1996-04-01T00:00:00Z",

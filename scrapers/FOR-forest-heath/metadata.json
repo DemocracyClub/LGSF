@@ -18,11 +18,11 @@
             "base_url": "https://democracy.westsuffolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.westsuffolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.westsuffolk.gov.uk",
             "cms_type": "ModernGov"
         }

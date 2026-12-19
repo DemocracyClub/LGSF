@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Chailey, Barcombe & Hamsey",
+                "official_identifier": "gss:E05011583",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ditchling & Westmeston",
+                "official_identifier": "gss:E05011584",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Saltdean & Telscombe Cliffs",
+                "official_identifier": "gss:E05011585",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingston",
+                "official_identifier": "gss:E05011586",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lewes Bridge",
+                "official_identifier": "gss:E05011587",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lewes Castle",
+                "official_identifier": "gss:E05011588",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lewes Priory",
+                "official_identifier": "gss:E05011589",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newhaven North",
+                "official_identifier": "gss:E05011590",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newhaven South",
+                "official_identifier": "gss:E05011591",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newick",
+                "official_identifier": "gss:E05011592",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ouse Valley & Ringmer",
+                "official_identifier": "gss:E05011593",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peacehaven East",
+                "official_identifier": "gss:E05011594",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peacehaven North",
+                "official_identifier": "gss:E05011595",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peacehaven West",
+                "official_identifier": "gss:E05011596",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Plumpton, Streat, East Chiltington & St John",
+                "official_identifier": "gss:E05011597",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seaford Central",
+                "official_identifier": "gss:E05011598",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seaford East",
+                "official_identifier": "gss:E05011599",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seaford North",
+                "official_identifier": "gss:E05011600",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seaford South",
+                "official_identifier": "gss:E05011601",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seaford West",
+                "official_identifier": "gss:E05011602",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wivelsfield",
+                "official_identifier": "gss:E05011603",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Lewes (Electoral Changes) Order 2016",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Lewes",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "http://democracy.lewes-eastbourne.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.lewes-eastbourne.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.lewes-eastbourne.gov.uk",
             "cms_type": "ModernGov"
         }

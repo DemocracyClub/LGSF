@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Badsey & Aldington",
+                "official_identifier": "gss:E05015439",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bengeworth",
+                "official_identifier": "gss:E05015440",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bowbrook",
+                "official_identifier": "gss:E05015441",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bredon",
+                "official_identifier": "gss:E05015442",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bredon Hill",
+                "official_identifier": "gss:E05015443",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bretforton & Offenham",
+                "official_identifier": "gss:E05015444",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadway, Sedgeberrow & Childswickham",
+                "official_identifier": "gss:E05015445",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dodderhill",
+                "official_identifier": "gss:E05015446",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Drakes Broughton, Norton & Whittington",
+                "official_identifier": "gss:E05015447",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Droitwich East",
+                "official_identifier": "gss:E05015448",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Droitwich South East",
+                "official_identifier": "gss:E05015449",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Droitwich South West",
+                "official_identifier": "gss:E05015450",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Droitwich West",
+                "official_identifier": "gss:E05015451",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eckington",
+                "official_identifier": "gss:E05015452",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Evesham North",
+                "official_identifier": "gss:E05015453",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Evesham South",
+                "official_identifier": "gss:E05015454",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fladbury",
+                "official_identifier": "gss:E05015455",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hampton",
+                "official_identifier": "gss:E05015456",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartlebury",
+                "official_identifier": "gss:E05015457",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harvington & Norton",
+                "official_identifier": "gss:E05015458",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Honeybourne, Pebworth & The Littletons",
+                "official_identifier": "gss:E05015459",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Inkberrow",
+                "official_identifier": "gss:E05015460",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Claines & Salwarpe",
+                "official_identifier": "gss:E05015461",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ombersley",
+                "official_identifier": "gss:E05015462",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pershore",
+                "official_identifier": "gss:E05015463",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pinvin",
+                "official_identifier": "gss:E05015464",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upton Snodsbury",
+                "official_identifier": "gss:E05015465",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Wychavon (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Wychavon",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://mgov.wychavon.gov.uk/modern.gov",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://mgov.wychavon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://mgov.wychavon.gov.uk",
             "cms_type": "ModernGov"
         }

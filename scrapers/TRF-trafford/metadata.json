@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Altrincham",
+                "official_identifier": "gss:E05015239",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ashton upon Mersey",
+                "official_identifier": "gss:E05015240",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bowdon",
+                "official_identifier": "gss:E05015241",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Broadheath",
+                "official_identifier": "gss:E05015242",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Brooklands",
+                "official_identifier": "gss:E05015243",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bucklow-St Martins",
+                "official_identifier": "gss:E05015244",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Davyhulme",
+                "official_identifier": "gss:E05015245",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Flixton",
+                "official_identifier": "gss:E05015246",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Gorse Hill & Cornbrook",
+                "official_identifier": "gss:E05015247",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hale",
+                "official_identifier": "gss:E05015248",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hale Barns & Timperley South",
+                "official_identifier": "gss:E05015249",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Longford",
+                "official_identifier": "gss:E05015250",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lostock & Barton",
+                "official_identifier": "gss:E05015251",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Manor",
+                "official_identifier": "gss:E05015252",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Old Trafford",
+                "official_identifier": "gss:E05015253",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sale Central",
+                "official_identifier": "gss:E05015254",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Sale Moor",
+                "official_identifier": "gss:E05015255",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stretford & Humphrey Park",
+                "official_identifier": "gss:E05015256",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Timperley Central",
+                "official_identifier": "gss:E05015257",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Timperley North",
+                "official_identifier": "gss:E05015258",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Urmston",
+                "official_identifier": "gss:E05015259",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Trafford (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Trafford",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://democratic.trafford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democratic.trafford.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democratic.trafford.gov.uk",
             "cms_type": "ModernGov"
         }

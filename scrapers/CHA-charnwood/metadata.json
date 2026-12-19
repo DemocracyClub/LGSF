@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Anstey",
+                "official_identifier": "gss:E05014666",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barrow upon Soar",
+                "official_identifier": "gss:E05014667",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Birstall East & Wanlip",
+                "official_identifier": "gss:E05014668",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Birstall West",
+                "official_identifier": "gss:E05014669",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dishley, Hathern & Thorpe Acre",
+                "official_identifier": "gss:E05014670",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forest Bradgate",
+                "official_identifier": "gss:E05014671",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough Ashby",
+                "official_identifier": "gss:E05014672",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough East",
+                "official_identifier": "gss:E05014673",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough Nanpantan",
+                "official_identifier": "gss:E05014674",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough Outwoods & Shelthorpe",
+                "official_identifier": "gss:E05014675",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough Southfields",
+                "official_identifier": "gss:E05014676",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough Storer",
+                "official_identifier": "gss:E05014677",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loughborough Woodthorpe",
+                "official_identifier": "gss:E05014678",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mountsorrel",
+                "official_identifier": "gss:E05014679",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Quorn & Mountsorrel Castle",
+                "official_identifier": "gss:E05014680",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rothley Brook",
+                "official_identifier": "gss:E05014681",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shepshed East",
+                "official_identifier": "gss:E05014682",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Shepshed West",
+                "official_identifier": "gss:E05014683",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sileby & Seagrave",
+                "official_identifier": "gss:E05014684",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "South Charnwood",
+                "official_identifier": "gss:E05014685",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Syston",
+                "official_identifier": "gss:E05014686",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Wolds",
+                "official_identifier": "gss:E05014687",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Thurmaston",
+                "official_identifier": "gss:E05014688",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wreake Valley",
+                "official_identifier": "gss:E05014689",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Charnwood (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Charnwood",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://charnwood.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://charnwood.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://charnwood.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

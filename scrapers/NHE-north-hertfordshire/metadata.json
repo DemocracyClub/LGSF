@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Arbury",
+                "official_identifier": "gss:E05015754",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Baldock East",
+                "official_identifier": "gss:E05015755",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Baldock West",
+                "official_identifier": "gss:E05015756",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cadwell",
+                "official_identifier": "gss:E05015757",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Codicote & Kimpton",
+                "official_identifier": "gss:E05015758",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ermine",
+                "official_identifier": "gss:E05015759",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Graveley, St Ippolyts & Wymondley",
+                "official_identifier": "gss:E05015760",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Ashby",
+                "official_identifier": "gss:E05015761",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hitchin Bearton",
+                "official_identifier": "gss:E05015762",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hitchin Highbury",
+                "official_identifier": "gss:E05015763",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hitchin Oughton",
+                "official_identifier": "gss:E05015764",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hitchin Priory",
+                "official_identifier": "gss:E05015765",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hitchin Walsworth",
+                "official_identifier": "gss:E05015766",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hitchwood",
+                "official_identifier": "gss:E05015767",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Knebworth",
+                "official_identifier": "gss:E05015768",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Letchworth Grange",
+                "official_identifier": "gss:E05015769",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Letchworth Norton",
+                "official_identifier": "gss:E05015770",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Letchworth South East",
+                "official_identifier": "gss:E05015771",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Letchworth South West",
+                "official_identifier": "gss:E05015772",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Letchworth Wilbury",
+                "official_identifier": "gss:E05015773",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Offa",
+                "official_identifier": "gss:E05015774",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Royston Heath",
+                "official_identifier": "gss:E05015775",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Royston Meridian",
+                "official_identifier": "gss:E05015776",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Royston Palace",
+                "official_identifier": "gss:E05015777",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Weston & Sandon",
+                "official_identifier": "gss:E05015778",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The North Hertfordshire (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "North Hertfordshire",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "https://democracy.north-herts.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.north-herts.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.north-herts.gov.uk",
             "cms_type": "ModernGov"
         }

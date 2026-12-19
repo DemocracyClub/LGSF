@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Avenue",
+                "official_identifier": "gss:E05011525",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Beverley & Newland",
+                "official_identifier": "gss:E05011526",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Boothferry",
+                "official_identifier": "gss:E05011527",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bricknell",
+                "official_identifier": "gss:E05011528",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central",
+                "official_identifier": "gss:E05011529",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Derringham",
+                "official_identifier": "gss:E05011530",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Drypool",
+                "official_identifier": "gss:E05011531",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Holderness",
+                "official_identifier": "gss:E05011532",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ings",
+                "official_identifier": "gss:E05011533",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingswood",
+                "official_identifier": "gss:E05011534",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Longhill & Bilton Grange",
+                "official_identifier": "gss:E05011535",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marfleet",
+                "official_identifier": "gss:E05011536",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newington & Gipsyville",
+                "official_identifier": "gss:E05011537",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Carr",
+                "official_identifier": "gss:E05011538",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Orchard Park",
+                "official_identifier": "gss:E05011539",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pickering",
+                "official_identifier": "gss:E05011540",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Southcoates",
+                "official_identifier": "gss:E05011542",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Andrew's & Docklands",
+                "official_identifier": "gss:E05011541",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sutton",
+                "official_identifier": "gss:E05011543",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "University",
+                "official_identifier": "gss:E05011544",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Carr",
+                "official_identifier": "gss:E05011545",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Kingston upon Hull (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Kingston upon Hull",
         "created": "1996-04-01T00:00:00Z",

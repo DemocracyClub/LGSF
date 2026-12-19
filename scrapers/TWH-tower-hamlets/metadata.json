@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Bethnal Green East",
+                "official_identifier": "gss:E05009317",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bethnal Green West",
+                "official_identifier": "gss:E05009331",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Blackwall & Cubitt Town",
+                "official_identifier": "gss:E05009318",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bow East",
+                "official_identifier": "gss:E05009319",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bow West",
+                "official_identifier": "gss:E05009320",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bromley North",
+                "official_identifier": "gss:E05009321",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bromley South",
+                "official_identifier": "gss:E05009322",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Canary Wharf",
+                "official_identifier": "gss:E05009323",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Island Gardens",
+                "official_identifier": "gss:E05009324",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lansbury",
+                "official_identifier": "gss:E05009325",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Limehouse",
+                "official_identifier": "gss:E05009326",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Mile End",
+                "official_identifier": "gss:E05009327",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Poplar",
+                "official_identifier": "gss:E05009328",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Shadwell",
+                "official_identifier": "gss:E05009332",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Spitalfields & Banglatown",
+                "official_identifier": "gss:E05009333",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Dunstan's",
+                "official_identifier": "gss:E05009329",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "St Katharine's & Wapping",
+                "official_identifier": "gss:E05009330",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Stepney Green",
+                "official_identifier": "gss:E05009334",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Weavers",
+                "official_identifier": "gss:E05009335",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Whitechapel",
+                "official_identifier": "gss:E05009336",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2021 Borough Ward Name Changes",
+        "start_date": "2021-11-18"
+    },
     "everyelectiion_data": {
         "common_name": "London Borough of Tower Hamlets",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "https://democracy.towerhamlets.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.towerhamlets.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.towerhamlets.gov.uk",
             "cms_type": "ModernGov"
         }

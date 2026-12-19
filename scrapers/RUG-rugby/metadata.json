@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Admirals and Cawston",
+                "official_identifier": "gss:E05010758",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Benn",
+                "official_identifier": "gss:E05008974",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bilton",
+                "official_identifier": "gss:E05008975",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clifton, Newton and Churchover",
+                "official_identifier": "gss:E05008976",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coton and Boughton",
+                "official_identifier": "gss:E05008977",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dunsmore",
+                "official_identifier": "gss:E05010759",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastlands",
+                "official_identifier": "gss:E05008986",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hillmorton",
+                "official_identifier": "gss:E05008979",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leam Valley",
+                "official_identifier": "gss:E05008980",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "New Bilton",
+                "official_identifier": "gss:E05008981",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newbold and Brownsover",
+                "official_identifier": "gss:E05008982",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Paddox",
+                "official_identifier": "gss:E05008983",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Revel and Binley Woods",
+                "official_identifier": "gss:E05008984",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rokeby and Overslade",
+                "official_identifier": "gss:E05008985",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wolston and the Lawfords",
+                "official_identifier": "gss:E05010760",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wolvey and Shilton",
+                "official_identifier": "gss:E05008988",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Rugby",
         "created": "1974-04-01T00:00:00Z",

@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Backworth & Holystone",
+                "official_identifier": "gss:E05015865",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Battle Hill",
+                "official_identifier": "gss:E05015866",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Camperdown",
+                "official_identifier": "gss:E05015867",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Chirton & Percy Main",
+                "official_identifier": "gss:E05015868",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Cullercoats & Whitley Bay South",
+                "official_identifier": "gss:E05015869",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Forest Hall",
+                "official_identifier": "gss:E05015870",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Howdon",
+                "official_identifier": "gss:E05015871",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Killingworth",
+                "official_identifier": "gss:E05015872",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Longbenton & Benton",
+                "official_identifier": "gss:E05015873",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Monkseaton",
+                "official_identifier": "gss:E05015874",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "New York & Murton",
+                "official_identifier": "gss:E05015875",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "North Shields",
+                "official_identifier": "gss:E05015876",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Preston with Preston Grange",
+                "official_identifier": "gss:E05015877",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shiremoor",
+                "official_identifier": "gss:E05015878",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05015879",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tynemouth",
+                "official_identifier": "gss:E05015880",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wallsend Central",
+                "official_identifier": "gss:E05015881",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wallsend North",
+                "official_identifier": "gss:E05015882",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Weetslade",
+                "official_identifier": "gss:E05015883",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Whitley Bay North",
+                "official_identifier": "gss:E05015884",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The North Tyneside (Electoral Changes) Order 2024",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "North Tyneside Council",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://democracy.northtyneside.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.northtyneside.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.northtyneside.gov.uk",
             "cms_type": "ModernGov"
         }

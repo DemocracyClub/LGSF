@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Chalk",
+                "official_identifier": "gss:E05014912",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coldharbour & Perry Street",
+                "official_identifier": "gss:E05014913",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Denton",
+                "official_identifier": "gss:E05014914",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Higham & Shorne",
+                "official_identifier": "gss:E05014915",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Istead Rise, Cobham & Luddesdown",
+                "official_identifier": "gss:E05014916",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Meopham North",
+                "official_identifier": "gss:E05014917",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Meopham South & Vigo",
+                "official_identifier": "gss:E05014918",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Northfleet & Springhead",
+                "official_identifier": "gss:E05014919",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Painters Ash",
+                "official_identifier": "gss:E05014920",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pelham",
+                "official_identifier": "gss:E05014921",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Riverview Park",
+                "official_identifier": "gss:E05014922",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rosherville",
+                "official_identifier": "gss:E05014923",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Singlewell",
+                "official_identifier": "gss:E05014924",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Town",
+                "official_identifier": "gss:E05014925",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westcourt",
+                "official_identifier": "gss:E05014926",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitehill & Windmill Hill",
+                "official_identifier": "gss:E05014927",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Woodlands",
+                "official_identifier": "gss:E05014928",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Gravesham (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Gravesham",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://democracy.gravesham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.gravesham.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.gravesham.gov.uk",
             "cms_type": "ModernGov"
         }

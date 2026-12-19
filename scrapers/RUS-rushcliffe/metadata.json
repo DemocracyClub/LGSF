@@ -1,4 +1,154 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05014965",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bingham North",
+                "official_identifier": "gss:E05014966",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bingham South",
+                "official_identifier": "gss:E05014967",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bunny",
+                "official_identifier": "gss:E05014968",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Compton Acres",
+                "official_identifier": "gss:E05014969",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cotgrave",
+                "official_identifier": "gss:E05014970",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cranmer",
+                "official_identifier": "gss:E05014971",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cropwell",
+                "official_identifier": "gss:E05014972",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Bridgford",
+                "official_identifier": "gss:E05014973",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Edwalton",
+                "official_identifier": "gss:E05014974",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gamston",
+                "official_identifier": "gss:E05014975",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gotham",
+                "official_identifier": "gss:E05014976",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Keyworth & Wolds",
+                "official_identifier": "gss:E05014977",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lady Bay",
+                "official_identifier": "gss:E05014978",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leake",
+                "official_identifier": "gss:E05014979",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lutterell",
+                "official_identifier": "gss:E05014980",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Musters",
+                "official_identifier": "gss:E05014981",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Nevile & Langar",
+                "official_identifier": "gss:E05014982",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Newton",
+                "official_identifier": "gss:E05014983",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Radcliffe on Trent",
+                "official_identifier": "gss:E05014984",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ruddington",
+                "official_identifier": "gss:E05014985",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Soar Valley",
+                "official_identifier": "gss:E05014986",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tollerton",
+                "official_identifier": "gss:E05014987",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trent Bridge",
+                "official_identifier": "gss:E05014988",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Rushcliffe (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Rushcliffe",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +167,11 @@
             "base_url": "https://democracy.rushcliffe.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.rushcliffe.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.rushcliffe.gov.uk",
             "cms_type": "ModernGov"
         }

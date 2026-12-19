@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Chichester Central",
+                "official_identifier": "gss:E05011666",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chichester East",
+                "official_identifier": "gss:E05011667",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chichester North",
+                "official_identifier": "gss:E05011668",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chichester South",
+                "official_identifier": "gss:E05011669",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Chichester West",
+                "official_identifier": "gss:E05011670",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Easebourne",
+                "official_identifier": "gss:E05011671",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fernhurst",
+                "official_identifier": "gss:E05011672",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fittleworth",
+                "official_identifier": "gss:E05011673",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Goodwood",
+                "official_identifier": "gss:E05011674",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harbour Villages",
+                "official_identifier": "gss:E05011675",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harting",
+                "official_identifier": "gss:E05011676",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lavant",
+                "official_identifier": "gss:E05011677",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Loxwood",
+                "official_identifier": "gss:E05011678",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Midhurst",
+                "official_identifier": "gss:E05011679",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Mundham & Tangmere",
+                "official_identifier": "gss:E05011680",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Petworth",
+                "official_identifier": "gss:E05011681",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Selsey South",
+                "official_identifier": "gss:E05011682",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sidlesham with Selsey North",
+                "official_identifier": "gss:E05011683",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southbourne",
+                "official_identifier": "gss:E05011684",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Witterings",
+                "official_identifier": "gss:E05011685",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westbourne",
+                "official_identifier": "gss:E05011686",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Chichester (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Chichester",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "http://chichester.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://chichester.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://chichester.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

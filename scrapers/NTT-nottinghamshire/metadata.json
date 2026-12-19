@@ -1,4 +1,346 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Arnold North",
+                "official_identifier": "gss:E58001166",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Arnold South",
+                "official_identifier": "gss:E58001167",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashfields",
+                "official_identifier": "gss:E58001168",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Balderton",
+                "official_identifier": "gss:E58001169",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Beeston Central & Rylands",
+                "official_identifier": "gss:E58001170",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bingham East",
+                "official_identifier": "gss:E58001171",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bingham West",
+                "official_identifier": "gss:E58001172",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blidworth",
+                "official_identifier": "gss:E58001173",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blyth & Harworth",
+                "official_identifier": "gss:E58001174",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bramcote & Beeston North",
+                "official_identifier": "gss:E58001979",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Calverton",
+                "official_identifier": "gss:E58001176",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Carlton East",
+                "official_identifier": "gss:E58001177",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Carlton West",
+                "official_identifier": "gss:E58001178",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Collingham",
+                "official_identifier": "gss:E58001179",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cotgrave",
+                "official_identifier": "gss:E58001180",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Eastwood",
+                "official_identifier": "gss:E58001181",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Farndon & Trent",
+                "official_identifier": "gss:E58001182",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Greasley & Brinsley",
+                "official_identifier": "gss:E58001980",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hucknall North",
+                "official_identifier": "gss:E58001184",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hucknall South",
+                "official_identifier": "gss:E58001185",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hucknall West",
+                "official_identifier": "gss:E58001186",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Keyworth",
+                "official_identifier": "gss:E58001187",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kirkby North",
+                "official_identifier": "gss:E58001188",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Kirkby South",
+                "official_identifier": "gss:E58001189",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leake & Ruddington",
+                "official_identifier": "gss:E58001190",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Mansfield East",
+                "official_identifier": "gss:E58001191",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Mansfield North",
+                "official_identifier": "gss:E58001192",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Mansfield South",
+                "official_identifier": "gss:E58001193",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Mansfield West",
+                "official_identifier": "gss:E58001194",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Misterton",
+                "official_identifier": "gss:E58001195",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Muskham & Farnsfield",
+                "official_identifier": "gss:E58001196",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newark East",
+                "official_identifier": "gss:E58001197",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newark West",
+                "official_identifier": "gss:E58001198",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Newstead",
+                "official_identifier": "gss:E58001199",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nuthall & Kimberley",
+                "official_identifier": "gss:E58001981",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ollerton",
+                "official_identifier": "gss:E58001201",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Radcliffe on Trent",
+                "official_identifier": "gss:E58001202",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Retford East",
+                "official_identifier": "gss:E58001203",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Retford West",
+                "official_identifier": "gss:E58001204",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Selston",
+                "official_identifier": "gss:E58001205",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sherwood Forest",
+                "official_identifier": "gss:E58001206",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Southwell",
+                "official_identifier": "gss:E58001207",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stapleford & Broxtowe Central",
+                "official_identifier": "gss:E58001982",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Sutton Central & East",
+                "official_identifier": "gss:E58001209",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sutton North",
+                "official_identifier": "gss:E58001210",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sutton West",
+                "official_identifier": "gss:E58001211",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Toton, Chilwell & Attenborough",
+                "official_identifier": "gss:E58001212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "CED",
+                "name": "Tuxford",
+                "official_identifier": "gss:E58001213",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warsop",
+                "official_identifier": "gss:E58001214",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Bridgford North",
+                "official_identifier": "gss:E58001215",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Bridgford South",
+                "official_identifier": "gss:E58001216",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Bridgford West",
+                "official_identifier": "gss:E58001217",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worksop East",
+                "official_identifier": "gss:E58001218",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worksop North",
+                "official_identifier": "gss:E58001219",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worksop South",
+                "official_identifier": "gss:E58001220",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worksop West",
+                "official_identifier": "gss:E58001221",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Broxtowe (Electoral Changes) Order 2023",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "Nottinghamshire",
         "created": "1998-04-01T00:00:00Z",

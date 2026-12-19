@@ -1,4 +1,178 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Adamsdown",
+                "official_identifier": "gss:W05001270",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Butetown",
+                "official_identifier": "gss:W05001271",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Caerau",
+                "official_identifier": "gss:W05001272",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Canton",
+                "official_identifier": "gss:W05001273",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cathays",
+                "official_identifier": "gss:W05001274",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cyncoed",
+                "official_identifier": "gss:W05001275",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Ely",
+                "official_identifier": "gss:W05001276",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Fairwater",
+                "official_identifier": "gss:W05001277",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gabalfa",
+                "official_identifier": "gss:W05001278",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Grangetown",
+                "official_identifier": "gss:W05001279",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Heath",
+                "official_identifier": "gss:W05001280",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Lisvane and Thornhill",
+                "official_identifier": "gss:W05001281",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandaff",
+                "official_identifier": "gss:W05001282",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llandaff North",
+                "official_identifier": "gss:W05001283",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanishen",
+                "official_identifier": "gss:W05001284",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Llanrumney",
+                "official_identifier": "gss:W05001285",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pentwyn",
+                "official_identifier": "gss:W05001286",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pentyrch and St Fagans",
+                "official_identifier": "gss:W05001287",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Penylan",
+                "official_identifier": "gss:W05001288",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Plasnewydd",
+                "official_identifier": "gss:W05001289",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontprennau and Old St Mellons",
+                "official_identifier": "gss:W05001290",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Radyr",
+                "official_identifier": "gss:W05001291",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhiwbina",
+                "official_identifier": "gss:W05001292",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Riverside",
+                "official_identifier": "gss:W05001293",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rumney",
+                "official_identifier": "gss:W05001294",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Splott",
+                "official_identifier": "gss:W05001295",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trowbridge",
+                "official_identifier": "gss:W05001296",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Whitchurch and Tongwynlais",
+                "official_identifier": "gss:W05001297",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The City and County of Cardiff (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Cardiff",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +191,11 @@
             "base_url": "http://cardiff.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cardiff.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cardiff.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

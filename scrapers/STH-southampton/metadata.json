@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Banister & Polygon",
+                "official_identifier": "gss:E05015490",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bargate",
+                "official_identifier": "gss:E05015491",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bassett",
+                "official_identifier": "gss:E05015492",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bevois",
+                "official_identifier": "gss:E05015493",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bitterne Park",
+                "official_identifier": "gss:E05015494",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Coxford",
+                "official_identifier": "gss:E05015495",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Freemantle",
+                "official_identifier": "gss:E05015496",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harefield",
+                "official_identifier": "gss:E05015497",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Millbrook",
+                "official_identifier": "gss:E05015498",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Peartree",
+                "official_identifier": "gss:E05015499",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portswood",
+                "official_identifier": "gss:E05015500",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Redbridge",
+                "official_identifier": "gss:E05015501",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shirley",
+                "official_identifier": "gss:E05015502",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sholing",
+                "official_identifier": "gss:E05015503",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Swaythling",
+                "official_identifier": "gss:E05015504",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thornhill",
+                "official_identifier": "gss:E05015505",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woolston",
+                "official_identifier": "gss:E05015506",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Southampton (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Southampton",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +125,11 @@
             "base_url": "https://www.southampton.gov.uk/moderngov",
             "cms_type": "Custom HTML"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://www.southampton.gov.uk/modernGov",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://www.southampton.gov.uk/modernGov",
             "cms_type": "ModernGov"
         }

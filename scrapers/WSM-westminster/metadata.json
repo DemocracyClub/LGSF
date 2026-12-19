@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Abbey Road",
+                "official_identifier": "gss:E05013792",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bayswater",
+                "official_identifier": "gss:E05013793",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Church Street",
+                "official_identifier": "gss:E05013794",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Harrow Road",
+                "official_identifier": "gss:E05013795",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Hyde Park",
+                "official_identifier": "gss:E05013796",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Knightsbridge & Belgravia",
+                "official_identifier": "gss:E05013797",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Lancaster Gate",
+                "official_identifier": "gss:E05013798",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Little Venice",
+                "official_identifier": "gss:E05013799",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Maida Vale",
+                "official_identifier": "gss:E05013800",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Marylebone",
+                "official_identifier": "gss:E05013801",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Pimlico North",
+                "official_identifier": "gss:E05013802",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Pimlico South",
+                "official_identifier": "gss:E05013803",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Queen's Park",
+                "official_identifier": "gss:E05013804",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Regent's Park",
+                "official_identifier": "gss:E05013805",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "St James's",
+                "official_identifier": "gss:E05013806",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Vincent Square",
+                "official_identifier": "gss:E05013807",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West End",
+                "official_identifier": "gss:E05013808",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Westbourne",
+                "official_identifier": "gss:E05013809",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The City of Westminster (Electoral Changes) Order 2020",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Westminster",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "http://committees.westminster.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committees.westminster.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committees.westminster.gov.uk",
             "cms_type": "ModernGov"
         }

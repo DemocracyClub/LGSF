@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Ballymena",
+                "official_identifier": "gss:N10000801",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Bannside",
+                "official_identifier": "gss:N10000802",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Braid",
+                "official_identifier": "gss:N10000803",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Carrick Castle",
+                "official_identifier": "gss:N10000804",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Coast Road",
+                "official_identifier": "gss:N10000805",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Knockagh",
+                "official_identifier": "gss:N10000806",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Larne Lough",
+                "official_identifier": "gss:N10000807",
+                "seats_total": 5
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Mid and East Antrim",
         "created": "2015-04-01T00:00:00Z",

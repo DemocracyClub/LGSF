@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Aboyne, Upper Deeside and Donside",
+                "official_identifier": "gss:S13002862",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Banchory and Mid Deeside",
+                "official_identifier": "gss:S13002863",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Banff and District",
+                "official_identifier": "gss:S13002848",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central Buchan",
+                "official_identifier": "gss:S13002851",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Garioch",
+                "official_identifier": "gss:S13002859",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ellon and District",
+                "official_identifier": "gss:S13002856",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fraserburgh and District",
+                "official_identifier": "gss:S13002850",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Huntly, Strathbogie and Howe of Alford",
+                "official_identifier": "gss:S13002861",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Inverurie and District",
+                "official_identifier": "gss:S13002858",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mearns",
+                "official_identifier": "gss:S13002866",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mid Formartine",
+                "official_identifier": "gss:S13002855",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Kincardine",
+                "official_identifier": "gss:S13002864",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Peterhead North and Rattray",
+                "official_identifier": "gss:S13002852",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Peterhead South and Cruden",
+                "official_identifier": "gss:S13002853",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stonehaven and Lower Deeside",
+                "official_identifier": "gss:S13002865",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Troup",
+                "official_identifier": "gss:S13002849",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Turriff and District",
+                "official_identifier": "gss:S13002854",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Garioch",
+                "official_identifier": "gss:S13002857",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westhill and District",
+                "official_identifier": "gss:S13002860",
+                "seats_total": 4
+            }
+        ],
+        "short_title": "The Aberdeenshire (Electoral Arrangements) Order 2016",
+        "start_date": "2017-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Aberdeenshire",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "https://aberdeenshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://aberdeenshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://aberdeenshire.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

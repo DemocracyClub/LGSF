@@ -1,4 +1,280 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Blacon",
+                "official_identifier": "gss:E05012209",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central & Grange",
+                "official_identifier": "gss:E05012210",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chester City & the Garden Quarter",
+                "official_identifier": "gss:E05012211",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Christleton & Huntington",
+                "official_identifier": "gss:E05012212",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Davenham, Moulton & Kingsmead",
+                "official_identifier": "gss:E05012213",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Farndon",
+                "official_identifier": "gss:E05012214",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Frodsham",
+                "official_identifier": "gss:E05012215",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gowy Rural",
+                "official_identifier": "gss:E05012216",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Great Boughton",
+                "official_identifier": "gss:E05012217",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Handbridge Park",
+                "official_identifier": "gss:E05012218",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hartford & Greenbank",
+                "official_identifier": "gss:E05012219",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Helsby",
+                "official_identifier": "gss:E05012220",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lache",
+                "official_identifier": "gss:E05012221",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ledsham & Manor",
+                "official_identifier": "gss:E05012222",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Little Neston",
+                "official_identifier": "gss:E05012223",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Malpas",
+                "official_identifier": "gss:E05012224",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marbury",
+                "official_identifier": "gss:E05012225",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Neston",
+                "official_identifier": "gss:E05012226",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Netherpool",
+                "official_identifier": "gss:E05012227",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Newton & Hoole",
+                "official_identifier": "gss:E05012228",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northwich Leftwich",
+                "official_identifier": "gss:E05012229",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northwich Winnington & Castle",
+                "official_identifier": "gss:E05012230",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Northwich Witton",
+                "official_identifier": "gss:E05012231",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Parkgate",
+                "official_identifier": "gss:E05012232",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rudheath",
+                "official_identifier": "gss:E05012233",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sandstone",
+                "official_identifier": "gss:E05012234",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saughall & Mollington",
+                "official_identifier": "gss:E05012235",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shakerley",
+                "official_identifier": "gss:E05012236",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Strawberry",
+                "official_identifier": "gss:E05012237",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sutton Villages",
+                "official_identifier": "gss:E05012238",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tarporley",
+                "official_identifier": "gss:E05012239",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tarvin & Kelsall",
+                "official_identifier": "gss:E05012240",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tattenhall",
+                "official_identifier": "gss:E05012241",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upton",
+                "official_identifier": "gss:E05012242",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weaver & Cuddington",
+                "official_identifier": "gss:E05012243",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westminster",
+                "official_identifier": "gss:E05012244",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitby Groves",
+                "official_identifier": "gss:E05012245",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Whitby Park",
+                "official_identifier": "gss:E05012246",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Willaston & Thornton",
+                "official_identifier": "gss:E05012247",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winsford Dene",
+                "official_identifier": "gss:E05012248",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winsford Gravel",
+                "official_identifier": "gss:E05012249",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winsford Over & Verdin",
+                "official_identifier": "gss:E05012250",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winsford Swanlow",
+                "official_identifier": "gss:E05012251",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winsford Wharton",
+                "official_identifier": "gss:E05012252",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wolverham",
+                "official_identifier": "gss:E05012253",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Cheshire West and Chester (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Cheshire West and Chester",
         "created": "2009-04-01T00:00:00Z",
@@ -17,11 +293,11 @@
             "base_url": "http://cmttpublic.cheshirewestandchester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cmttpublic.cheshirewestandchester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cmttpublic.cheshirewestandchester.gov.uk",
             "cms_type": "ModernGov"
         }

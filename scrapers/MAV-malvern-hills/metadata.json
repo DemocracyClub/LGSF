@@ -1,4 +1,118 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alfrick, Leigh & Rushwick",
+                "official_identifier": "gss:E05015380",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Baldwin",
+                "official_identifier": "gss:E05015381",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Barnards Green",
+                "official_identifier": "gss:E05015382",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Broadheath",
+                "official_identifier": "gss:E05015383",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castlemorton, Welland & Wells",
+                "official_identifier": "gss:E05015384",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Great Malvern",
+                "official_identifier": "gss:E05015385",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hallow & Holt",
+                "official_identifier": "gss:E05015386",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kempsey",
+                "official_identifier": "gss:E05015387",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lindridge",
+                "official_identifier": "gss:E05015388",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Link",
+                "official_identifier": "gss:E05015389",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Longdon",
+                "official_identifier": "gss:E05015390",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Martley",
+                "official_identifier": "gss:E05015391",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pickersleigh",
+                "official_identifier": "gss:E05015392",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Powick & the Hanleys",
+                "official_identifier": "gss:E05015393",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tenbury",
+                "official_identifier": "gss:E05015394",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upper Howsell",
+                "official_identifier": "gss:E05015395",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upton & Ripple",
+                "official_identifier": "gss:E05015396",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "West",
+                "official_identifier": "gss:E05015397",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Malvern Hills (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Malvern Hills",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +131,11 @@
             "base_url": "http://moderngov.malvernhills.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.malvernhills.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.malvernhills.gov.uk",
             "cms_type": "ModernGov"
         }

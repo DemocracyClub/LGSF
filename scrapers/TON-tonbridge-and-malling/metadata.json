@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aylesford North & North Downs",
+                "official_identifier": "gss:E05015035",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Aylesford South & Ditton",
+                "official_identifier": "gss:E05015036",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Birling, Leybourne & Ryarsh",
+                "official_identifier": "gss:E05015037",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Borough Green & Platt",
+                "official_identifier": "gss:E05015038",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bourne",
+                "official_identifier": "gss:E05015039",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cage Green & Angel",
+                "official_identifier": "gss:E05015040",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Malling, West Malling & Offham",
+                "official_identifier": "gss:E05015042",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East and West Peckham, Mereworth & Wateringbury",
+                "official_identifier": "gss:E05015041",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Higham",
+                "official_identifier": "gss:E05015043",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hildenborough",
+                "official_identifier": "gss:E05015044",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Judd",
+                "official_identifier": "gss:E05015045",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kings Hill",
+                "official_identifier": "gss:E05015046",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Larkfield",
+                "official_identifier": "gss:E05015047",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Pilgrims with Ightham",
+                "official_identifier": "gss:E05015048",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Snodland East & Ham Hill",
+                "official_identifier": "gss:E05015049",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Snodland West & Holborough Lakes",
+                "official_identifier": "gss:E05015050",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trench",
+                "official_identifier": "gss:E05015051",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Vauxhall",
+                "official_identifier": "gss:E05015052",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walderslade",
+                "official_identifier": "gss:E05015053",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Tonbridge and Malling (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Tonbridge and Malling",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "https://democracy.tmbc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.tmbc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.tmbc.gov.uk",
             "cms_type": "ModernGov"
         }

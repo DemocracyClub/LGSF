@@ -1,4 +1,202 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bacton",
+                "official_identifier": "gss:E05011834",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beeston Regis & The Runtons",
+                "official_identifier": "gss:E05011835",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Briston",
+                "official_identifier": "gss:E05011836",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Coastal",
+                "official_identifier": "gss:E05011837",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cromer Town",
+                "official_identifier": "gss:E05011838",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Erpingham",
+                "official_identifier": "gss:E05011839",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gresham",
+                "official_identifier": "gss:E05011840",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Happisburgh",
+                "official_identifier": "gss:E05011841",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hickling",
+                "official_identifier": "gss:E05011842",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holt",
+                "official_identifier": "gss:E05011843",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hoveton & Tunstead",
+                "official_identifier": "gss:E05011844",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lancaster North",
+                "official_identifier": "gss:E05011845",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Lancaster South",
+                "official_identifier": "gss:E05011846",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mundesley",
+                "official_identifier": "gss:E05011847",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Walsham East",
+                "official_identifier": "gss:E05011848",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Walsham Market Cross",
+                "official_identifier": "gss:E05011849",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "North Walsham West",
+                "official_identifier": "gss:E05011850",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Poppyland",
+                "official_identifier": "gss:E05011851",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Priory",
+                "official_identifier": "gss:E05011852",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Roughton",
+                "official_identifier": "gss:E05011853",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sheringham North",
+                "official_identifier": "gss:E05011855",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sheringham South",
+                "official_identifier": "gss:E05011856",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Benet's",
+                "official_identifier": "gss:E05011854",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stalham",
+                "official_identifier": "gss:E05011857",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stibbard",
+                "official_identifier": "gss:E05011858",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stody",
+                "official_identifier": "gss:E05011859",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Suffield Park",
+                "official_identifier": "gss:E05011860",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "The Raynhams",
+                "official_identifier": "gss:E05011861",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Trunch",
+                "official_identifier": "gss:E05011862",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Walsingham",
+                "official_identifier": "gss:E05011863",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wells with Holkham",
+                "official_identifier": "gss:E05011864",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worstead",
+                "official_identifier": "gss:E05011865",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The North Norfolk (Electoral Changes) Order 2017",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "North Norfolk",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +215,11 @@
             "base_url": "https://modgov.north-norfolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://modgov.north-norfolk.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://modgov.north-norfolk.gov.uk",
             "cms_type": "ModernGov"
         }

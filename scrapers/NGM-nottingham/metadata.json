@@ -1,4 +1,130 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Aspley",
+                "official_identifier": "gss:E05012270",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Basford",
+                "official_identifier": "gss:E05012271",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Berridge",
+                "official_identifier": "gss:E05012272",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bestwood",
+                "official_identifier": "gss:E05012273",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bilborough",
+                "official_identifier": "gss:E05012274",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bulwell",
+                "official_identifier": "gss:E05012275",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bulwell Forest",
+                "official_identifier": "gss:E05012276",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle",
+                "official_identifier": "gss:E05012277",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton East",
+                "official_identifier": "gss:E05012278",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton West",
+                "official_identifier": "gss:E05012279",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dales",
+                "official_identifier": "gss:E05012280",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hyson Green & Arboretum",
+                "official_identifier": "gss:E05012281",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Leen Valley",
+                "official_identifier": "gss:E05012282",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lenton & Wollaton East",
+                "official_identifier": "gss:E05012283",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mapperley",
+                "official_identifier": "gss:E05012284",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Meadows",
+                "official_identifier": "gss:E05012285",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Radford",
+                "official_identifier": "gss:E05012286",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sherwood",
+                "official_identifier": "gss:E05012288",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St. Ann's",
+                "official_identifier": "gss:E05012287",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wollaton West",
+                "official_identifier": "gss:E05012289",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Nottingham (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Nottingham",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +143,11 @@
             "base_url": "http://committee.nottinghamcity.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://committee.nottinghamcity.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://committee.nottinghamcity.gov.uk",
             "cms_type": "ModernGov"
         }

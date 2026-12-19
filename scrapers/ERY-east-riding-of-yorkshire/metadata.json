@@ -1,4 +1,167 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Beverley Rural",
+                "official_identifier": "gss:E05001687",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bridlington Central and Old Town",
+                "official_identifier": "gss:E05001688",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bridlington North",
+                "official_identifier": "gss:E05001689",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bridlington South",
+                "official_identifier": "gss:E05001690",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cottingham North",
+                "official_identifier": "gss:E05001691",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cottingham South",
+                "official_identifier": "gss:E05001692",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dale",
+                "official_identifier": "gss:E05001693",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Driffield and Rural",
+                "official_identifier": "gss:E05001694",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Wolds and Coastal",
+                "official_identifier": "gss:E05001695",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goole North",
+                "official_identifier": "gss:E05001696",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goole South",
+                "official_identifier": "gss:E05001697",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hessle",
+                "official_identifier": "gss:E05001698",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Howden",
+                "official_identifier": "gss:E05001699",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Howdenshire",
+                "official_identifier": "gss:E05001700",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mid Holderness",
+                "official_identifier": "gss:E05001701",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Minster and Woodmansey",
+                "official_identifier": "gss:E05001702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Holderness",
+                "official_identifier": "gss:E05001703",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Pocklington Provincial",
+                "official_identifier": "gss:E05015474",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Snaith, Airmyn, Rawcliffe and Marshland",
+                "official_identifier": "gss:E05001706",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "South East Holderness",
+                "official_identifier": "gss:E05001707",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "South Hunsley",
+                "official_identifier": "gss:E05001708",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "South West Holderness",
+                "official_identifier": "gss:E05001709",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05001705",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tranby",
+                "official_identifier": "gss:E05001710",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Willerby and Kirk Ella",
+                "official_identifier": "gss:E05001711",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wolds Weighton",
+                "official_identifier": "gss:E05015475",
+                "seats_total": 3
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The East Riding of Yorkshire (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "East Riding of Yorkshire",
         "created": "1996-04-01T00:00:00Z",

@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Baffins",
+                "official_identifier": "gss:E05002441",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Central Southsea",
+                "official_identifier": "gss:E05002442",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Charles Dickens",
+                "official_identifier": "gss:E05002443",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Copnor",
+                "official_identifier": "gss:E05002444",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cosham",
+                "official_identifier": "gss:E05002445",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Drayton and Farlington",
+                "official_identifier": "gss:E05002446",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eastney and Craneswater",
+                "official_identifier": "gss:E05002447",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fratton",
+                "official_identifier": "gss:E05002448",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hilsea",
+                "official_identifier": "gss:E05002449",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Milton",
+                "official_identifier": "gss:E05002450",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nelson",
+                "official_identifier": "gss:E05002451",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Paulsgrove",
+                "official_identifier": "gss:E05002452",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Jude",
+                "official_identifier": "gss:E05002453",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Thomas",
+                "official_identifier": "gss:E05002454",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Portsmouth",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "http://democracy.portsmouth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.portsmouth.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.portsmouth.gov.uk",
             "cms_type": "ModernGov"
         }

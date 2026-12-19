@@ -1,4 +1,94 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Buckingham",
+                "official_identifier": "gss:E05007562",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Churchill",
+                "official_identifier": "gss:E05007563",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cokeham",
+                "official_identifier": "gss:E05007564",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eastbrook",
+                "official_identifier": "gss:E05007565",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hillside",
+                "official_identifier": "gss:E05007566",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manor",
+                "official_identifier": "gss:E05007567",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Marine",
+                "official_identifier": "gss:E05007568",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mash Barn",
+                "official_identifier": "gss:E05007569",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Peverel",
+                "official_identifier": "gss:E05007570",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southlands",
+                "official_identifier": "gss:E05007573",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Southwick Green",
+                "official_identifier": "gss:E05007574",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Mary's",
+                "official_identifier": "gss:E05007571",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Nicolas",
+                "official_identifier": "gss:E05007572",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Widewater",
+                "official_identifier": "gss:E05007575",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Adur",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +107,11 @@
             "base_url": "https://democracy.adur-worthing.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.adur-worthing.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.adur-worthing.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Abram",
+                "official_identifier": "gss:E05014989",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ashton-in-Makerfield South",
+                "official_identifier": "gss:E05014990",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Aspull, New Springs & Whelley",
+                "official_identifier": "gss:E05014991",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Astley",
+                "official_identifier": "gss:E05014992",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Atherton North",
+                "official_identifier": "gss:E05014993",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Atherton South & Lilford",
+                "official_identifier": "gss:E05014994",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Bryn with Ashton-in-Makerfield North",
+                "official_identifier": "gss:E05014995",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Douglas",
+                "official_identifier": "gss:E05014996",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Golborne & Lowton West",
+                "official_identifier": "gss:E05014997",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hindley",
+                "official_identifier": "gss:E05014998",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hindley Green",
+                "official_identifier": "gss:E05014999",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ince",
+                "official_identifier": "gss:E05015000",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Leigh Central & Higher Folds",
+                "official_identifier": "gss:E05015001",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Leigh South",
+                "official_identifier": "gss:E05015002",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Leigh West",
+                "official_identifier": "gss:E05015003",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Lowton East",
+                "official_identifier": "gss:E05015004",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Orrell",
+                "official_identifier": "gss:E05015005",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Pemberton",
+                "official_identifier": "gss:E05015006",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Shevington with Lower Ground & Moor",
+                "official_identifier": "gss:E05015007",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Standish with Langtree",
+                "official_identifier": "gss:E05015008",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Tyldesley & Mosley Common",
+                "official_identifier": "gss:E05015009",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wigan Central",
+                "official_identifier": "gss:E05015010",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Wigan West",
+                "official_identifier": "gss:E05015011",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Winstanley",
+                "official_identifier": "gss:E05015012",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Worsley Mesnes",
+                "official_identifier": "gss:E05015013",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Wigan (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Wigan",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "http://democracy.wigan.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://democracy.wigan.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://democracy.wigan.gov.uk",
             "cms_type": "ModernGov"
         }

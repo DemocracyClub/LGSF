@@ -1,4 +1,172 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alton",
+                "official_identifier": "gss:E05007039",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bagnall and Stanley",
+                "official_identifier": "gss:E05007040",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Biddulph East",
+                "official_identifier": "gss:E05007041",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Biddulph Moor",
+                "official_identifier": "gss:E05007042",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Biddulph North",
+                "official_identifier": "gss:E05007043",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Biddulph South",
+                "official_identifier": "gss:E05007044",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Biddulph West",
+                "official_identifier": "gss:E05007045",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brown Edge and Endon",
+                "official_identifier": "gss:E05007046",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Caverswall",
+                "official_identifier": "gss:E05007047",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cellarhead",
+                "official_identifier": "gss:E05007048",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheadle North East",
+                "official_identifier": "gss:E05007049",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheadle South East",
+                "official_identifier": "gss:E05007050",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheadle West",
+                "official_identifier": "gss:E05007051",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Checkley",
+                "official_identifier": "gss:E05007052",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cheddleton",
+                "official_identifier": "gss:E05007053",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Churnet",
+                "official_identifier": "gss:E05007054",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dane",
+                "official_identifier": "gss:E05007055",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Forsbrook",
+                "official_identifier": "gss:E05007056",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hamps Valley",
+                "official_identifier": "gss:E05007057",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Horton",
+                "official_identifier": "gss:E05007058",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ipstones",
+                "official_identifier": "gss:E05007059",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leek East",
+                "official_identifier": "gss:E05007060",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leek North",
+                "official_identifier": "gss:E05007061",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leek South",
+                "official_identifier": "gss:E05007062",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leek West",
+                "official_identifier": "gss:E05007063",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Manifold",
+                "official_identifier": "gss:E05007064",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Werrington",
+                "official_identifier": "gss:E05007065",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Staffordshire Moorlands",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +185,11 @@
             "base_url": "https://democracy.staffsmoorlands.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.staffsmoorlands.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.staffsmoorlands.gov.uk",
             "cms_type": "ModernGov"
         }

@@ -1,4 +1,64 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Ardrossan",
+                "official_identifier": "gss:S13003145",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Arran",
+                "official_identifier": "gss:S13003146",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Garnock Valley",
+                "official_identifier": "gss:S13003147",
+                "seats_total": 5
+            },
+            {
+                "division_type": "UTW",
+                "name": "Irvine East",
+                "official_identifier": "gss:S13003033",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Irvine South",
+                "official_identifier": "gss:S13003041",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Irvine West",
+                "official_identifier": "gss:S13003032",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kilwinning",
+                "official_identifier": "gss:S13003034",
+                "seats_total": 4
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Coast",
+                "official_identifier": "gss:S13003148",
+                "seats_total": 5
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saltcoats and Stevenston",
+                "official_identifier": "gss:S13003149",
+                "seats_total": 5
+            }
+        ],
+        "short_title": "The North Ayrshire (Electoral Arrangements) Regulations 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "North Ayrshire",
         "created": "1996-04-01T00:00:00Z",

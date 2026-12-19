@@ -1,4 +1,112 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bishop's Tachbrook",
+                "official_identifier": "gss:E05012615",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Budbrooke",
+                "official_identifier": "gss:E05012616",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cubbington & Leek Wootton",
+                "official_identifier": "gss:E05012617",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kenilworth Abbey & Arden",
+                "official_identifier": "gss:E05012618",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kenilworth Park Hill",
+                "official_identifier": "gss:E05012619",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kenilworth St John's",
+                "official_identifier": "gss:E05012620",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leamington Brunswick",
+                "official_identifier": "gss:E05012621",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leamington Clarendon",
+                "official_identifier": "gss:E05012622",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leamington Lillington",
+                "official_identifier": "gss:E05012623",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leamington Milverton",
+                "official_identifier": "gss:E05012624",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leamington Willes",
+                "official_identifier": "gss:E05012625",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Radford Semele",
+                "official_identifier": "gss:E05012626",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warwick All Saints & Woodloes",
+                "official_identifier": "gss:E05012627",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warwick Aylesford",
+                "official_identifier": "gss:E05012628",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warwick Myton & Heathcote",
+                "official_identifier": "gss:E05012629",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Warwick Saltisford",
+                "official_identifier": "gss:E05012630",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitnash",
+                "official_identifier": "gss:E05012631",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Warwick (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Warwick",
         "created": "1974-04-01T00:00:00Z",

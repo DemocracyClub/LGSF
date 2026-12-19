@@ -1,4 +1,220 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abington & Phippsville",
+                "official_identifier": "gss:E05015976",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Billing",
+                "official_identifier": "gss:E05015977",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blackthorn & Rectory Farm",
+                "official_identifier": "gss:E05015978",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brackley",
+                "official_identifier": "gss:E05015979",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Braunston & Crick",
+                "official_identifier": "gss:E05015980",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brixworth",
+                "official_identifier": "gss:E05015981",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Campion",
+                "official_identifier": "gss:E05015982",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle",
+                "official_identifier": "gss:E05015983",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cogenhoe & The Houghtons",
+                "official_identifier": "gss:E05015984",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dallington Spencer",
+                "official_identifier": "gss:E05015985",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Daventry North East",
+                "official_identifier": "gss:E05015986",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Daventry North West",
+                "official_identifier": "gss:E05015987",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Daventry South",
+                "official_identifier": "gss:E05015988",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Deanshanger & Paulerspury",
+                "official_identifier": "gss:E05015989",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Duston",
+                "official_identifier": "gss:E05015990",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Far Cotton, Delapre & Briar Hill",
+                "official_identifier": "gss:E05015991",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hackleton & Roade",
+                "official_identifier": "gss:E05015992",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Headlands",
+                "official_identifier": "gss:E05015993",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hunsbury",
+                "official_identifier": "gss:E05015994",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingsley & Semilong",
+                "official_identifier": "gss:E05015995",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingsthorpe North",
+                "official_identifier": "gss:E05015996",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kingsthorpe South",
+                "official_identifier": "gss:E05015997",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Long Buckby",
+                "official_identifier": "gss:E05015998",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Middleton Cheney",
+                "official_identifier": "gss:E05015999",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Moulton",
+                "official_identifier": "gss:E05016000",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Naseby",
+                "official_identifier": "gss:E05016001",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Nene Valley",
+                "official_identifier": "gss:E05016002",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Parklands",
+                "official_identifier": "gss:E05016003",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rural North East",
+                "official_identifier": "gss:E05016004",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rural South Northamptonshire",
+                "official_identifier": "gss:E05016005",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Talavera",
+                "official_identifier": "gss:E05016006",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Towcester",
+                "official_identifier": "gss:E05016007",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upton",
+                "official_identifier": "gss:E05016008",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Weston Favell & Abington Vale",
+                "official_identifier": "gss:E05016009",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Woodford & Weedon",
+                "official_identifier": "gss:E05016010",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The West Northamptonshire (Electoral Changes) Order 2024",
+        "start_date": "2025-05-01"
+    },
     "everyelectiion_data": {
         "common_name": "West Northamptonshire",
         "created": "2020-05-07T00:00:00Z",
@@ -17,11 +233,11 @@
             "base_url": "https://westnorthants.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://westnorthants.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://westnorthants.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

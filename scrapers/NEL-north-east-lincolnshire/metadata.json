@@ -1,4 +1,100 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Croft Baker",
+                "official_identifier": "gss:E05001713",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "East Marsh",
+                "official_identifier": "gss:E05001714",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Freshney",
+                "official_identifier": "gss:E05001715",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Haverstoe",
+                "official_identifier": "gss:E05001716",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Heneage",
+                "official_identifier": "gss:E05001717",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Humberston and New Waltham",
+                "official_identifier": "gss:E05001718",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Immingham",
+                "official_identifier": "gss:E05001719",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Park",
+                "official_identifier": "gss:E05001720",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Scartho",
+                "official_identifier": "gss:E05001721",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sidney Sussex",
+                "official_identifier": "gss:E05001722",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "South",
+                "official_identifier": "gss:E05001723",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Waltham",
+                "official_identifier": "gss:E05001724",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Marsh",
+                "official_identifier": "gss:E05001725",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wolds",
+                "official_identifier": "gss:E05001726",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yarborough",
+                "official_identifier": "gss:E05001727",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "North East Lincolnshire",
         "created": "1996-04-01T00:00:00Z",

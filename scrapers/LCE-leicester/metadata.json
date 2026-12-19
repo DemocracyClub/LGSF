@@ -1,4 +1,136 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Abbey",
+                "official_identifier": "gss:E05010458",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Aylestone",
+                "official_identifier": "gss:E05010459",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Beaumont Leys",
+                "official_identifier": "gss:E05010460",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Belgrave",
+                "official_identifier": "gss:E05010461",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Braunstone Park & Rowley Fields",
+                "official_identifier": "gss:E05010462",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle",
+                "official_identifier": "gss:E05010463",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Evington",
+                "official_identifier": "gss:E05010464",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eyres Monsell",
+                "official_identifier": "gss:E05010465",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Fosse",
+                "official_identifier": "gss:E05010466",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Humberstone & Hamilton",
+                "official_identifier": "gss:E05010467",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Knighton",
+                "official_identifier": "gss:E05010468",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "North Evington",
+                "official_identifier": "gss:E05010469",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rushey Mead",
+                "official_identifier": "gss:E05010470",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Saffron",
+                "official_identifier": "gss:E05010471",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Spinney Hills",
+                "official_identifier": "gss:E05010472",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stoneygate",
+                "official_identifier": "gss:E05010473",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thurncourt",
+                "official_identifier": "gss:E05010474",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Troon",
+                "official_identifier": "gss:E05010475",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westcotes",
+                "official_identifier": "gss:E05010476",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Western",
+                "official_identifier": "gss:E05010477",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wycliffe",
+                "official_identifier": "gss:E05010478",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "2015 Boundaries",
+        "start_date": "2015-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Leicester City Council",
         "created": "1997-04-01T00:00:00Z",
@@ -17,11 +149,11 @@
             "base_url": "https://cabinet.leicester.gov.uk/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cabinet.leicester.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cabinet.leicester.gov.uk",
             "cms_type": "ModernGov"
         }

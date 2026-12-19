@@ -1,4 +1,52 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LGE",
+                "name": "Armagh",
+                "official_identifier": "gss:N10000201",
+                "seats_total": 6
+            },
+            {
+                "division_type": "LGE",
+                "name": "Banbridge",
+                "official_identifier": "gss:N10000202",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Craigavon",
+                "official_identifier": "gss:N10000203",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Cusher",
+                "official_identifier": "gss:N10000204",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Lagan River",
+                "official_identifier": "gss:N10000205",
+                "seats_total": 5
+            },
+            {
+                "division_type": "LGE",
+                "name": "Lurgan",
+                "official_identifier": "gss:N10000206",
+                "seats_total": 7
+            },
+            {
+                "division_type": "LGE",
+                "name": "Portadown",
+                "official_identifier": "gss:N10000207",
+                "seats_total": 6
+            }
+        ],
+        "short_title": "The District Electoral Areas (Northern Ireland) Order 2014",
+        "start_date": "2014-05-22"
+    },
     "everyelectiion_data": {
         "common_name": "Armagh City, Banbridge and Craigavon",
         "created": "2015-04-01T00:00:00Z",

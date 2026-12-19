@@ -1,4 +1,514 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Acle",
+                "official_identifier": "NFK:acle",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Attleborough",
+                "official_identifier": "NFK:attleborough",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Aylsham",
+                "official_identifier": "NFK:aylsham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Blofield & Brundall",
+                "official_identifier": "NFK:blofield-and-brundall",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bowthorpe",
+                "official_identifier": "NFK:bowthorpe",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Breydon",
+                "official_identifier": "NFK:breydon",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Catton Grove",
+                "official_identifier": "NFK:catton-grove",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Clenchwarton & King's Lynn South",
+                "official_identifier": "NFK:clenchwarton-and-kings-lynn-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Coltishall & Spixworth",
+                "official_identifier": "NFK:coltishall-and-spixworth",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Costessey",
+                "official_identifier": "NFK:costessey",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Crome",
+                "official_identifier": "NFK:crome",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cromer",
+                "official_identifier": "NFK:cromer",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dereham North & Scarning",
+                "official_identifier": "NFK:dereham-north-and-scarning",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dereham South",
+                "official_identifier": "NFK:dereham-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dersingham",
+                "official_identifier": "NFK:dersingham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Diss & Roydon",
+                "official_identifier": "NFK:diss-and-roydon",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Docking",
+                "official_identifier": "NFK:docking",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Downham Market",
+                "official_identifier": "NFK:downham-market",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Drayton & Horsford",
+                "official_identifier": "NFK:drayton-and-horsford",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "East Depwade",
+                "official_identifier": "NFK:east-depwade",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Eaton",
+                "official_identifier": "NFK:eaton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Elmham & Mattishall",
+                "official_identifier": "NFK:elmham-and-mattishall",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Erpingham",
+                "official_identifier": "NFK:erpingham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Fakenham & The Raynhams",
+                "official_identifier": "NFK:fakenham-and-the-raynhams",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Feltwell",
+                "official_identifier": "NFK:feltwell",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Forehoe",
+                "official_identifier": "NFK:forehoe",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Freebridge Lynn",
+                "official_identifier": "NFK:freebridge-lynn",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gaywood North & Central",
+                "official_identifier": "NFK:gaywood-north-and-central",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gaywood South",
+                "official_identifier": "NFK:gaywood-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Gorleston",
+                "official_identifier": "NFK:gorleston",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Guiltcross",
+                "official_identifier": "NFK:guiltcross",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hellesdon",
+                "official_identifier": "NFK:hellesdon",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Henstead",
+                "official_identifier": "NFK:henstead",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hethersett",
+                "official_identifier": "NFK:hethersett",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hingham",
+                "official_identifier": "NFK:hingham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Holt",
+                "official_identifier": "NFK:holt",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hoveton",
+                "official_identifier": "NFK:hoveton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "King's Lynn North & Central",
+                "official_identifier": "NFK:kings-lynn-north-and-central",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lakenham",
+                "official_identifier": "NFK:lakenham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Launditch",
+                "official_identifier": "NFK:launditch",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Loddon",
+                "official_identifier": "NFK:loddon",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Long Stratton",
+                "official_identifier": "NFK:long-stratton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lothingland",
+                "official_identifier": "NFK:lothingland",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Magdalen",
+                "official_identifier": "NFK:magdalen",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mancroft",
+                "official_identifier": "NFK:mancroft",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Marshland North",
+                "official_identifier": "NFK:marshland-north",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Marshland South",
+                "official_identifier": "NFK:marshland-south",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Mile Cross",
+                "official_identifier": "NFK:mile-cross",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nar & Wissey Valleys",
+                "official_identifier": "NFK:nar-and-wissey-valleys",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nelson",
+                "official_identifier": "NFK:nelson",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Caister & Ormesby",
+                "official_identifier": "NFK:north-caister-and-ormesby",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Coast",
+                "official_identifier": "NFK:north-coast",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Walsham East",
+                "official_identifier": "NFK:north-walsham-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "North Walsham West & Mundesley",
+                "official_identifier": "NFK:north-walsham-west-and-mundesley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Old Catton",
+                "official_identifier": "NFK:old-catton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Reepham",
+                "official_identifier": "NFK:reepham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sewell",
+                "official_identifier": "NFK:sewell",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sheringham",
+                "official_identifier": "NFK:sheringham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "South Caister & Bure",
+                "official_identifier": "NFK:south-caister-and-bure",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sprowston",
+                "official_identifier": "NFK:sprowston",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stalham",
+                "official_identifier": "NFK:stalham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Swaffham",
+                "official_identifier": "NFK:swaffham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Taverham",
+                "official_identifier": "NFK:taverham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Brecks",
+                "official_identifier": "NFK:the-brecks",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Fleggs",
+                "official_identifier": "NFK:the-fleggs",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thetford East",
+                "official_identifier": "NFK:thetford-east",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thetford West",
+                "official_identifier": "NFK:thetford-west",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thorpe Hamlet",
+                "official_identifier": "NFK:thorpe-hamlet",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Thorpe St Andrew",
+                "official_identifier": "NFK:thorpe-st-andrew",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Town Close",
+                "official_identifier": "NFK:town-close",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "University",
+                "official_identifier": "NFK:university",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Watlington & The Fens",
+                "official_identifier": "NFK:watlington-and-the-fens",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Watton",
+                "official_identifier": "NFK:watton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Waveney Valley",
+                "official_identifier": "NFK:waveney-valley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wells",
+                "official_identifier": "NFK:wells",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wensum",
+                "official_identifier": "NFK:wensum",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Depwade",
+                "official_identifier": "NFK:west-depwade",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woodside",
+                "official_identifier": "NFK:woodside",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wroxham",
+                "official_identifier": "NFK:wroxham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Wymondham",
+                "official_identifier": "NFK:wymondham",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Yare & Necton",
+                "official_identifier": "NFK:yare-and-necton",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Yare Valley",
+                "official_identifier": "NFK:yare-valley",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Yarmouth Nelson & Southtown",
+                "official_identifier": "NFK:yarmouth-nelson-and-southtown",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Yarmouth North & Central",
+                "official_identifier": "NFK:yarmouth-north-and-central",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Norfolk (Electoral Changes) Order 2021",
+        "start_date": "2026-05-07"
+    },
     "everyelectiion_data": {
         "common_name": "Norfolk",
         "created": "1974-04-01T00:00:00Z",

@@ -1,4 +1,287 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Aspatria",
+                "official_identifier": "gss:E05014171",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Belah",
+                "official_identifier": "gss:E05014172",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Belle Vue",
+                "official_identifier": "gss:E05014173",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Botcherby",
+                "official_identifier": "gss:E05014174",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bothel and Wharrels",
+                "official_identifier": "gss:E05014175",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Brampton",
+                "official_identifier": "gss:E05014176",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bransty",
+                "official_identifier": "gss:E05014177",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Castle",
+                "official_identifier": "gss:E05014178",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cleator Moor East and Frizington",
+                "official_identifier": "gss:E05014179",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cleator Moor West",
+                "official_identifier": "gss:E05014180",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cockermouth North",
+                "official_identifier": "gss:E05014181",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cockermouth South",
+                "official_identifier": "gss:E05014182",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Corby and Hayton",
+                "official_identifier": "gss:E05014183",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Currock",
+                "official_identifier": "gss:E05014184",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dalston and Burgh",
+                "official_identifier": "gss:E05014185",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dearham and Broughton",
+                "official_identifier": "gss:E05014186",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Denton Holme",
+                "official_identifier": "gss:E05014187",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Egremont",
+                "official_identifier": "gss:E05014188",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Egremont North and St Bees",
+                "official_identifier": "gss:E05014189",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gosforth",
+                "official_identifier": "gss:E05014190",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harraby North",
+                "official_identifier": "gss:E05014191",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harraby South",
+                "official_identifier": "gss:E05014192",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Harrington",
+                "official_identifier": "gss:E05014193",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hillcrest and Hensingham",
+                "official_identifier": "gss:E05014194",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Houghton and Irthington",
+                "official_identifier": "gss:E05014195",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Howgate",
+                "official_identifier": "gss:E05014196",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Kells and Sandwith",
+                "official_identifier": "gss:E05014197",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Keswick",
+                "official_identifier": "gss:E05014198",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Longtown",
+                "official_identifier": "gss:E05014199",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Maryport North",
+                "official_identifier": "gss:E05014200",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Maryport South",
+                "official_identifier": "gss:E05014201",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Millom",
+                "official_identifier": "gss:E05014202",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Millom Without",
+                "official_identifier": "gss:E05014203",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Mirehouse",
+                "official_identifier": "gss:E05014204",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Morton",
+                "official_identifier": "gss:E05014205",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Moss Bay and Moorclose",
+                "official_identifier": "gss:E05014206",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Seaton",
+                "official_identifier": "gss:E05014209",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Solway Coast",
+                "official_identifier": "gss:E05014210",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "St John's and Great Clifton",
+                "official_identifier": "gss:E05014207",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Michael's",
+                "official_identifier": "gss:E05014208",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stanwix Urban",
+                "official_identifier": "gss:E05014211",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Thursby",
+                "official_identifier": "gss:E05014212",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upperby",
+                "official_identifier": "gss:E05014213",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wetheral",
+                "official_identifier": "gss:E05014214",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wigton",
+                "official_identifier": "gss:E05014215",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yewdale",
+                "official_identifier": "gss:E05014216",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-05-05",
+        "short_title": "The Cumbria (Structural Changes) Order 2022",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Cumberland",
         "created": "2022-03-22T11:52:54.407518Z",
@@ -17,11 +300,11 @@
             "base_url": "https://cumberland.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cumberland.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cumberland.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

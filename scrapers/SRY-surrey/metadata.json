@@ -1,4 +1,497 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "CED",
+                "name": "Addlestone",
+                "official_identifier": "gss:E58001460",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ash",
+                "official_identifier": "gss:E58001461",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashford",
+                "official_identifier": "gss:E58001462",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ashtead",
+                "official_identifier": "gss:E58001463",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bagshot, Windlesham and Chobham",
+                "official_identifier": "gss:E58001464",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Banstead, Woodmansterne and Chipstead",
+                "official_identifier": "gss:E58001465",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Bookham and Fetcham West",
+                "official_identifier": "gss:E58001466",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Camberley East",
+                "official_identifier": "gss:E58001467",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Camberley West",
+                "official_identifier": "gss:E58001468",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Caterham Hill",
+                "official_identifier": "gss:E58001469",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Caterham Valley",
+                "official_identifier": "gss:E58001470",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Chertsey",
+                "official_identifier": "gss:E58001471",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cobham",
+                "official_identifier": "gss:E58001472",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Cranleigh and Ewhurst",
+                "official_identifier": "gss:E58001473",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dorking Hills",
+                "official_identifier": "gss:E58001474",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dorking Rural",
+                "official_identifier": "gss:E58001475",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Dorking South and the Holmwoods",
+                "official_identifier": "gss:E58001476",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Earlswood and Reigate South",
+                "official_identifier": "gss:E58001477",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "East Molesey and Esher",
+                "official_identifier": "gss:E58001478",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Egham",
+                "official_identifier": "gss:E58001479",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Englefield Green",
+                "official_identifier": "gss:E58001480",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Epsom Town and Downs",
+                "official_identifier": "gss:E58001481",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Epsom West",
+                "official_identifier": "gss:E58001482",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ewell",
+                "official_identifier": "gss:E58001484",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Ewell Court, Auriol and Cuddington",
+                "official_identifier": "gss:E58001483",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Farnham Central",
+                "official_identifier": "gss:E58001485",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Farnham North",
+                "official_identifier": "gss:E58001486",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Farnham South",
+                "official_identifier": "gss:E58001487",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Foxhills, Thorpe and Virginia Water",
+                "official_identifier": "gss:E58001488",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Frimley Green and Mytchett",
+                "official_identifier": "gss:E58001489",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Godalming North",
+                "official_identifier": "gss:E58001490",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Godalming South, Milford and Witley",
+                "official_identifier": "gss:E58001491",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Godstone",
+                "official_identifier": "gss:E58001492",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Goldsworth East and Horsell Village",
+                "official_identifier": "gss:E58001493",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Guildford East",
+                "official_identifier": "gss:E58001494",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Guildford North",
+                "official_identifier": "gss:E58001495",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Guildford South East",
+                "official_identifier": "gss:E58001496",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Guildford South West",
+                "official_identifier": "gss:E58001497",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Guildford West",
+                "official_identifier": "gss:E58001498",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Haslemere",
+                "official_identifier": "gss:E58001499",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Heatherside and Parkside",
+                "official_identifier": "gss:E58001500",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hersham",
+                "official_identifier": "gss:E58001501",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Hinchley Wood, Claygate and Oxshott",
+                "official_identifier": "gss:E58001502",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horley East",
+                "official_identifier": "gss:E58001503",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horley West, Salfords and Sidlow",
+                "official_identifier": "gss:E58001504",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Horsleys",
+                "official_identifier": "gss:E58001505",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Knaphill and Goldsworth West",
+                "official_identifier": "gss:E58001506",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Laleham and Shepperton",
+                "official_identifier": "gss:E58001507",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Leatherhead and Fetcham East",
+                "official_identifier": "gss:E58001508",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lightwater, West End and Bisley",
+                "official_identifier": "gss:E58001509",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lingfield",
+                "official_identifier": "gss:E58001511",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Lower Sunbury and Halliford",
+                "official_identifier": "gss:E58001512",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Merstham and Banstead South",
+                "official_identifier": "gss:E58001513",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Nork and Tattenhams",
+                "official_identifier": "gss:E58001514",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Oxted",
+                "official_identifier": "gss:E58001515",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Redhill East",
+                "official_identifier": "gss:E58001516",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Redhill West and Meadvale",
+                "official_identifier": "gss:E58001517",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Reigate",
+                "official_identifier": "gss:E58001518",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shalford",
+                "official_identifier": "gss:E58001519",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Shere",
+                "official_identifier": "gss:E58001520",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Staines",
+                "official_identifier": "gss:E58001521",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Staines South and Ashford West",
+                "official_identifier": "gss:E58001522",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Stanwell and Stanwell Moor",
+                "official_identifier": "gss:E58001523",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Sunbury Common and Ashford Common",
+                "official_identifier": "gss:E58001524",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Tadworth, Walton and Kingswood",
+                "official_identifier": "gss:E58001525",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Byfleets",
+                "official_identifier": "gss:E58001526",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "The Dittons",
+                "official_identifier": "gss:E58001527",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Walton",
+                "official_identifier": "gss:E58001528",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Walton South and Oatlands",
+                "official_identifier": "gss:E58001529",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Warlingham",
+                "official_identifier": "gss:E58001530",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Waverley Eastern Villages",
+                "official_identifier": "gss:E58001531",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Waverley Western Villages",
+                "official_identifier": "gss:E58001532",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Ewell",
+                "official_identifier": "gss:E58001533",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "West Molesey",
+                "official_identifier": "gss:E58001534",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Weybridge",
+                "official_identifier": "gss:E58001535",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woking North",
+                "official_identifier": "gss:E58001536",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woking South",
+                "official_identifier": "gss:E58001538",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woking South East",
+                "official_identifier": "gss:E58001537",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woking South West",
+                "official_identifier": "gss:E58001539",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Woodham and New Haw",
+                "official_identifier": "gss:E58001540",
+                "seats_total": 1
+            },
+            {
+                "division_type": "CED",
+                "name": "Worplesdon",
+                "official_identifier": "gss:E58001541",
+                "seats_total": 1
+            }
+        ],
+        "end_date": "2027-03-31",
+        "short_title": "2013 Boundaries",
+        "start_date": "2013-05-20"
+    },
     "everyelectiion_data": {
         "common_name": "Surrey",
         "created": "1974-04-01T00:00:00Z",
@@ -19,11 +512,11 @@
             "base_url": "https://mycouncil.surreycc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://mycouncil.surreycc.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://mycouncil.surreycc.gov.uk",
             "cms_type": "ModernGov"
         }

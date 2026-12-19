@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Barton with Watcombe",
+                "official_identifier": "gss:E05012254",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Churston with Galmpton",
+                "official_identifier": "gss:E05012255",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Clifton with Maidenway",
+                "official_identifier": "gss:E05012256",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cockington with Chelston",
+                "official_identifier": "gss:E05012257",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Collaton St Mary",
+                "official_identifier": "gss:E05012258",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ellacombe",
+                "official_identifier": "gss:E05012259",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Furzeham with Summercombe",
+                "official_identifier": "gss:E05012260",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Goodrington with Roselands",
+                "official_identifier": "gss:E05012261",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "King's Ash",
+                "official_identifier": "gss:E05012262",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Preston",
+                "official_identifier": "gss:E05012263",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Roundham with Hyde",
+                "official_identifier": "gss:E05012264",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shiphay",
+                "official_identifier": "gss:E05012267",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Marychurch",
+                "official_identifier": "gss:E05012265",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Peter's with St Mary's",
+                "official_identifier": "gss:E05012266",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Tormohun",
+                "official_identifier": "gss:E05012268",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wellswood",
+                "official_identifier": "gss:E05012269",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Torbay (Electoral Changes) Order 2018",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Torbay Council",
         "created": "1998-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://www.torbay.gov.uk/DemocraticServices/",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "http://www.torbay.gov.uk/DemocraticServices",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "http://www.torbay.gov.uk/DemocraticServices",
             "cms_type": "ModernGov"
         }

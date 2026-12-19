@@ -1,4 +1,244 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Aylesford & East Stour",
+                "official_identifier": "gss:E05011743",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Beaver",
+                "official_identifier": "gss:E05011744",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Biddenden",
+                "official_identifier": "gss:E05011745",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bircholt",
+                "official_identifier": "gss:E05011746",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bockhanger",
+                "official_identifier": "gss:E05011747",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bybrook",
+                "official_identifier": "gss:E05011748",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Charing",
+                "official_identifier": "gss:E05011749",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Conningbrook & Little Burton Farm",
+                "official_identifier": "gss:E05011750",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Downs North",
+                "official_identifier": "gss:E05011751",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Downs West",
+                "official_identifier": "gss:E05015478",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Furley",
+                "official_identifier": "gss:E05011753",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Goat Lees",
+                "official_identifier": "gss:E05015479",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Godinton",
+                "official_identifier": "gss:E05011755",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Highfield",
+                "official_identifier": "gss:E05011756",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Isle of Oxney",
+                "official_identifier": "gss:E05011757",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kennington",
+                "official_identifier": "gss:E05011758",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kingsnorth Village & Bridgefield",
+                "official_identifier": "gss:E05011759",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Mersham, Sevington South with Finberry",
+                "official_identifier": "gss:E05011760",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Norman",
+                "official_identifier": "gss:E05011761",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park Farm North",
+                "official_identifier": "gss:E05011762",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Park Farm South",
+                "official_identifier": "gss:E05011763",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Repton",
+                "official_identifier": "gss:E05011764",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rolvenden & Tenterden West",
+                "official_identifier": "gss:E05011765",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Roman",
+                "official_identifier": "gss:E05011766",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Saxon Shore",
+                "official_identifier": "gss:E05011767",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Singleton East",
+                "official_identifier": "gss:E05011768",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Singleton West",
+                "official_identifier": "gss:E05011769",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stanhope",
+                "official_identifier": "gss:E05011770",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tenterden North",
+                "official_identifier": "gss:E05011771",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tenterden South",
+                "official_identifier": "gss:E05011772",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tenterden St Michael's",
+                "official_identifier": "gss:E05011773",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Upper Weald",
+                "official_identifier": "gss:E05011774",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Victoria",
+                "official_identifier": "gss:E05011775",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Washford",
+                "official_identifier": "gss:E05011776",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Weald Central",
+                "official_identifier": "gss:E05011777",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Weald North",
+                "official_identifier": "gss:E05011778",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Weald South",
+                "official_identifier": "gss:E05011779",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Willesborough",
+                "official_identifier": "gss:E05011780",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Wye with Hinxhill",
+                "official_identifier": "gss:E05011781",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Ashford (Electoral Changes) (No. 1) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Ashford",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +257,11 @@
             "base_url": "http://ashford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://ashford.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://ashford.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

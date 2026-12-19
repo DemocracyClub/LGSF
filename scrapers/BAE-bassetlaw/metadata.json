@@ -1,4 +1,160 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Beckingham",
+                "official_identifier": "gss:E05006377",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Blyth",
+                "official_identifier": "gss:E05006378",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Carlton",
+                "official_identifier": "gss:E05015476",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Clayworth",
+                "official_identifier": "gss:E05006380",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Markham",
+                "official_identifier": "gss:E05006381",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Retford East",
+                "official_identifier": "gss:E05006382",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Retford North",
+                "official_identifier": "gss:E05006383",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Retford South",
+                "official_identifier": "gss:E05006384",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "East Retford West",
+                "official_identifier": "gss:E05006385",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Everton",
+                "official_identifier": "gss:E05006386",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Harworth",
+                "official_identifier": "gss:E05006387",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Langold",
+                "official_identifier": "gss:E05006388",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Misterton",
+                "official_identifier": "gss:E05006389",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rampton",
+                "official_identifier": "gss:E05006390",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Ranskill",
+                "official_identifier": "gss:E05006391",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sturton",
+                "official_identifier": "gss:E05006392",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sutton",
+                "official_identifier": "gss:E05006393",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Tuxford and Trent",
+                "official_identifier": "gss:E05006394",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Welbeck",
+                "official_identifier": "gss:E05006395",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worksop East",
+                "official_identifier": "gss:E05006396",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worksop North",
+                "official_identifier": "gss:E05006397",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worksop North East",
+                "official_identifier": "gss:E05015477",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worksop North West",
+                "official_identifier": "gss:E05006399",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worksop South",
+                "official_identifier": "gss:E05006400",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Worksop South East",
+                "official_identifier": "gss:E05006401",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Bassetlaw (Electoral Changes) Order 2023",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Bassetlaw",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +173,11 @@
             "base_url": "https://bassetlaw.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://bassetlaw.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://bassetlaw.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

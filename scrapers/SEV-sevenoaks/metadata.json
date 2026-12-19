@@ -1,4 +1,166 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Ash and New Ash Green",
+                "official_identifier": "gss:E05009956",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Brasted, Chevening and Sundridge",
+                "official_identifier": "gss:E05011558",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cowden and Hever",
+                "official_identifier": "gss:E05005010",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Crockenhill and Well Hill",
+                "official_identifier": "gss:E05005011",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Dunton Green and Riverhead",
+                "official_identifier": "gss:E05005012",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Edenbridge North and East",
+                "official_identifier": "gss:E05005013",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Edenbridge South and West",
+                "official_identifier": "gss:E05005014",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Eynsford",
+                "official_identifier": "gss:E05009958",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Farningham, Horton Kirby and South Darenth",
+                "official_identifier": "gss:E05005016",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Fawkham and West Kingsdown",
+                "official_identifier": "gss:E05005017",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Halstead, Knockholt and Badgers Mount",
+                "official_identifier": "gss:E05005018",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hartley and Hodsoll Street",
+                "official_identifier": "gss:E05009959",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hextable",
+                "official_identifier": "gss:E05009960",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Kemsing",
+                "official_identifier": "gss:E05005021",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leigh and Chiddingstone Causeway",
+                "official_identifier": "gss:E05009961",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Otford and Shoreham",
+                "official_identifier": "gss:E05009962",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Penshurst, Fordcombe and Chiddingstone",
+                "official_identifier": "gss:E05009963",
+                "seats_total": 1
+            },
+            {
+                "division_type": "DIW",
+                "name": "Seal and Weald",
+                "official_identifier": "gss:E05011559",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sevenoaks Eastern",
+                "official_identifier": "gss:E05005026",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sevenoaks Kippington",
+                "official_identifier": "gss:E05005027",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sevenoaks Northern",
+                "official_identifier": "gss:E05005028",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sevenoaks Town and St John's",
+                "official_identifier": "gss:E05005029",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swanley Christchurch and Swanley Village",
+                "official_identifier": "gss:E05009964",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swanley St Mary's",
+                "official_identifier": "gss:E05005031",
+                "seats_total": 2
+            },
+            {
+                "division_type": "DIW",
+                "name": "Swanley White Oak",
+                "official_identifier": "gss:E05005032",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westerham and Crockham Hill",
+                "official_identifier": "gss:E05009965",
+                "seats_total": 2
+            }
+        ],
+        "short_title": "The Sevenoaks (Electoral Changes) Order 2016",
+        "start_date": "2019-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Sevenoaks",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +179,11 @@
             "base_url": "http://cds.sevenoaks.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://cds.sevenoaks.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://cds.sevenoaks.gov.uk",
             "cms_type": "ModernGov"
         }

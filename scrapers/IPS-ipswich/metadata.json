@@ -1,4 +1,106 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Alexandra",
+                "official_identifier": "gss:E05007117",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bixley",
+                "official_identifier": "gss:E05007118",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Bridge",
+                "official_identifier": "gss:E05007119",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Castle Hill",
+                "official_identifier": "gss:E05007120",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gainsborough",
+                "official_identifier": "gss:E05007121",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Gipping",
+                "official_identifier": "gss:E05007122",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Holywells",
+                "official_identifier": "gss:E05007123",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Priory Heath",
+                "official_identifier": "gss:E05007124",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Rushmere",
+                "official_identifier": "gss:E05007125",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Sprites",
+                "official_identifier": "gss:E05007128",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St John's",
+                "official_identifier": "gss:E05007126",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "St Margaret's",
+                "official_identifier": "gss:E05007127",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stoke Park",
+                "official_identifier": "gss:E05007129",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Westgate",
+                "official_identifier": "gss:E05007130",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitehouse",
+                "official_identifier": "gss:E05007131",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Whitton",
+                "official_identifier": "gss:E05007132",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "2004 Boundaries",
+        "start_date": "2004-12-02"
+    },
     "everyelectiion_data": {
         "common_name": "Ipswich",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +119,11 @@
             "base_url": "https://democracy.ipswich.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.ipswich.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.ipswich.gov.uk",
             "cms_type": "ModernGov"
         }

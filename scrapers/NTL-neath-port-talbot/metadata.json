@@ -1,4 +1,214 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTE",
+                "name": "Aberavon",
+                "official_identifier": "gss:W05001679",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Aberdulais",
+                "official_identifier": "gss:W05001680",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Allt-wen",
+                "official_identifier": "gss:W05001681",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Baglan",
+                "official_identifier": "gss:W05001682",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Blaengwrach and Glynneath West",
+                "official_identifier": "gss:W05001683",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Briton Ferry East",
+                "official_identifier": "gss:W05001684",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Briton Ferry West",
+                "official_identifier": "gss:W05001685",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bryn and Cwmavon",
+                "official_identifier": "gss:W05001686",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bryn-coch North",
+                "official_identifier": "gss:W05001687",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Bryn-coch South",
+                "official_identifier": "gss:W05001688",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cadoxton",
+                "official_identifier": "gss:W05001689",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cimla and Pelenna",
+                "official_identifier": "gss:W05001690",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coedffranc Central",
+                "official_identifier": "gss:W05001691",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coedffranc North",
+                "official_identifier": "gss:W05001692",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Coedffranc West",
+                "official_identifier": "gss:W05001693",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Crynant, Onllwyn and Seven Sisters",
+                "official_identifier": "gss:W05001694",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cwmllynfell and Ystalyfera",
+                "official_identifier": "gss:W05001695",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Cymer and Glyncorrwg",
+                "official_identifier": "gss:W05001696",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Dyffryn",
+                "official_identifier": "gss:W05001697",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Glynneath Central and East",
+                "official_identifier": "gss:W05001698",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Godre'r Graig",
+                "official_identifier": "gss:W05001699",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwaun-Cae-Gurwen and Lower Brynamman",
+                "official_identifier": "gss:W05001700",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Gwynfi and Croeserw",
+                "official_identifier": "gss:W05001701",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Margam and Tai-bach",
+                "official_identifier": "gss:W05001702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Neath East",
+                "official_identifier": "gss:W05001703",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Neath North",
+                "official_identifier": "gss:W05001704",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Neath South",
+                "official_identifier": "gss:W05001705",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Pontardawe",
+                "official_identifier": "gss:W05001706",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Port Talbot",
+                "official_identifier": "gss:W05001707",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Resolven and Tonna",
+                "official_identifier": "gss:W05001708",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTE",
+                "name": "Rhos",
+                "official_identifier": "gss:W05001709",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sandfields East",
+                "official_identifier": "gss:W05001710",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Sandfields West",
+                "official_identifier": "gss:W05001711",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTE",
+                "name": "Trebanos",
+                "official_identifier": "gss:W05001712",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The County Borough of Neath Port Talbot (Electoral Arrangements) Order 2021",
+        "start_date": "2022-05-05"
+    },
     "everyelectiion_data": {
         "common_name": "Neath Port Talbot",
         "created": "1996-04-01T00:00:00Z",
@@ -17,11 +227,11 @@
             "base_url": "https://democracy.npt.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.npt.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.npt.gov.uk",
             "cms_type": "ModernGov"
         }

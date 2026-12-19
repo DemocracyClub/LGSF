@@ -1,4 +1,82 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "DIW",
+                "name": "Bedhampton",
+                "official_identifier": "gss:E05015581",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Cowplain",
+                "official_identifier": "gss:E05015582",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Emsworth",
+                "official_identifier": "gss:E05015583",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hart Plain",
+                "official_identifier": "gss:E05015584",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Havant St Faith's",
+                "official_identifier": "gss:E05015585",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hayling East",
+                "official_identifier": "gss:E05015586",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Hayling West",
+                "official_identifier": "gss:E05015587",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leigh Park Central & West Leigh",
+                "official_identifier": "gss:E05015588",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Leigh Park Hermitage",
+                "official_identifier": "gss:E05015589",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Purbrook",
+                "official_identifier": "gss:E05015590",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Stakes",
+                "official_identifier": "gss:E05015591",
+                "seats_total": 3
+            },
+            {
+                "division_type": "DIW",
+                "name": "Waterloo",
+                "official_identifier": "gss:E05015592",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Havant (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Havant",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +95,11 @@
             "base_url": "http://havant.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://havant.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://havant.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

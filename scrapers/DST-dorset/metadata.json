@@ -1,4 +1,322 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "UTW",
+                "name": "Beacon",
+                "official_identifier": "gss:E05012682",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Beaminster",
+                "official_identifier": "gss:E05012683",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blackmore Vale",
+                "official_identifier": "gss:E05012684",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Blandford",
+                "official_identifier": "gss:E05012685",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Bridport",
+                "official_identifier": "gss:E05015779",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chalk Valleys",
+                "official_identifier": "gss:E05012687",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Charminster St Mary's",
+                "official_identifier": "gss:E05012688",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chesil Bank",
+                "official_identifier": "gss:E05015780",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Chickerell",
+                "official_identifier": "gss:E05012690",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Colehill & Wimborne Minster East",
+                "official_identifier": "gss:E05012691",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Corfe Mullen",
+                "official_identifier": "gss:E05012692",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cranborne & Alderholt",
+                "official_identifier": "gss:E05012693",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Cranborne Chase",
+                "official_identifier": "gss:E05012694",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Crossways",
+                "official_identifier": "gss:E05012695",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dorchester East",
+                "official_identifier": "gss:E05012696",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dorchester Poundbury",
+                "official_identifier": "gss:E05012697",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Dorchester West",
+                "official_identifier": "gss:E05012698",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Eggardon",
+                "official_identifier": "gss:E05015781",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ferndown North",
+                "official_identifier": "gss:E05012700",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Ferndown South",
+                "official_identifier": "gss:E05012701",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Gillingham",
+                "official_identifier": "gss:E05012702",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Hill Forts & Upper Tarrants",
+                "official_identifier": "gss:E05012703",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Littlemoor & Preston",
+                "official_identifier": "gss:E05012704",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lyme & Charmouth",
+                "official_identifier": "gss:E05012705",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Lytchett Matravers & Upton",
+                "official_identifier": "gss:E05012706",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Marshwood Vale",
+                "official_identifier": "gss:E05015782",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Melcombe Regis",
+                "official_identifier": "gss:E05012708",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Portland",
+                "official_identifier": "gss:E05012709",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Puddletown & Lower Winterborne",
+                "official_identifier": "gss:E05012710",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Radipole",
+                "official_identifier": "gss:E05012711",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Rodwell & Wyke",
+                "official_identifier": "gss:E05012712",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Shaftesbury Town",
+                "official_identifier": "gss:E05012714",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sherborne East",
+                "official_identifier": "gss:E05012715",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sherborne Rural",
+                "official_identifier": "gss:E05012716",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sherborne West",
+                "official_identifier": "gss:E05012717",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "South East Purbeck",
+                "official_identifier": "gss:E05012718",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "St Leonards & St Ives",
+                "official_identifier": "gss:E05012713",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stalbridge & Marnhull",
+                "official_identifier": "gss:E05012719",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Stour & Allen Vale",
+                "official_identifier": "gss:E05012720",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Sturminster Newton",
+                "official_identifier": "gss:E05012721",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Swanage",
+                "official_identifier": "gss:E05012722",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Upwey & Broadwey",
+                "official_identifier": "gss:E05012723",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Verwood",
+                "official_identifier": "gss:E05012724",
+                "seats_total": 3
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wareham",
+                "official_identifier": "gss:E05012725",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Moors & Three Legged Cross",
+                "official_identifier": "gss:E05012726",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Parley",
+                "official_identifier": "gss:E05012727",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "West Purbeck",
+                "official_identifier": "gss:E05012728",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Westham",
+                "official_identifier": "gss:E05012729",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Wimborne Minster",
+                "official_identifier": "gss:E05012730",
+                "seats_total": 2
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winterborne & Broadmayne",
+                "official_identifier": "gss:E05012731",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Winterborne North",
+                "official_identifier": "gss:E05012732",
+                "seats_total": 1
+            },
+            {
+                "division_type": "UTW",
+                "name": "Yetminster",
+                "official_identifier": "gss:E05012733",
+                "seats_total": 1
+            }
+        ],
+        "short_title": "The Dorset (Electoral Changes) Order 2023",
+        "start_date": "2024-05-02"
+    },
     "everyelectiion_data": {
         "common_name": "Dorset Council",
         "created": "2019-04-01T00:00:00Z",
@@ -17,11 +335,11 @@
             "base_url": "https://moderngov.dorsetcouncil.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://moderngov.dorsetcouncil.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://moderngov.dorsetcouncil.gov.uk",
             "cms_type": "ModernGov"
         }

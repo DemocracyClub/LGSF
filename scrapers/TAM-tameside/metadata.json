@@ -1,4 +1,124 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "MTW",
+                "name": "Ashton Hurst",
+                "official_identifier": "gss:E05014519",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ashton St Michael's",
+                "official_identifier": "gss:E05014520",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Ashton Waterloo",
+                "official_identifier": "gss:E05014521",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Audenshaw",
+                "official_identifier": "gss:E05014522",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Denton North East",
+                "official_identifier": "gss:E05014523",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Denton South",
+                "official_identifier": "gss:E05014524",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Denton West",
+                "official_identifier": "gss:E05014525",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Droylsden East",
+                "official_identifier": "gss:E05014526",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Droylsden West",
+                "official_identifier": "gss:E05014527",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dukinfield",
+                "official_identifier": "gss:E05014528",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Dukinfield Stalybridge",
+                "official_identifier": "gss:E05014529",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hyde Godley",
+                "official_identifier": "gss:E05014530",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hyde Newton",
+                "official_identifier": "gss:E05014531",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Hyde Werneth",
+                "official_identifier": "gss:E05014532",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Longdendale",
+                "official_identifier": "gss:E05014533",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Mossley",
+                "official_identifier": "gss:E05014534",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "St Peter's",
+                "official_identifier": "gss:E05014535",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stalybridge North",
+                "official_identifier": "gss:E05014536",
+                "seats_total": 3
+            },
+            {
+                "division_type": "MTW",
+                "name": "Stalybridge South",
+                "official_identifier": "gss:E05014537",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "The Tameside (Electoral Changes) Order 2022",
+        "start_date": "2023-05-04"
+    },
     "everyelectiion_data": {
         "common_name": "Tameside",
         "created": "1974-04-01T00:00:00Z",
@@ -17,11 +137,11 @@
             "base_url": "http://tameside.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://tameside.moderngov.co.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://tameside.moderngov.co.uk",
             "cms_type": "ModernGov"
         }

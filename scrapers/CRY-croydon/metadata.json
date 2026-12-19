@@ -1,4 +1,178 @@
 {
+    "division_set": {
+        "divisions": [
+            {
+                "division_type": "LBW",
+                "name": "Addiscombe East",
+                "official_identifier": "gss:E05011462",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Addiscombe West",
+                "official_identifier": "gss:E05011463",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Bensham Manor",
+                "official_identifier": "gss:E05011464",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Broad Green",
+                "official_identifier": "gss:E05011465",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Coulsdon Town",
+                "official_identifier": "gss:E05011466",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Crystal Palace & Upper Norwood",
+                "official_identifier": "gss:E05011467",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Fairfield",
+                "official_identifier": "gss:E05011468",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Kenley",
+                "official_identifier": "gss:E05011469",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "New Addington North",
+                "official_identifier": "gss:E05011470",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "New Addington South",
+                "official_identifier": "gss:E05011471",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Norbury & Pollards Hill",
+                "official_identifier": "gss:E05011472",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Norbury Park",
+                "official_identifier": "gss:E05011473",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Old Coulsdon",
+                "official_identifier": "gss:E05011474",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Park Hill & Whitgift",
+                "official_identifier": "gss:E05011475",
+                "seats_total": 1
+            },
+            {
+                "division_type": "LBW",
+                "name": "Purley & Woodcote",
+                "official_identifier": "gss:E05011476",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Purley Oaks & Riddlesdown",
+                "official_identifier": "gss:E05011477",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Sanderstead",
+                "official_identifier": "gss:E05011478",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Selhurst",
+                "official_identifier": "gss:E05011479",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Selsdon & Addington Village",
+                "official_identifier": "gss:E05011480",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Selsdon Vale & Forestdale",
+                "official_identifier": "gss:E05011481",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "Shirley North",
+                "official_identifier": "gss:E05011482",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Shirley South",
+                "official_identifier": "gss:E05011483",
+                "seats_total": 2
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Croydon",
+                "official_identifier": "gss:E05011484",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "South Norwood",
+                "official_identifier": "gss:E05011485",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Thornton Heath",
+                "official_identifier": "gss:E05011486",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Waddon",
+                "official_identifier": "gss:E05011487",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "West Thornton",
+                "official_identifier": "gss:E05011488",
+                "seats_total": 3
+            },
+            {
+                "division_type": "LBW",
+                "name": "Woodside",
+                "official_identifier": "gss:E05011489",
+                "seats_total": 3
+            }
+        ],
+        "short_title": "London Borough of Croydon (Electoral Changes) Order 2017",
+        "start_date": "2018-05-03"
+    },
     "everyelectiion_data": {
         "common_name": "Croydon",
         "created": "1965-04-01T00:00:00Z",
@@ -17,11 +191,11 @@
             "base_url": "https://democracy.croydon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "minutes": {
+        "decisions": {
             "base_url": "https://democracy.croydon.gov.uk",
             "cms_type": "ModernGov"
         },
-        "decisions": {
+        "minutes": {
             "base_url": "https://democracy.croydon.gov.uk",
             "cms_type": "ModernGov"
         }
