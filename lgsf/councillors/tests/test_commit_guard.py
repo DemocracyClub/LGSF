@@ -150,6 +150,31 @@ def test_a_mayor_beside_the_councillors_still_commits(make_scraper, data_dir):
     assert stored(data_dir) == FULL_COUNCIL
 
 
+def test_councillors_built_and_then_skipped_are_not_counted(make_scraper, data_dir):
+    """
+    Adur and Worthing share a website. Each scraper builds every member,
+    then skips the other council's: 66 people built, 29 of them Adur's.
+    """
+    from lgsf.councillors.exceptions import SkipCouncillorException
+
+    scraper = make_scraper(FULL_COUNCIL + [f"other-{i:02d}" for i in range(12)])
+    scraper.council_metadata = SeatsMetadata(12)
+    build = scraper.get_single_councillor
+
+    def skip_the_other_council(row):
+        councillor = build(row)
+        if row["name"].startswith("other-"):
+            raise SkipCouncillorException()
+        return councillor
+
+    scraper.get_single_councillor = skip_the_other_council
+
+    run_cli_style(scraper)
+
+    assert stored(data_dir) == FULL_COUNCIL
+    assert len(scraper.councillors) == 12
+
+
 def test_a_few_vacancies_still_commit(make_scraper, data_dir):
     scraper = make_scraper(FULL_COUNCIL)
     scraper.council_metadata = SeatsMetadata(14)

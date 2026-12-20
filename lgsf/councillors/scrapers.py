@@ -53,7 +53,6 @@ class BaseCouncillorScraper(ScraperBase):
             division=division,
             party=party,
         )
-        self.councillors.add(councillor)
         return councillor
 
     @property
@@ -97,6 +96,11 @@ class BaseCouncillorScraper(ScraperBase):
         file_name = "{}.{}".format(councillor_obj.as_file_name(), self.ext)
         self.save_raw(file_name, raw_content)
         self.save_json(councillor_obj)
+        # Only someone saved is one of this council's councillors. A scraper
+        # can build a councillor and then leave them out: councils sharing
+        # a website each skip the other's members once they can see whose
+        # they are. Counting those would make Adur's 29 look like 66.
+        self.councillors.add(councillor_obj)
 
     #: A council with fewer members than this hasn't been scraped, it has
     #: been misread. Below it the run commits nothing, since a commit
