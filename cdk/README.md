@@ -234,4 +234,5 @@ execution role ARN. `npx cdk deploy` prints them.
 - **"Need to perform AWS CDK bootstrap"**: run `npx cdk bootstrap` once for the account and region.
 - **Lambda layer build fails on a missing requirements file**: run `make lambda-layers/DependenciesLayer/requirements.txt`.
 - **"Unable to locate credentials"**: check `AWS_PROFILE`.
+- **"Cannot delete ChangeSet in status CREATE_IN_PROGRESS"**: two deploys ran at once, usually because two pull requests were merged within a few minutes of each other. The later one fails and its changes are not deployed. Re-run the failed workflow in CircleCI, and wait for one merge's deploy to finish before merging the next.
 - **A council's run**: its log stream in `/aws/lambda/lgsf-scrapers/councillors`, and for a failure the run log the report points to in S3.
