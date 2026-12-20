@@ -62,7 +62,7 @@
     },
     "services": {
         "councillors": {
-            "base_url": "https://www.midandeastantrim.gov.uk/council/councillors",
+            "base_url": "https://www.midandeastantrim.gov.uk/councillors",
             "cms_type": "Custom HTML"
         }
     }

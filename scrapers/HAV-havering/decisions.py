@@ -2,4 +2,4 @@ from lgsf.decisions.scrapers import ModGovDecisionsScraper
 
 
 class Scraper(ModGovDecisionsScraper):
-    pass
+    verify_requests = False

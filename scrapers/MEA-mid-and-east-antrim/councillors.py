@@ -1,42 +1,68 @@
 from urllib.parse import urljoin
 
+from slugify import slugify
+
+from lgsf.councillors import SkipCouncillorException
 from lgsf.councillors.scrapers import HTMLCouncillorScraper
 
 
-def decode_cfemail(hexstr: str) -> str:
-    data = bytes.fromhex(hexstr)
-    key = data[0]
-    return bytes(b ^ key for b in data[1:]).decode("utf-8")
-
-
 class Scraper(HTMLCouncillorScraper):
-    list_page = {
-        "container_css_selector": ".list-councillors",
-        "councillor_css_selector": ".col-4",
-    }
+    """
+    The list page links to one page per District Electoral Area. Each of
+    those has a table with a row per councillor: there are no pages for
+    individual councillors.
+    """
+
+    def get_councillors(self):
+        soup = self.get_page(self.base_url)
+        rows = []
+        for link in soup.select("a.item__link[href*=elected-members]"):
+            url = urljoin(self.base_url, link["href"])
+            dea_page = self.get_page(url)
+            division = (
+                dea_page.h1.get_text(strip=True).replace("elected members", "").strip()
+            )
+            for row in dea_page.select(".a-body table tr"):
+                # The row is what gets saved as the raw file, so carry the
+                # page's details on it rather than alongside it
+                row["data-url"] = url
+                row["data-division"] = division
+                rows.append(row)
+        return rows
 
     def get_single_councillor(self, councillor_html):
-        councillor_url = councillor_html.select_one("a")["href"]
-        url = urljoin(self.base_url, councillor_url)
-        soup = self.get_page(url)
-        name = soup.h1.get_text(strip=True)
+        row = councillor_html
+        url = row["data-url"]
+        division = row["data-division"]
+        if not row.h2:
+            raise SkipCouncillorException()
 
-        party, division = (
-            soup.select_one(".councillor-party").get_text(strip=True).split(" | ")
+        name = (
+            row.h2.get_text(" ", strip=True)
+            .replace("\xa0", " ")
+            .replace("Councillor ", "")
+            .replace("Alderman ", "")
+            .replace("Cllr ", "")
+            .strip()
         )
+        if "vacan" in name.lower():
+            raise SkipCouncillorException("Vacant seat")
+        party = row.h3.get_text(" ", strip=True)
+
         councillor = self.add_councillor(
-            url=url, identifier=url, name=name, division=division, party=party
+            url=url,
+            identifier=slugify(name),
+            name=name,
+            division=division,
+            party=party,
         )
 
-        container = soup.select_one(".councillor-specific")
-
-        # Emails are obfuscated by Cloudflare's email protection
-        email = container.select_one(".councillor-email a[href*=email-protection]")
+        email = row.select_one("a[href^=mailto]")
         if email:
-            councillor.email = decode_cfemail(email["href"].split("#", 1)[1])
+            councillor.email = email["href"].replace("mailto:", "").strip()
 
-        image = container.select_one("img")
+        image = row.select_one("img[data-fallback-src]")
         if image:
-            councillor.photo_url = image["src"]
+            councillor.photo_url = urljoin(self.base_url, image["data-fallback-src"])
 
         return councillor
